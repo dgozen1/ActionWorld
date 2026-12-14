@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "data_version": "0.0.2.18",
+  "source_sha256": "c1dcd6f82487ce4c30c76ca39281fa06cc18d8846582f12ff68d448da3372747",
+  "files": {
+    "products.json": {
+      "sha256": "4dea7b1bc04aa4cb7ad278dfff309ff7e0be357d2215fb99c61d6bc6ba5ffe45",
+      "count": 116
+    },
+    "facilities.json": {
+      "sha256": "46d7eaf3c6f914b78d19d620b95ff09886ecf14669a2dea89343eca86508108d",
+      "count": 37
+    },
+    "recipes.json": {
+      "sha256": "aa32a490b8aa24a48b2becf883f6e6ac535b514e893dcb5cb1a2d19bdf5e50dd",
+      "count": 159
+    },
+    "game_rules.json": {
+      "sha256": "8bac91d94bec8a3a58bd2595a8d17e803efab6699e24cf52a6e630aba20911d2",
+      "count": 529
+    },
+    "crops.json": {
+      "sha256": "9634e74385d7fd8c051a113da5baba068365f55b7b5bc0bc3e565ec5f3b044ff",
+      "count": 26
+    },
+    "mining.json": {
+      "sha256": "9a656fbe05c657772032968f8f66d7780f8b8610e41314b933719a44ce4a980b",
+      "count": 6
+    },
+    "forestry.json": {
+      "sha256": "7e87aeb15d25904763ad37f587e61c23126a9f339f5bb4a3b3cacea4cedd529f",
+      "count": 5
+    },
+    "logistics.json": {
+      "sha256": "26ff123621d4592b005ca53916e575dc9515ce0d01440b70e9c684e740e034ed",
+      "count": 4
+    },
+    "stocks.json": {
+      "sha256": "91a44a19e35e694190cf4b3c55f1dc7ddadee1bd507ba61f1c6ce4f580236a07",
+      "count": 15
+    },
+    "markets.json": {
+      "sha256": "ab1576ec4e39173223d9b91c597e1a71bdc4f8e3d2980ca772ec9a743184c80c",
+      "count": 4
+    },
+    "achievements.json": {
+      "sha256": "f514284ddedc534e84be722c18f718d0550f2353d298d5e5897f2690ffcf2181",
+      "count": 15
+    },
+    "game_parameters.json": {
+      "sha256": "7e57916bf951a2dc08bcc3c775f899cd3879def6193feafa81a763db1d4720e8",
+      "count": 18
+    },
+    "construction.json": {
+      "sha256": "ffdbc548aeeb60ff7d224c6e0aa9f666d815d475a80030a235fc56a4bdc05b43",
+      "count": {
+        "İnşaat": 6,
+        "İnşaat Malzemeleri": 30,
+        "Gayrimenkul": 6
+      }
+    },
+    "energy.json": {
+      "sha256": "a80a17d3fb66bd1ce03a89c79bc6923f805a22e1a070522bbb7d44b930eee8e8",
+      "count": {
+        "Enerji Santralleri": 8,
+        "Enerji Malzemeleri": 32
+      }
+    },
+    "banking.json": {
+      "sha256": "81fa91a361ad95c4dfd458a17bcf0e45612dac26d7a2ace29f3eada491fe1a1e",
+      "count": {
+        "Banka Mevduat": 6,
+        "Banka Kredi": 6,
+        "Kredi Limitleri": 10
+      }
+    },
+    "progression.json": {
+      "sha256": "952eaa92e2cd436b54ce0d11e8fb619c3c15c83d46acf88cb0f69abdeb247977",
+      "count": {
+        "XP ve Seviye": 35,
+        "Oyuncu Unvanları": 10
+      }
+    }
+  },
+  "warnings": [
+    "Katalogdaki kaynak teyidi gerekli kayıtlar uygulama öncesi incelenmelidir.",
+    "Alan adları kaynak Excel ile aynıdır; TL değerleri henüz kuruşa dönüştürülmedi."
+  ]
+}

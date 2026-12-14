@@ -1,0 +1,5292 @@
+[
+  {
+    "Kimlik": "1",
+    "Sektör": "Genel",
+    "Kural / tanım": "Tek oyunculu çevrimdışı oyun.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "2",
+    "Sektör": "Genel",
+    "Kural / tanım": "Excel süreleri gerçek zamanlı uygulanır.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "3",
+    "Sektör": "Genel",
+    "Kural / tanım": "Çevrimdışı üretim, inşaat ve kira devam eder.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "4",
+    "Sektör": "Genel",
+    "Kural / tanım": "Başlangıç nakdi 1000 TL.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "5",
+    "Sektör": "Genel",
+    "Kural / tanım": "Başlangıç seviyesi 1.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "6",
+    "Sektör": "Genel",
+    "Kural / tanım": "10 ücretsiz tarla.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "7",
+    "Sektör": "Genel",
+    "Kural / tanım": "500 ücretsiz depo kapasitesi.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "8",
+    "Sektör": "Genel",
+    "Kural / tanım": "Her ürün bir kapasite birimi kullanır.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "9",
+    "Sektör": "Genel",
+    "Kural / tanım": "Aynı türden birden fazla tesis alınabilir.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "10",
+    "Sektör": "Genel",
+    "Kural / tanım": "Her tesis bağımsız geliştirilir.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "11",
+    "Sektör": "Genel",
+    "Kural / tanım": "Her seviye bir parti kapasitesi ekler.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "12",
+    "Sektör": "Genel",
+    "Kural / tanım": "Hız çarpanı 1+0,1*(seviye-1).",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "13",
+    "Sektör": "Genel",
+    "Kural / tanım": "İlk tesis geliştirmesi alış fiyatının %10'u; sonraki %10 bileşik artış.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "14",
+    "Sektör": "Genel",
+    "Kural / tanım": "Girdiler başlangıçta düşülür.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "15",
+    "Sektör": "Genel",
+    "Kural / tanım": "Çıktı yer varsa depoya aktarılır.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "16",
+    "Sektör": "Genel",
+    "Kural / tanım": "Depo doluysa çıktı tesiste bekler.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "17",
+    "Sektör": "Genel",
+    "Kural / tanım": "Alternatif reçeteyi oyuncu seçer.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "18",
+    "Sektör": "Genel",
+    "Kural / tanım": "Excel satış fiyatları referanstır.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "19",
+    "Sektör": "Genel",
+    "Kural / tanım": "Her işlem otomatik kaydedilir.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "20",
+    "Sektör": "Genel",
+    "Kural / tanım": "Tesis, gayrimenkul ve enerji yatırımları satılabilir.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "21",
+    "Sektör": "Çiftlik",
+    "Kural / tanım": "Tek çiftlik, 10 tarla.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "22",
+    "Sektör": "Çiftlik",
+    "Kural / tanım": "Ek tarla sabit 10000 TL.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "23",
+    "Sektör": "Çiftlik",
+    "Kural / tanım": "Tarla sayısı sınırsız.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "24",
+    "Sektör": "Çiftlik",
+    "Kural / tanım": "Tarlada aynı anda tek mahsul.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "25",
+    "Sektör": "Çiftlik",
+    "Kural / tanım": "Hasat başına bir ürün.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "26",
+    "Sektör": "Çiftlik",
+    "Kural / tanım": "Tohum maliyeti ekimde düşülür.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "27",
+    "Sektör": "Çiftlik",
+    "Kural / tanım": "Excel açılış seviyeleri.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "28",
+    "Sektör": "Çiftlik",
+    "Kural / tanım": "Excel normal ve bakımlı süreleri.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "29",
+    "Sektör": "Çiftlik",
+    "Kural / tanım": "Bakım ekimde seçilir; tohum maliyetinin %50'si.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "30",
+    "Sektör": "Çiftlik",
+    "Kural / tanım": "Toplu ekim yapılabilir.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "31",
+    "Sektör": "Çiftlik",
+    "Kural / tanım": "Toplu hasat yapılabilir.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "32",
+    "Sektör": "Çiftlik",
+    "Kural / tanım": "Hasat manuel.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "33",
+    "Sektör": "Çiftlik",
+    "Kural / tanım": "Olgun mahsul bozulmaz.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "34",
+    "Sektör": "Çiftlik",
+    "Kural / tanım": "Depo doluysa mahsul bekler.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "35",
+    "Sektör": "Çiftlik",
+    "Kural / tanım": "Yeniden büyüyen mahsulde tekrar tohum ücreti yok.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "36",
+    "Sektör": "Çiftlik",
+    "Kural / tanım": "Yeniden büyüme hasattan sonra başlar.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "37",
+    "Sektör": "Çiftlik",
+    "Kural / tanım": "Ağaç ve çalı kaldırılana kadar sınırsız hasat.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "38",
+    "Sektör": "Çiftlik",
+    "Kural / tanım": "Kaldırma ücretsiz alan açar; iade yok.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "39",
+    "Sektör": "Çiftlik",
+    "Kural / tanım": "Çevrimdışı büyüme devam eder.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "40",
+    "Sektör": "Çiftlik",
+    "Kural / tanım": "Ekim iptalinde iade yok.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "41",
+    "Sektör": "Üretim",
+    "Kural / tanım": "Tesis alış fiyatı Excel.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "42",
+    "Sektör": "Üretim",
+    "Kural / tanım": "Tesis açılışı en düşük reçete seviyesi.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "43",
+    "Sektör": "Üretim",
+    "Kural / tanım": "Tesis anında kullanılabilir.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "44",
+    "Sektör": "Üretim",
+    "Kural / tanım": "Yeni tesis seviye 1.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "45",
+    "Sektör": "Üretim",
+    "Kural / tanım": "Tesis seviyesi sınırsız.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "46",
+    "Sektör": "Üretim",
+    "Kural / tanım": "Ek tesis aynı başlangıç fiyatında.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "47",
+    "Sektör": "Üretim",
+    "Kural / tanım": "Her seviye bir bağımsız parti kapasitesi.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "48",
+    "Sektör": "Üretim",
+    "Kural / tanım": "Farklı reçeteler eş zamanlı çalışabilir.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "49",
+    "Sektör": "Üretim",
+    "Kural / tanım": "Boş kapasite ürünlere dağıtılabilir.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "50",
+    "Sektör": "Üretim",
+    "Kural / tanım": "Reçete açılışı oyuncu seviyesine bağlı.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "51",
+    "Sektör": "Üretim",
+    "Kural / tanım": "Yeterli girdi zorunlu.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "52",
+    "Sektör": "Üretim",
+    "Kural / tanım": "Excel çıktı miktarları; güncel 409–422 değişiklikleri geçerli.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": "409–422"
+  },
+  {
+    "Kimlik": "53",
+    "Sektör": "Üretim",
+    "Kural / tanım": "Üretim kuyruğu yok.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": "55, 55.A, 55.B"
+  },
+  {
+    "Kimlik": "54",
+    "Sektör": "Üretim",
+    "Kural / tanım": "Girdiler başlangıçta düşülür.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "55",
+    "Sektör": "Üretim",
+    "Kural / tanım": "Boş parti kapasitesi kadar emir; tümü aynı anda başlar.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "55.A",
+    "Sektör": "Üretim",
+    "Kural / tanım": "Kapasite çıktı adedine değil partiye göre hesaplanır.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "55.B",
+    "Sektör": "Üretim",
+    "Kural / tanım": "Çıktı depoya aktarılana kadar kapasite dolu kalır.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "56",
+    "Sektör": "Üretim",
+    "Kural / tanım": "İptal iadesiz; kapasite boşalır.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "57",
+    "Sektör": "Üretim",
+    "Kural / tanım": "Üretim sırasında geliştirme mümkün.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "58",
+    "Sektör": "Üretim",
+    "Kural / tanım": "Hız artışı yeni işlere uygulanır.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "59",
+    "Sektör": "Üretim",
+    "Kural / tanım": "Geliştirme anında.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "60",
+    "Sektör": "Üretim",
+    "Kural / tanım": "İlk sürümde personel, elektrik, bakım gideri yok.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "61",
+    "Sektör": "Üretim",
+    "Kural / tanım": "Ürün bozulmaz.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "62",
+    "Sektör": "Üretim",
+    "Kural / tanım": "Satış bedeli alış ve geliştirme toplamının %75'i.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "63",
+    "Sektör": "Üretim",
+    "Kural / tanım": "Aktif iş veya bekleyen çıktı varsa satış yok.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "64",
+    "Sektör": "Üretim",
+    "Kural / tanım": "Çevrimdışı aktif işler sürer; yeni iş otomatik başlamaz.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "65",
+    "Sektör": "Üretim",
+    "Kural / tanım": "Üretim, tüketim, maliyet ve yatırım istatistikleri.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "66",
+    "Sektör": "Şehir",
+    "Kural / tanım": "Fırın, kafeterya, restoran; genişletilebilir.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "67",
+    "Sektör": "Şehir",
+    "Kural / tanım": "Excel işletme fiyatları.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "68",
+    "Sektör": "Şehir",
+    "Kural / tanım": "En düşük reçete seviyesi açılış seviyesidir.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "69",
+    "Sektör": "Şehir",
+    "Kural / tanım": "Aynı türden birden fazla işletme.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "70",
+    "Sektör": "Şehir",
+    "Kural / tanım": "Seviye 1 ve anında kullanım.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "71",
+    "Sektör": "Şehir",
+    "Kural / tanım": "Fabrika geliştirme kuralları uygulanır.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "72",
+    "Sektör": "Şehir",
+    "Kural / tanım": "Sınırsız işletme seviyesi.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "73",
+    "Sektör": "Şehir",
+    "Kural / tanım": "Her seviye bir tüketim partisi kapasitesi.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "74",
+    "Sektör": "Şehir",
+    "Kural / tanım": "Boş kapasite kadar eş zamanlı tüketim.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "75",
+    "Sektör": "Şehir",
+    "Kural / tanım": "Excel reçete girdileri.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "76",
+    "Sektör": "Şehir",
+    "Kural / tanım": "Girdiler başlangıçta düşülür.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "77",
+    "Sektör": "Şehir",
+    "Kural / tanım": "Excel süreleri ve işletme hız çarpanı.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "78",
+    "Sektör": "Şehir",
+    "Kural / tanım": "Tüketim çıktısı nakit; stok oluşmaz.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "79",
+    "Sektör": "Şehir",
+    "Kural / tanım": "Referans çıktı satış değerine %30 prim.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "80",
+    "Sektör": "Şehir",
+    "Kural / tanım": "Sınırsız talep; kapasite sınırı.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "81",
+    "Sektör": "Şehir",
+    "Kural / tanım": "Tamamlanınca nakit otomatik eklenir.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "82",
+    "Sektör": "Şehir",
+    "Kural / tanım": "Otomatik tekrar ve kuyruk yok.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "83",
+    "Sektör": "Şehir",
+    "Kural / tanım": "İptalde girdi iadesi yok.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "84",
+    "Sektör": "Şehir",
+    "Kural / tanım": "Çevrimdışı tüketim ve gelir.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "85",
+    "Sektör": "Şehir",
+    "Kural / tanım": "İlk sürümde ek işletme gideri yok.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "86",
+    "Sektör": "Şehir",
+    "Kural / tanım": "Alış ve geliştirme toplamının %75'i satış bedeli.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "87",
+    "Sektör": "Şehir",
+    "Kural / tanım": "Aktif tüketim varsa satış yok.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "88",
+    "Sektör": "Şehir",
+    "Kural / tanım": "Tüketim, gelir, maliyet ve kârlılık kaydı.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "89",
+    "Sektör": "Depo",
+    "Kural / tanım": "Ortak merkezi depo.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "90",
+    "Sektör": "Depo",
+    "Kural / tanım": "500 ücretsiz kapasite.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "91",
+    "Sektör": "Depo",
+    "Kural / tanım": "Ürün başına bir kapasite.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "92",
+    "Sektör": "Depo",
+    "Kural / tanım": "Başlangıç depo seviyesi 1.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "93",
+    "Sektör": "Depo",
+    "Kural / tanım": "Her geliştirmede +500 kapasite.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "94",
+    "Sektör": "Depo",
+    "Kural / tanım": "Eski 5000 TL ve %10 bileşik; 510–511 ile değiştirildi.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Önceki kural – güncellendi",
+    "Güncel bağlantı": "510–511"
+  },
+  {
+    "Kimlik": "95",
+    "Sektör": "Depo",
+    "Kural / tanım": "Sınırsız depo seviyesi.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "96",
+    "Sektör": "Depo",
+    "Kural / tanım": "Anında geliştirme.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "97",
+    "Sektör": "Depo",
+    "Kural / tanım": "Depo işletme gideri yok.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "98",
+    "Sektör": "Depo",
+    "Kural / tanım": "Alım ve hasat boş kapasiteyi aşamaz.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "99",
+    "Sektör": "Depo",
+    "Kural / tanım": "Bekleyen çıktı kapasiteyi işgal eder.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "100",
+    "Sektör": "Depo",
+    "Kural / tanım": "Yer açılınca tamamlanma sırasıyla otomatik aktarım.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "101",
+    "Sektör": "Depo",
+    "Kural / tanım": "Kategori filtresi.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "102",
+    "Sektör": "Depo",
+    "Kural / tanım": "Güncel piyasa stok değeri.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "103",
+    "Sektör": "Depo",
+    "Kural / tanım": "Stok hareket kaydı.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "104",
+    "Sektör": "Depo",
+    "Kural / tanım": "Stok imhası gelir getirmez.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "105",
+    "Sektör": "Lojistik",
+    "Kural / tanım": "İç taşıma ücretsiz ve anında.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "106",
+    "Sektör": "Lojistik",
+    "Kural / tanım": "Dış müşteri lojistiği gelir sağlar.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "107",
+    "Sektör": "Lojistik",
+    "Kural / tanım": "Kamyonet, kamyon, tır, frigorifik tır.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "108",
+    "Sektör": "Lojistik",
+    "Kural / tanım": "Araç fiyatları 50000/150000/400000/600000 TL.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "109",
+    "Sektör": "Lojistik",
+    "Kural / tanım": "Araç seviyeleri 5/10/15/20.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "110",
+    "Sektör": "Lojistik",
+    "Kural / tanım": "Araç kapasitesi 100/300/1000/1000.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "111",
+    "Sektör": "Lojistik",
+    "Kural / tanım": "Sınırsız filo.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "112",
+    "Sektör": "Lojistik",
+    "Kural / tanım": "Anında araç alımı.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "113",
+    "Sektör": "Lojistik",
+    "Kural / tanım": "Görev yük, tür, süre, yakıt ve gelir içerir.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "114",
+    "Sektör": "Lojistik",
+    "Kural / tanım": "Araç başına bir görev.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "115",
+    "Sektör": "Lojistik",
+    "Kural / tanım": "Teklifler 15 dakikada yenilenir.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "116",
+    "Sektör": "Lojistik",
+    "Kural / tanım": "Yakıt peşin; bakım/personel gideri yok.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "117",
+    "Sektör": "Lojistik",
+    "Kural / tanım": "Çevrimdışı tamamlanma; otomatik yeni görev yok.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "118",
+    "Sektör": "Lojistik",
+    "Kural / tanım": "Boş araç alış fiyatının %75'ine satılır.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "119",
+    "Sektör": "Pazar",
+    "Kural / tanım": "Pazar seviye 1.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "120",
+    "Sektör": "Pazar",
+    "Kural / tanım": "Ticarete uygun tüm ürünler.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "121",
+    "Sektör": "Pazar",
+    "Kural / tanım": "Excel referans fiyatları; yeni ürünler ayrı tanımlanır.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "122",
+    "Sektör": "Pazar",
+    "Kural / tanım": "Başlangıç fiyatı referans.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "123",
+    "Sektör": "Pazar",
+    "Kural / tanım": "Alt sınır referansın %25'i.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "124",
+    "Sektör": "Pazar",
+    "Kural / tanım": "Üst sınır referansın %175'i.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "125",
+    "Sektör": "Pazar",
+    "Kural / tanım": "Alış fiyatı satışın %20 üzerinde.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "126",
+    "Sektör": "Pazar",
+    "Kural / tanım": "3 dakikada güncelleme.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "127",
+    "Sektör": "Pazar",
+    "Kural / tanım": "Adım başına ±%10.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "128",
+    "Sektör": "Pazar",
+    "Kural / tanım": "Bağımsız ürün fiyatları.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "129",
+    "Sektör": "Pazar",
+    "Kural / tanım": "Büyük satış sonraki adımda aşağı baskı.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "130",
+    "Sektör": "Pazar",
+    "Kural / tanım": "Alım yukarı baskı.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "131",
+    "Sektör": "Pazar",
+    "Kural / tanım": "Sanal piyasa.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "132",
+    "Sektör": "Pazar",
+    "Kural / tanım": "Referansa dönüş.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "133",
+    "Sektör": "Pazar",
+    "Kural / tanım": "Sınırsız arz.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "134",
+    "Sektör": "Pazar",
+    "Kural / tanım": "Yalnız sahip olunan stok satılır; kota yok.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "135",
+    "Sektör": "Pazar",
+    "Kural / tanım": "Alım için nakit ve yer gerekir.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "136",
+    "Sektör": "Pazar",
+    "Kural / tanım": "Pazar alış seviyesi uygulanır.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "137",
+    "Sektör": "Pazar",
+    "Kural / tanım": "Yasal edinilmiş stok seviyeden bağımsız satılır.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "138",
+    "Sektör": "Pazar",
+    "Kural / tanım": "Anında alım.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "139",
+    "Sektör": "Pazar",
+    "Kural / tanım": "Anında satış.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "140",
+    "Sektör": "Pazar",
+    "Kural / tanım": "Ek ücret yok.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "141",
+    "Sektör": "Pazar",
+    "Kural / tanım": "Toplu işlem.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "142",
+    "Sektör": "Pazar",
+    "Kural / tanım": "Fiyat değişirse tekrar onay.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "143",
+    "Sektör": "Pazar",
+    "Kural / tanım": "İki ondalık hassasiyet.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "144",
+    "Sektör": "Pazar",
+    "Kural / tanım": "30 gün fiyat geçmişi.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "145",
+    "Sektör": "Pazar",
+    "Kural / tanım": "24 saat, 7 ve 30 gün grafik.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "146",
+    "Sektör": "Pazar",
+    "Kural / tanım": "Favoriler.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "147",
+    "Sektör": "Pazar",
+    "Kural / tanım": "Oyun içi fiyat uyarıları.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "148",
+    "Sektör": "Pazar",
+    "Kural / tanım": "Manuel işlem; otomatik ticaret yok.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "149",
+    "Sektör": "Pazar",
+    "Kural / tanım": "Çevrimdışı fiyat adımları açılışta hesaplanır.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "150",
+    "Sektör": "Pazar",
+    "Kural / tanım": "İşlem kaydı, ağırlıklı maliyet ve gerçekleşen kâr/zarar.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "151",
+    "Sektör": "Maden",
+    "Kural / tanım": "Maden seviye 5.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "152",
+    "Sektör": "Maden",
+    "Kural / tanım": "50000 TL karşılığı 5 saha.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "153",
+    "Sektör": "Maden",
+    "Kural / tanım": "Ek saha 25000 TL.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "154",
+    "Sektör": "Maden",
+    "Kural / tanım": "Sınırsız saha.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "155",
+    "Sektör": "Maden",
+    "Kural / tanım": "Altı maden türü: Madenler sayfası.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "156",
+    "Sektör": "Maden",
+    "Kural / tanım": "Maden açılış seviyeleri: Madenler sayfası.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "157",
+    "Sektör": "Maden",
+    "Kural / tanım": "Çıkarma maliyetleri: Madenler sayfası.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "158",
+    "Sektör": "Maden",
+    "Kural / tanım": "Çıkarma süreleri: Madenler sayfası.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "159",
+    "Sektör": "Maden",
+    "Kural / tanım": "Referans fiyatlar: Madenler sayfası.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "160",
+    "Sektör": "Maden",
+    "Kural / tanım": "Saha başına bir çıkarma işlemi.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "161",
+    "Sektör": "Maden",
+    "Kural / tanım": "İşlem başına bir ürün.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "162",
+    "Sektör": "Maden",
+    "Kural / tanım": "Sınırsız rezerv.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "163",
+    "Sektör": "Maden",
+    "Kural / tanım": "Maliyet peşin.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "164",
+    "Sektör": "Maden",
+    "Kural / tanım": "Manuel toplama.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "165",
+    "Sektör": "Maden",
+    "Kural / tanım": "Depo doluysa bekler.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "166",
+    "Sektör": "Maden",
+    "Kural / tanım": "Toplu işlem.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "167",
+    "Sektör": "Maden",
+    "Kural / tanım": "Çevrimdışı devam.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "168",
+    "Sektör": "Maden",
+    "Kural / tanım": "İptalde iade yok.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "169",
+    "Sektör": "Maden",
+    "Kural / tanım": "Demir, bakır, alüminyum, çelik, gümüş işleme.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "170",
+    "Sektör": "Maden",
+    "Kural / tanım": "Dokuz metal/maden tesisi; Tesisler ve Reçeteler sayfaları.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "171",
+    "Sektör": "Maden",
+    "Kural / tanım": "Fabrika kuralları uygulanır.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "172",
+    "Sektör": "Orman",
+    "Kural / tanım": "Ormancılık seviye 8.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "173",
+    "Sektör": "Orman",
+    "Kural / tanım": "30000 TL karşılığı 5 alan.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "174",
+    "Sektör": "Orman",
+    "Kural / tanım": "Ek alan 15000 TL.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "175",
+    "Sektör": "Orman",
+    "Kural / tanım": "Sınırsız alan.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "176",
+    "Sektör": "Orman",
+    "Kural / tanım": "Kavak, çam, kayın, meşe, ceviz.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "177",
+    "Sektör": "Orman",
+    "Kural / tanım": "Açılış seviyeleri: Orman sayfası.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "178",
+    "Sektör": "Orman",
+    "Kural / tanım": "Dikim maliyetleri: Orman sayfası.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "179",
+    "Sektör": "Orman",
+    "Kural / tanım": "Büyüme süreleri: Orman sayfası.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "180",
+    "Sektör": "Orman",
+    "Kural / tanım": "Referans fiyatlar: Orman sayfası.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "181",
+    "Sektör": "Orman",
+    "Kural / tanım": "Bir tomruk; yeniden dikim gerekir.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "182",
+    "Sektör": "Orman",
+    "Kural / tanım": "Toplu ve manuel hasat, depo ve çevrimdışı kuralları.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "183",
+    "Sektör": "Orman",
+    "Kural / tanım": "Kereste, mobilya, kağıt fabrikaları.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "184",
+    "Sektör": "Orman",
+    "Kural / tanım": "Ortak depo ve dinamik pazar.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "185",
+    "Sektör": "Orman",
+    "Kural / tanım": "İstatistikler kaydedilir.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "186",
+    "Sektör": "İnşaat",
+    "Kural / tanım": "İnşaat seviye 10.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "187",
+    "Sektör": "İnşaat",
+    "Kural / tanım": "Ücretsiz arsa yok.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "188",
+    "Sektör": "İnşaat",
+    "Kural / tanım": "Arsa 100000 TL.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "189",
+    "Sektör": "İnşaat",
+    "Kural / tanım": "Sınırsız arsa.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "190",
+    "Sektör": "İnşaat",
+    "Kural / tanım": "Arsa başına bir bina.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "191",
+    "Sektör": "İnşaat",
+    "Kural / tanım": "Altı bina türü.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "192",
+    "Sektör": "İnşaat",
+    "Kural / tanım": "Açılış seviyeleri: İnşaat sayfası.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "193",
+    "Sektör": "İnşaat",
+    "Kural / tanım": "Bağımsız bölüm sayıları: İnşaat sayfası.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "194",
+    "Sektör": "İnşaat",
+    "Kural / tanım": "Nakit giderleri: İnşaat sayfası.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "195",
+    "Sektör": "İnşaat",
+    "Kural / tanım": "Süreler: İnşaat sayfası.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "196",
+    "Sektör": "İnşaat",
+    "Kural / tanım": "Malzemeler: İnşaat Malzemeleri sayfası.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "197",
+    "Sektör": "İnşaat",
+    "Kural / tanım": "Malzeme üretilebilir veya alınabilir.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "198",
+    "Sektör": "İnşaat",
+    "Kural / tanım": "Başlangıçta tüm malzeme, nakit ve arsa hazır olmalı.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "199",
+    "Sektör": "İnşaat",
+    "Kural / tanım": "Malzeme ve nakit peşin düşülür.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "200",
+    "Sektör": "İnşaat",
+    "Kural / tanım": "Arsa sayısı kadar eş zamanlı inşaat.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "201",
+    "Sektör": "İnşaat",
+    "Kural / tanım": "Ek makine veya kapasite gerekmez.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "202",
+    "Sektör": "İnşaat",
+    "Kural / tanım": "İptalde iade yok; arsa tekrar kullanılabilir.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "203",
+    "Sektör": "İnşaat",
+    "Kural / tanım": "Çevrimdışı devam.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "204",
+    "Sektör": "İnşaat",
+    "Kural / tanım": "Otomatik teslim.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "205",
+    "Sektör": "İnşaat",
+    "Kural / tanım": "Bağımsız bölümler oluşur.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "206",
+    "Sektör": "İnşaat",
+    "Kural / tanım": "Boş tutma, kiralama veya satış.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "207",
+    "Sektör": "İnşaat",
+    "Kural / tanım": "Referans satış fiyatları: Gayrimenkul sayfası, 423–428 güncel.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Önceki kural – güncellendi",
+    "Güncel bağlantı": "423–428"
+  },
+  {
+    "Kimlik": "208",
+    "Sektör": "İnşaat",
+    "Kural / tanım": "Alt sınır %50.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "209",
+    "Sektör": "İnşaat",
+    "Kural / tanım": "Üst sınır %150.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "210",
+    "Sektör": "İnşaat",
+    "Kural / tanım": "5 dakika fiyat güncellemesi.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "211",
+    "Sektör": "İnşaat",
+    "Kural / tanım": "Adım başına ±%5.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "212",
+    "Sektör": "İnşaat",
+    "Kural / tanım": "Tür bazında bağımsız sanal piyasa ve referansa dönüş.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "213",
+    "Sektör": "İnşaat",
+    "Kural / tanım": "Anında satış.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "214",
+    "Sektör": "İnşaat",
+    "Kural / tanım": "Ek satış ücreti yok.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "215",
+    "Sektör": "İnşaat",
+    "Kural / tanım": "Günlük sabit kira: Gayrimenkul sayfası, 423–428 güncel.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Önceki kural – güncellendi",
+    "Güncel bağlantı": "423–428"
+  },
+  {
+    "Kimlik": "216",
+    "Sektör": "İnşaat",
+    "Kural / tanım": "Sınırsız kiracı; anında kiralama.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "217",
+    "Sektör": "İnşaat",
+    "Kural / tanım": "24 saate orantılı kira; saatlik nakit.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "218",
+    "Sektör": "İnşaat",
+    "Kural / tanım": "Çevrimdışı kira.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "219",
+    "Sektör": "İnşaat",
+    "Kural / tanım": "İstendiğinde fesih; birikmiş kira korunur.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "220",
+    "Sektör": "İnşaat",
+    "Kural / tanım": "Kiralanmış bölüm satılırsa sözleşme sona erer.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "221",
+    "Sektör": "İnşaat",
+    "Kural / tanım": "Ek işletme gideri yok.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "222",
+    "Sektör": "İnşaat",
+    "Kural / tanım": "Boş arsa %75 bedelle satılır.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "223",
+    "Sektör": "İnşaat",
+    "Kural / tanım": "Tüm bölümler satılırsa bina ve arsa kaldırılır; ek bedel yok.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "224",
+    "Sektör": "İnşaat",
+    "Kural / tanım": "Portföy.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "225",
+    "Sektör": "İnşaat",
+    "Kural / tanım": "İstatistikler.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "226",
+    "Sektör": "Enerji",
+    "Kural / tanım": "Enerji seviye 15.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "227",
+    "Sektör": "Enerji",
+    "Kural / tanım": "Sekiz santral türü.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "228",
+    "Sektör": "Enerji",
+    "Kural / tanım": "Açılış seviyeleri: Enerji Santralleri sayfası.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "229",
+    "Sektör": "Enerji",
+    "Kural / tanım": "Referans fiyatlar: Enerji Santralleri sayfası.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "230",
+    "Sektör": "Enerji",
+    "Kural / tanım": "Günlük gelirler: Enerji Santralleri sayfası, 435–442 güncel.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Önceki kural – güncellendi",
+    "Güncel bağlantı": "435–442"
+  },
+  {
+    "Kimlik": "231",
+    "Sektör": "Enerji",
+    "Kural / tanım": "Sınırsız santral.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "232",
+    "Sektör": "Enerji",
+    "Kural / tanım": "Nakit ve malzeme gerekir.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "232.A",
+    "Sektör": "Enerji",
+    "Kural / tanım": "Dinamik alış fiyatına arsa ve malzeme maliyeti ayrıca eklenir.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "233",
+    "Sektör": "Enerji",
+    "Kural / tanım": "Yeterli seviye ve nakit.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "234",
+    "Sektör": "Enerji",
+    "Kural / tanım": "Arsa gerekir.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "234.A",
+    "Sektör": "Enerji",
+    "Kural / tanım": "Her santral bir arsa kullanır.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "234.B",
+    "Sektör": "Enerji",
+    "Kural / tanım": "İnşaat sektöründeki 100000 TL arsalar kullanılır.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "235",
+    "Sektör": "Enerji",
+    "Kural / tanım": "Malzeme gerekir.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "235.A",
+    "Sektör": "Enerji",
+    "Kural / tanım": "Malzeme miktarları Enerji Malzemeleri sayfasında.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "235.B",
+    "Sektör": "Enerji",
+    "Kural / tanım": "Nakit, arsa ve tüm malzemeler hazır olmalı.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "235.C",
+    "Sektör": "Enerji",
+    "Kural / tanım": "Satışta arsa dahil; malzeme iadesi yok.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "236",
+    "Sektör": "Enerji",
+    "Kural / tanım": "Anında etkinleşir.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "236.A",
+    "Sektör": "Enerji",
+    "Kural / tanım": "Kurulum anında tamamlanır.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "237",
+    "Sektör": "Enerji",
+    "Kural / tanım": "Otomatik üretim.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "238",
+    "Sektör": "Enerji",
+    "Kural / tanım": "Sabit günlük gelir.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "239",
+    "Sektör": "Enerji",
+    "Kural / tanım": "24 saate orantılı gelir.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "240",
+    "Sektör": "Enerji",
+    "Kural / tanım": "Saatlik nakit aktarımı.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "241",
+    "Sektör": "Enerji",
+    "Kural / tanım": "Çevrimdışı gelir.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "242",
+    "Sektör": "Enerji",
+    "Kural / tanım": "Geliştirme yok.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "243",
+    "Sektör": "Enerji",
+    "Kural / tanım": "Yakıt, personel, bakım gideri yok.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "244",
+    "Sektör": "Enerji",
+    "Kural / tanım": "Depo gerekmez (enerji çıktısı için).",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "245",
+    "Sektör": "Enerji",
+    "Kural / tanım": "Diğer tesislerde elektrik gideri yok.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "246",
+    "Sektör": "Enerji",
+    "Kural / tanım": "Alt fiyat sınırı %50.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "247",
+    "Sektör": "Enerji",
+    "Kural / tanım": "Üst fiyat sınırı %150.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "248",
+    "Sektör": "Enerji",
+    "Kural / tanım": "5 dakikada güncelleme.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "249",
+    "Sektör": "Enerji",
+    "Kural / tanım": "Adım başına ±%5.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "250",
+    "Sektör": "Enerji",
+    "Kural / tanım": "Tür bazında bağımsız sanal piyasa ve referansa dönüş.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "251",
+    "Sektör": "Enerji",
+    "Kural / tanım": "Alış fiyatı güncel satışın %10 üzerinde.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "252",
+    "Sektör": "Enerji",
+    "Kural / tanım": "Anında satış.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "253",
+    "Sektör": "Enerji",
+    "Kural / tanım": "Birikmiş gelir satışta ödenir.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "254",
+    "Sektör": "Enerji",
+    "Kural / tanım": "Portföy.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "255",
+    "Sektör": "Enerji",
+    "Kural / tanım": "İstatistikler.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "256",
+    "Sektör": "Banka",
+    "Kural / tanım": "Banka seviye 5.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "257",
+    "Sektör": "Banka",
+    "Kural / tanım": "Nakit vadesiz hesapta.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "258",
+    "Sektör": "Banka",
+    "Kural / tanım": "Vadesiz faiz yok.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "259",
+    "Sektör": "Banka",
+    "Kural / tanım": "Nakit tutarı kadar mevduat.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "260",
+    "Sektör": "Banka",
+    "Kural / tanım": "Minimum 1000 TL.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "261",
+    "Sektör": "Banka",
+    "Kural / tanım": "Vadeler 1/3/7/15/30/90 gün.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "262",
+    "Sektör": "Banka",
+    "Kural / tanım": "Mevduat oranları: Banka Mevduat sayfası, 449–454 güncel.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Önceki kural – güncellendi",
+    "Güncel bağlantı": "449–454"
+  },
+  {
+    "Kimlik": "263",
+    "Sektör": "Banka",
+    "Kural / tanım": "Basit faiz.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "264",
+    "Sektör": "Banka",
+    "Kural / tanım": "Sınırsız mevduat hesabı.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "265",
+    "Sektör": "Banka",
+    "Kural / tanım": "Vadede anapara ve faiz otomatik ödenir.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "266",
+    "Sektör": "Banka",
+    "Kural / tanım": "Erken kapamada yalnız anapara.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "267",
+    "Sektör": "Banka",
+    "Kural / tanım": "Otomatik yenileme yok.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "268",
+    "Sektör": "Banka",
+    "Kural / tanım": "Çevrimdışı işler.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "269",
+    "Sektör": "Banka",
+    "Kural / tanım": "Kredi seviye 5.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "270",
+    "Sektör": "Banka",
+    "Kural / tanım": "Kredi Limitleri sayfasındaki seviyeye bağlı limitler.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "271",
+    "Sektör": "Banka",
+    "Kural / tanım": "Pozitif net varlığın %50'si ve seviye limitinden düşük olanı.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "272",
+    "Sektör": "Banka",
+    "Kural / tanım": "Minimum kredi 1000 TL.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "273",
+    "Sektör": "Banka",
+    "Kural / tanım": "Vadeler 1/3/7/15/30/90 gün.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "274",
+    "Sektör": "Banka",
+    "Kural / tanım": "Kredi oranları: Banka Kredi sayfası, 449–454 güncel.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Önceki kural – güncellendi",
+    "Güncel bağlantı": "449–454"
+  },
+  {
+    "Kimlik": "275",
+    "Sektör": "Banka",
+    "Kural / tanım": "Basit faiz; başlangıçta sabitlenir.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "276",
+    "Sektör": "Banka",
+    "Kural / tanım": "Eşit günlük taksit.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "277",
+    "Sektör": "Banka",
+    "Kural / tanım": "Anında nakit.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "278",
+    "Sektör": "Banka",
+    "Kural / tanım": "Limit dahilinde birden fazla kredi.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "279",
+    "Sektör": "Banka",
+    "Kural / tanım": "24 saatte bir otomatik tahsilat.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "280",
+    "Sektör": "Banka",
+    "Kural / tanım": "Erken kapama kalan anapara ve birikmiş ödenmemiş faiz; ceza yok.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "281",
+    "Sektör": "Banka",
+    "Kural / tanım": "Nakit yetersizse gecikme.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "282",
+    "Sektör": "Banka",
+    "Kural / tanım": "Gecikmiş taksite günlük %0,5 basit faiz.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "283",
+    "Sektör": "Banka",
+    "Kural / tanım": "Gecikmede yeni kredi yok.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "284",
+    "Sektör": "Banka",
+    "Kural / tanım": "Haciz yok.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "285",
+    "Sektör": "Banka",
+    "Kural / tanım": "Çevrimdışı kronolojik işlem.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "286",
+    "Sektör": "Borsa",
+    "Kural / tanım": "Borsa seviye 10.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "287",
+    "Sektör": "Borsa",
+    "Kural / tanım": "15 kurgusal şirket: Borsa sayfası.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "288",
+    "Sektör": "Borsa",
+    "Kural / tanım": "Referansın %10–300 fiyat aralığı.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "289",
+    "Sektör": "Borsa",
+    "Kural / tanım": "3 dakikada güncelleme.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "290",
+    "Sektör": "Borsa",
+    "Kural / tanım": "Adım başına ±%10.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "291",
+    "Sektör": "Borsa",
+    "Kural / tanım": "Bağımsız sanal piyasa ve referansa dönüş.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "292",
+    "Sektör": "Borsa",
+    "Kural / tanım": "24/7 açık.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "293",
+    "Sektör": "Borsa",
+    "Kural / tanım": "Sınırsız arz; tam lot ve yeterli nakit.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "294",
+    "Sektör": "Borsa",
+    "Kural / tanım": "Sahip olunan hisse satılır.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "295",
+    "Sektör": "Borsa",
+    "Kural / tanım": "Alım ve satışta %0,10 komisyon.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "296",
+    "Sektör": "Borsa",
+    "Kural / tanım": "Anında manuel işlem; açığa satış, kaldıraç, otomatik işlem yok.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "297",
+    "Sektör": "Borsa",
+    "Kural / tanım": "Kesintisiz 7 gün elde tutmaya referansın %1'i temettü.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "298",
+    "Sektör": "Borsa",
+    "Kural / tanım": "Çevrimdışı işler.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "299",
+    "Sektör": "Borsa",
+    "Kural / tanım": "Portföy, ağırlıklı maliyet, değer, kâr/zarar, temettü ve 90 gün geçmiş.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "300",
+    "Sektör": "Borsa",
+    "Kural / tanım": "Nakit, mevduat, hisse, yatırım, borç ve net varlık tablosu.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "301",
+    "Sektör": "XP",
+    "Kural / tanım": "Başlangıç seviye",
+    "Değer": 1,
+    "Birim": "seviye",
+    "Kaynak": "V0.0.2.16 / Oyun Kuralları",
+    "Durum": "Dosyadaki onay kaydı",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "302",
+    "Sektör": "XP",
+    "Kural / tanım": "Başlangıç XP",
+    "Değer": 0,
+    "Birim": "XP",
+    "Kaynak": "V0.0.2.16 / Oyun Kuralları",
+    "Durum": "Dosyadaki onay kaydı",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "303",
+    "Sektör": "XP",
+    "Kural / tanım": "Seviye sınırı",
+    "Değer": "Sınırsız",
+    "Birim": null,
+    "Kaynak": "V0.0.2.16 / Oyun Kuralları",
+    "Durum": "Dosyadaki onay kaydı",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "304",
+    "Sektör": "XP",
+    "Kural / tanım": "Sonraki seviye XP",
+    "Değer": "round(100 * level^1.7)",
+    "Birim": "XP",
+    "Kaynak": "V0.0.2.16 / Oyun Kuralları",
+    "Durum": "Önceki kural – güncellendi",
+    "Güncel bağlantı": "467"
+  },
+  {
+    "Kimlik": "305",
+    "Sektör": "XP",
+    "Kural / tanım": "Otomatik seviye",
+    "Değer": "Evet",
+    "Birim": null,
+    "Kaynak": "V0.0.2.16 / Oyun Kuralları",
+    "Durum": "Dosyadaki onay kaydı",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "306",
+    "Sektör": "XP",
+    "Kural / tanım": "Fazla XP devri",
+    "Değer": "Evet",
+    "Birim": null,
+    "Kaynak": "V0.0.2.16 / Oyun Kuralları",
+    "Durum": "Dosyadaki onay kaydı",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "307",
+    "Sektör": "XP",
+    "Kural / tanım": "Çoklu seviye atlama",
+    "Değer": "Evet",
+    "Birim": null,
+    "Kaynak": "V0.0.2.16 / Oyun Kuralları",
+    "Durum": "Dosyadaki onay kaydı",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "308",
+    "Sektör": "XP",
+    "Kural / tanım": "Seviye kaybı",
+    "Değer": "Hayır",
+    "Birim": null,
+    "Kaynak": "V0.0.2.16 / Oyun Kuralları",
+    "Durum": "Dosyadaki onay kaydı",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "309",
+    "Sektör": "XP",
+    "Kural / tanım": "Hasat",
+    "Değer": 0.1,
+    "Birim": "oran",
+    "Kaynak": "V0.0.2.16 / Oyun Kuralları",
+    "Durum": "Dosyadaki onay kaydı",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "310",
+    "Sektör": "XP",
+    "Kural / tanım": "Depoya aktarılan fabrika çıktısı",
+    "Değer": 0.1,
+    "Birim": "oran",
+    "Kaynak": "V0.0.2.16 / Oyun Kuralları",
+    "Durum": "Dosyadaki onay kaydı",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "311",
+    "Sektör": "XP",
+    "Kural / tanım": "Şehir tüketim referans geliri",
+    "Değer": 0.1,
+    "Birim": "oran",
+    "Kaynak": "V0.0.2.16 / Oyun Kuralları",
+    "Durum": "Dosyadaki onay kaydı",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "312",
+    "Sektör": "XP",
+    "Kural / tanım": "Toplanan maden",
+    "Değer": 0.1,
+    "Birim": "oran",
+    "Kaynak": "V0.0.2.16 / Oyun Kuralları",
+    "Durum": "Dosyadaki onay kaydı",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "313",
+    "Sektör": "XP",
+    "Kural / tanım": "Hasat edilen tomruk",
+    "Değer": 0.1,
+    "Birim": "oran",
+    "Kaynak": "V0.0.2.16 / Oyun Kuralları",
+    "Durum": "Dosyadaki onay kaydı",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "314",
+    "Sektör": "XP",
+    "Kural / tanım": "Pozitif net lojistik geliri",
+    "Değer": 0.05,
+    "Birim": "oran",
+    "Kaynak": "V0.0.2.16 / Oyun Kuralları",
+    "Durum": "Dosyadaki onay kaydı",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "315",
+    "Sektör": "XP",
+    "Kural / tanım": "Tamamlanan inşaat nakit gideri",
+    "Değer": 0.01,
+    "Birim": "oran",
+    "Kaynak": "V0.0.2.16 / Oyun Kuralları",
+    "Durum": "Dosyadaki onay kaydı",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "316",
+    "Sektör": "XP",
+    "Kural / tanım": "Tesis türü ilk alış",
+    "Değer": 0.001,
+    "Birim": "oran",
+    "Kaynak": "V0.0.2.16 / Oyun Kuralları",
+    "Durum": "Dosyadaki onay kaydı",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "317",
+    "Sektör": "XP",
+    "Kural / tanım": "Tesis geliştirme",
+    "Değer": 0.001,
+    "Birim": "oran",
+    "Kaynak": "V0.0.2.16 / Oyun Kuralları",
+    "Durum": "Dosyadaki onay kaydı",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "318",
+    "Sektör": "XP",
+    "Kural / tanım": "Santral türü ilk kurulum referans değeri",
+    "Değer": 0.001,
+    "Birim": "oran",
+    "Kaynak": "V0.0.2.16 / Oyun Kuralları",
+    "Durum": "Dosyadaki onay kaydı",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "319",
+    "Sektör": "XP",
+    "Kural / tanım": "Bağımsız tamamlanan uygun işlem minimum XP",
+    "Değer": 1,
+    "Birim": "XP",
+    "Kaynak": "V0.0.2.16 / Oyun Kuralları",
+    "Durum": "Dosyadaki onay kaydı",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "320",
+    "Sektör": "XP",
+    "Kural / tanım": "Bağımsız işlem yuvarlama",
+    "Değer": "En yakın tam sayı",
+    "Birim": null,
+    "Kaynak": "V0.0.2.16 / Oyun Kuralları",
+    "Durum": "Dosyadaki onay kaydı",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "321",
+    "Sektör": "XP",
+    "Kural / tanım": "Ürün XP fiyatı",
+    "Değer": "Referans",
+    "Birim": null,
+    "Kaynak": "V0.0.2.16 / Oyun Kuralları",
+    "Durum": "Dosyadaki onay kaydı",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "322",
+    "Sektör": "XP",
+    "Kural / tanım": "Ticaret XP",
+    "Değer": "Hayır; belirtilen ilk yatırım hariç",
+    "Birim": null,
+    "Kaynak": "V0.0.2.16 / Oyun Kuralları",
+    "Durum": "Dosyadaki onay kaydı",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "323",
+    "Sektör": "XP",
+    "Kural / tanım": "Pasif gelir XP",
+    "Değer": "Hayır",
+    "Birim": null,
+    "Kaynak": "V0.0.2.16 / Oyun Kuralları",
+    "Durum": "Dosyadaki onay kaydı",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "324",
+    "Sektör": "XP",
+    "Kural / tanım": "İptal XP",
+    "Değer": "Hayır",
+    "Birim": null,
+    "Kaynak": "V0.0.2.16 / Oyun Kuralları",
+    "Durum": "Dosyadaki onay kaydı",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "325",
+    "Sektör": "XP",
+    "Kural / tanım": "Çevrimdışı uygun XP",
+    "Değer": "Evet",
+    "Birim": null,
+    "Kaynak": "V0.0.2.16 / Oyun Kuralları",
+    "Durum": "Dosyadaki onay kaydı",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "326",
+    "Sektör": "XP",
+    "Kural / tanım": "Seviye nakit ödülü katsayısı",
+    "Değer": 100,
+    "Birim": "TL/seviye",
+    "Kaynak": "V0.0.2.16 / Oyun Kuralları",
+    "Durum": "Dosyadaki onay kaydı",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "327",
+    "Sektör": "XP",
+    "Kural / tanım": "10 katı seviyelerde ödül çarpanı",
+    "Değer": 5,
+    "Birim": "çarpan",
+    "Kaynak": "V0.0.2.16 / Oyun Kuralları",
+    "Durum": "Dosyadaki onay kaydı",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "328",
+    "Sektör": "XP",
+    "Kural / tanım": "Otomatik tek sefer ödül",
+    "Değer": "Evet",
+    "Birim": null,
+    "Kaynak": "V0.0.2.16 / Oyun Kuralları",
+    "Durum": "Dosyadaki onay kaydı",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "329",
+    "Sektör": "XP",
+    "Kural / tanım": "Açılan içerikler korunur",
+    "Değer": "Evet",
+    "Birim": null,
+    "Kaynak": "V0.0.2.16 / Oyun Kuralları",
+    "Durum": "Dosyadaki onay kaydı",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "330",
+    "Sektör": "XP",
+    "Kural / tanım": "Açılış bildirimi",
+    "Değer": "Evet",
+    "Birim": null,
+    "Kaynak": "V0.0.2.16 / Oyun Kuralları",
+    "Durum": "Dosyadaki onay kaydı",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "331",
+    "Sektör": "XP",
+    "Kural / tanım": "Unvanlar",
+    "Değer": "Oyuncu Unvanları",
+    "Birim": null,
+    "Kaynak": "V0.0.2.16 / Oyun Kuralları",
+    "Durum": "Dosyadaki onay kaydı",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "332",
+    "Sektör": "XP",
+    "Kural / tanım": "Unvan etkisi",
+    "Değer": "Kozmetik",
+    "Birim": null,
+    "Kaynak": "V0.0.2.16 / Oyun Kuralları",
+    "Durum": "Dosyadaki onay kaydı",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "333",
+    "Sektör": "XP",
+    "Kural / tanım": "Başarım sayısı",
+    "Değer": 15,
+    "Birim": "adet",
+    "Kaynak": "V0.0.2.16 / Oyun Kuralları",
+    "Durum": "Dosyadaki onay kaydı",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "334",
+    "Sektör": "XP",
+    "Kural / tanım": "Başarım ödülü",
+    "Değer": "Otomatik tek sefer",
+    "Birim": null,
+    "Kaynak": "V0.0.2.16 / Oyun Kuralları",
+    "Durum": "Dosyadaki onay kaydı",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "335",
+    "Sektör": "XP",
+    "Kural / tanım": "Profil istatistikleri",
+    "Değer": "Evet",
+    "Birim": null,
+    "Kaynak": "V0.0.2.16 / Oyun Kuralları",
+    "Durum": "Dosyadaki onay kaydı",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "336",
+    "Sektör": "Teknik",
+    "Kural / tanım": "Android ilk platform.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "337",
+    "Sektör": "Teknik",
+    "Kural / tanım": "Flutter.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "338",
+    "Sektör": "Teknik",
+    "Kural / tanım": "Dart.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "339",
+    "Sektör": "Teknik",
+    "Kural / tanım": "SQLite.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "340",
+    "Sektör": "Teknik",
+    "Kural / tanım": "Drift.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "341",
+    "Sektör": "Teknik",
+    "Kural / tanım": "Riverpod.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "342",
+    "Sektör": "Teknik",
+    "Kural / tanım": "Bağımsız sektör modülleri.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "343",
+    "Sektör": "Teknik",
+    "Kural / tanım": "İş mantığı arayüzden bağımsız.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "344",
+    "Sektör": "Teknik",
+    "Kural / tanım": "Merkezi veri parametreleri.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "345",
+    "Sektör": "Teknik",
+    "Kural / tanım": "Excel kaynak veri.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "346",
+    "Sektör": "Teknik",
+    "Kural / tanım": "Python ile Excel doğrulama ve JSON dönüşümü.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "347",
+    "Sektör": "Teknik",
+    "Kural / tanım": "Otomatik veri kontrolleri.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "348",
+    "Sektör": "Teknik",
+    "Kural / tanım": "Benzersiz kimlikler.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "349",
+    "Sektör": "Teknik",
+    "Kural / tanım": "Tanımlar ve oyuncu verileri ayrı.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "350",
+    "Sektör": "Teknik",
+    "Kural / tanım": "Yabancı anahtarlar.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "351",
+    "Sektör": "Teknik",
+    "Kural / tanım": "Para tam sayı kuruş.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "352",
+    "Sektör": "Teknik",
+    "Kural / tanım": "Stok tam sayı.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "353",
+    "Sektör": "Teknik",
+    "Kural / tanım": "UTC zaman.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "354",
+    "Sektör": "Teknik",
+    "Kural / tanım": "Gerçek zaman.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "355",
+    "Sektör": "Teknik",
+    "Kural / tanım": "Sürekli arka plan işlemi yok.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "356",
+    "Sektör": "Teknik",
+    "Kural / tanım": "Açılışta telafi hesaplaması.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "357",
+    "Sektör": "Teknik",
+    "Kural / tanım": "Yapay çevrimdışı süre sınırı yok.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "358",
+    "Sektör": "Teknik",
+    "Kural / tanım": "Kronolojik işleme.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "359",
+    "Sektör": "Teknik",
+    "Kural / tanım": "Tekrar işlemeye dayanıklı işlemler.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "360",
+    "Sektör": "Teknik",
+    "Kural / tanım": "Şüpheli saat değişikliklerini tespit etmeye çalış.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "361",
+    "Sektör": "Teknik",
+    "Kural / tanım": "Ortak fiyat motoru.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "362",
+    "Sektör": "Teknik",
+    "Kural / tanım": "Bağımsız piyasa parametreleri.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "363",
+    "Sektör": "Teknik",
+    "Kural / tanım": "Rastgele sayı üretici durumunu sakla.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "364",
+    "Sektör": "Teknik",
+    "Kural / tanım": "Otomatik kayıt.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "365",
+    "Sektör": "Teknik",
+    "Kural / tanım": "Atomik işlemler.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "366",
+    "Sektör": "Teknik",
+    "Kural / tanım": "Hata durumunda geri alma.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "367",
+    "Sektör": "Teknik",
+    "Kural / tanım": "Çalıştırmada 24 saat geçmişse otomatik yedek.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "368",
+    "Sektör": "Teknik",
+    "Kural / tanım": "Son 7 otomatik yedek.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "369",
+    "Sektör": "Teknik",
+    "Kural / tanım": "Sınırsız manuel yedek.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "370",
+    "Sektör": "Teknik",
+    "Kural / tanım": "Dışa aktarım.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "371",
+    "Sektör": "Teknik",
+    "Kural / tanım": "Geri yükleme doğrulaması.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "372",
+    "Sektör": "Teknik",
+    "Kural / tanım": "Veritabanı sürüm geçişleri.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "373",
+    "Sektör": "Teknik",
+    "Kural / tanım": "Çevrimdışı kullanım.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "374",
+    "Sektör": "Teknik",
+    "Kural / tanım": "Hesap veya sunucu yok.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "375",
+    "Sektör": "Teknik",
+    "Kural / tanım": "Türkçe arayüz.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "376",
+    "Sektör": "Teknik",
+    "Kural / tanım": "Dikey ekran.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "377",
+    "Sektör": "Teknik",
+    "Kural / tanım": "Açık ve koyu tema.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "378",
+    "Sektör": "Teknik",
+    "Kural / tanım": "Merkezi ana ekran.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "379",
+    "Sektör": "Teknik",
+    "Kural / tanım": "Kilitli sektörlerde açılış seviyesi gösterilir.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "380",
+    "Sektör": "Teknik",
+    "Kural / tanım": "Açılış telafisi arayüzü kilitlemez.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "381",
+    "Sektör": "Teknik",
+    "Kural / tanım": "Birim ve entegrasyon testleri.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "382",
+    "Sektör": "Teknik",
+    "Kural / tanım": "Ekonomik simülasyonlar.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "383",
+    "Sektör": "Teknik",
+    "Kural / tanım": "Git ve GitHub.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "384",
+    "Sektör": "Teknik",
+    "Kural / tanım": "Dokümantasyon.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "385",
+    "Sektör": "Teknik",
+    "Kural / tanım": "Test ve kararlı APK.",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "Önceki konuşma karar özeti",
+    "Durum": "Özetten aktarıldı – kaynak teyidi gerekli",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "386",
+    "Sektör": "Veri",
+    "Kural / tanım": "Arı Kovanı kaynak fiyatı yalnız Bal içindir",
+    "Değer": 35,
+    "Birim": "TL/adet",
+    "Kaynak": "V0.0.2.16 / Oyun Kuralları",
+    "Durum": "Dosyadaki onay kaydı",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "387",
+    "Sektör": "Veri",
+    "Kural / tanım": "Balmumu bağımsız fiyatlandırılır",
+    "Değer": "Evet",
+    "Birim": null,
+    "Kaynak": "V0.0.2.16 / Oyun Kuralları",
+    "Durum": "Dosyadaki onay kaydı",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "388",
+    "Sektör": "Veri",
+    "Kural / tanım": "Balmumu referans satış fiyatı",
+    "Değer": 150,
+    "Birim": "TL/adet",
+    "Kaynak": "V0.0.2.16 / Oyun Kuralları",
+    "Durum": "Dosyadaki onay kaydı",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "389",
+    "Sektör": "Veri",
+    "Kural / tanım": "Sera mahsullerinde Bahçe referans fiyatı",
+    "Değer": "Evet",
+    "Birim": null,
+    "Kaynak": "V0.0.2.16 / Oyun Kuralları",
+    "Durum": "Dosyadaki onay kaydı",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "390",
+    "Sektör": "Veri",
+    "Kural / tanım": "Bahçe ve Sera ortak ürün kimliği ve stok kullanır",
+    "Değer": "Evet",
+    "Birim": null,
+    "Kaynak": "V0.0.2.16 / Oyun Kuralları",
+    "Durum": "Dosyadaki onay kaydı",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "391",
+    "Sektör": "Veri",
+    "Kural / tanım": "10 metal reçetesi",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "V0.0.2.16 / Oyun Kuralları",
+    "Durum": "Dosyadaki onay kaydı",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "392",
+    "Sektör": "Veri",
+    "Kural / tanım": "Metal ürün referans fiyatları",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "V0.0.2.16 / Oyun Kuralları",
+    "Durum": "Dosyadaki onay kaydı",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "393",
+    "Sektör": "Veri",
+    "Kural / tanım": "Orman tesis maliyetleri ve seviyeleri",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "V0.0.2.16 / Oyun Kuralları",
+    "Durum": "Dosyadaki onay kaydı",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "394",
+    "Sektör": "Veri",
+    "Kural / tanım": "5 kereste reçetesi",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "V0.0.2.16 / Oyun Kuralları",
+    "Durum": "Dosyadaki onay kaydı",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "395",
+    "Sektör": "Veri",
+    "Kural / tanım": "Kereste 200 TL",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "V0.0.2.16 / Oyun Kuralları",
+    "Durum": "Dosyadaki onay kaydı",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "396",
+    "Sektör": "Veri",
+    "Kural / tanım": "Ortak kereste kimliği",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "V0.0.2.16 / Oyun Kuralları",
+    "Durum": "Dosyadaki onay kaydı",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "397",
+    "Sektör": "Veri",
+    "Kural / tanım": "Kağıt reçetesi ve 80 TL",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "V0.0.2.16 / Oyun Kuralları",
+    "Durum": "Dosyadaki onay kaydı",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "398",
+    "Sektör": "Veri",
+    "Kural / tanım": "Mobilya reçetesi ve 1500 TL",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "V0.0.2.16 / Oyun Kuralları",
+    "Durum": "Dosyadaki onay kaydı",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "399",
+    "Sektör": "Veri",
+    "Kural / tanım": "Bağımsız pazar alış seviyesi",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "V0.0.2.16 / Oyun Kuralları",
+    "Durum": "Dosyadaki onay kaydı",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "400",
+    "Sektör": "Veri",
+    "Kural / tanım": "Yatırım açıldığında malzemeler satın alınabilir",
+    "Değer": null,
+    "Birim": null,
+    "Kaynak": "V0.0.2.16 / Oyun Kuralları",
+    "Durum": "Dosyadaki onay kaydı",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "401",
+    "Sektör": "Üretim dengesi",
+    "Kural / tanım": "Zararlı reçeteler incelensin",
+    "Değer": "Evet",
+    "Birim": null,
+    "Kaynak": "V0.0.2.16 / Oyun Kuralları",
+    "Durum": "Dosyadaki onay kaydı",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "402",
+    "Sektör": "Üretim dengesi",
+    "Kural / tanım": "Sera ekonomisi incelensin",
+    "Değer": "Evet",
+    "Birim": null,
+    "Kaynak": "V0.0.2.16 / Oyun Kuralları",
+    "Durum": "Dosyadaki onay kaydı",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "403",
+    "Sektör": "Üretim dengesi",
+    "Kural / tanım": "İnşaat ekonomisi incelensin",
+    "Değer": "Evet",
+    "Birim": null,
+    "Kaynak": "V0.0.2.16 / Oyun Kuralları",
+    "Durum": "Dosyadaki onay kaydı",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "404",
+    "Sektör": "Üretim dengesi",
+    "Kural / tanım": "Enerji ekonomisi incelensin",
+    "Değer": "Evet",
+    "Birim": null,
+    "Kaynak": "V0.0.2.16 / Oyun Kuralları",
+    "Durum": "Dosyadaki onay kaydı",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "405",
+    "Sektör": "Üretim dengesi",
+    "Kural / tanım": "Banka ekonomisi incelensin",
+    "Değer": "Evet",
+    "Birim": null,
+    "Kaynak": "V0.0.2.16 / Oyun Kuralları",
+    "Durum": "Dosyadaki onay kaydı",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "406",
+    "Sektör": "Üretim dengesi",
+    "Kural / tanım": "XP dengesi incelensin",
+    "Değer": "Evet",
+    "Birim": null,
+    "Kaynak": "V0.0.2.16 / Oyun Kuralları",
+    "Durum": "Dosyadaki onay kaydı",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "407",
+    "Sektör": "Üretim dengesi",
+    "Kural / tanım": "Dinamik piyasa katsayıları belirlensin",
+    "Değer": "Evet",
+    "Birim": null,
+    "Kaynak": "V0.0.2.16 / Oyun Kuralları",
+    "Durum": "Dosyadaki onay kaydı",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "408",
+    "Sektör": "Üretim dengesi",
+    "Kural / tanım": "Depo maliyetleri analize dahil edilsin",
+    "Değer": "Evet",
+    "Birim": null,
+    "Kaynak": "V0.0.2.16 / Oyun Kuralları",
+    "Durum": "Dosyadaki onay kaydı",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "409",
+    "Sektör": "Üretim dengesi",
+    "Kural / tanım": "Hayvan yemi referans fiyatı 60 TL korunur",
+    "Değer": "Evet",
+    "Birim": null,
+    "Kaynak": "V0.0.2.16 / Oyun Kuralları",
+    "Durum": "Dosyadaki onay kaydı",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "410",
+    "Sektör": "Üretim dengesi",
+    "Kural / tanım": "2 Arpa → 5 Hayvan yemi",
+    "Değer": "Evet",
+    "Birim": null,
+    "Kaynak": "V0.0.2.16 / Oyun Kuralları",
+    "Durum": "Dosyadaki onay kaydı",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "411",
+    "Sektör": "Üretim dengesi",
+    "Kural / tanım": "8 Arpa → 17 Hayvan yemi",
+    "Değer": "Evet",
+    "Birim": null,
+    "Kaynak": "V0.0.2.16 / Oyun Kuralları",
+    "Durum": "Dosyadaki onay kaydı",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "412",
+    "Sektör": "Üretim dengesi",
+    "Kural / tanım": "160 Arpa → 340 Hayvan yemi",
+    "Değer": "Evet",
+    "Birim": null,
+    "Kaynak": "V0.0.2.16 / Oyun Kuralları",
+    "Durum": "Dosyadaki onay kaydı",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "413",
+    "Sektör": "Üretim dengesi",
+    "Kural / tanım": "40 Arpa → 85 Hayvan yemi",
+    "Değer": "Evet",
+    "Birim": null,
+    "Kaynak": "V0.0.2.16 / Oyun Kuralları",
+    "Durum": "Dosyadaki onay kaydı",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "414",
+    "Sektör": "Üretim dengesi",
+    "Kural / tanım": "1 Doğal gübre → 50 Buğday",
+    "Değer": "Evet",
+    "Birim": null,
+    "Kaynak": "V0.0.2.16 / Oyun Kuralları",
+    "Durum": "Dosyadaki onay kaydı",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "415",
+    "Sektör": "Üretim dengesi",
+    "Kural / tanım": "1 Doğal gübre → 26 Domates",
+    "Değer": "Evet",
+    "Birim": null,
+    "Kaynak": "V0.0.2.16 / Oyun Kuralları",
+    "Durum": "Dosyadaki onay kaydı",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "416",
+    "Sektör": "Üretim dengesi",
+    "Kural / tanım": "2 Doğal gübre → 40 Marul",
+    "Değer": "Evet",
+    "Birim": null,
+    "Kaynak": "V0.0.2.16 / Oyun Kuralları",
+    "Durum": "Dosyadaki onay kaydı",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "417",
+    "Sektör": "Üretim dengesi",
+    "Kural / tanım": "2 Doğal gübre → 23 Kapya Biber",
+    "Değer": "Evet",
+    "Birim": null,
+    "Kaynak": "V0.0.2.16 / Oyun Kuralları",
+    "Durum": "Dosyadaki onay kaydı",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "418",
+    "Sektör": "Üretim dengesi",
+    "Kural / tanım": "2 Doğal gübre → 20 Havuç",
+    "Değer": "Evet",
+    "Birim": null,
+    "Kaynak": "V0.0.2.16 / Oyun Kuralları",
+    "Durum": "Dosyadaki onay kaydı",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "419",
+    "Sektör": "Üretim dengesi",
+    "Kural / tanım": "3 Doğal gübre → 8 Avokado",
+    "Değer": "Evet",
+    "Birim": null,
+    "Kaynak": "V0.0.2.16 / Oyun Kuralları",
+    "Durum": "Dosyadaki onay kaydı",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "420",
+    "Sektör": "Üretim dengesi",
+    "Kural / tanım": "10 Ayçiçeği → 40 Bal + 40 Balmumu",
+    "Değer": "Evet",
+    "Birim": null,
+    "Kaynak": "V0.0.2.16 / Oyun Kuralları",
+    "Durum": "Dosyadaki onay kaydı",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "421",
+    "Sektör": "Üretim dengesi",
+    "Kural / tanım": "Üretim süreleri korunur",
+    "Değer": "Evet",
+    "Birim": null,
+    "Kaynak": "V0.0.2.16 / Oyun Kuralları",
+    "Durum": "Dosyadaki onay kaydı",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "422",
+    "Sektör": "Üretim dengesi",
+    "Kural / tanım": "Referans satış fiyatları korunur",
+    "Değer": "Evet",
+    "Birim": null,
+    "Kaynak": "V0.0.2.16 / Oyun Kuralları",
+    "Durum": "Dosyadaki onay kaydı",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "423",
+    "Sektör": "İnşaat dengesi",
+    "Kural / tanım": "Müstakil Ev",
+    "Değer": "295000 TL satış; 1400 TL günlük kira",
+    "Birim": null,
+    "Kaynak": "V0.0.2.16 / Oyun Kuralları",
+    "Durum": "Dosyadaki onay kaydı",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "424",
+    "Sektör": "İnşaat dengesi",
+    "Kural / tanım": "Küçük Apartman",
+    "Değer": "180000 TL satış; 900 TL günlük kira",
+    "Birim": null,
+    "Kaynak": "V0.0.2.16 / Oyun Kuralları",
+    "Durum": "Dosyadaki onay kaydı",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "425",
+    "Sektör": "İnşaat dengesi",
+    "Kural / tanım": "Orta Apartman",
+    "Değer": "160000 TL satış; 800 TL günlük kira",
+    "Birim": null,
+    "Kaynak": "V0.0.2.16 / Oyun Kuralları",
+    "Durum": "Dosyadaki onay kaydı",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "426",
+    "Sektör": "İnşaat dengesi",
+    "Kural / tanım": "Büyük Apartman",
+    "Değer": "160000 TL satış; 900 TL günlük kira",
+    "Birim": null,
+    "Kaynak": "V0.0.2.16 / Oyun Kuralları",
+    "Durum": "Dosyadaki onay kaydı",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "427",
+    "Sektör": "İnşaat dengesi",
+    "Kural / tanım": "Rezidans",
+    "Değer": "170000 TL satış; 1100 TL günlük kira",
+    "Birim": null,
+    "Kaynak": "V0.0.2.16 / Oyun Kuralları",
+    "Durum": "Dosyadaki onay kaydı",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "428",
+    "Sektör": "İnşaat dengesi",
+    "Kural / tanım": "İş Merkezi",
+    "Değer": "395000 TL satış; 2650 TL günlük kira",
+    "Birim": null,
+    "Kaynak": "V0.0.2.16 / Oyun Kuralları",
+    "Durum": "Dosyadaki onay kaydı",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "429",
+    "Sektör": "İnşaat dengesi",
+    "Kural / tanım": "Nakit giderleri ve malzeme miktarları korunur",
+    "Değer": "Evet",
+    "Birim": null,
+    "Kaynak": "V0.0.2.16 / Oyun Kuralları",
+    "Durum": "Dosyadaki onay kaydı",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "430",
+    "Sektör": "İnşaat dengesi",
+    "Kural / tanım": "Arsa fiyatı sabit 100.000 TL",
+    "Değer": "Evet",
+    "Birim": null,
+    "Kaynak": "V0.0.2.16 / Oyun Kuralları",
+    "Durum": "Dosyadaki onay kaydı",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "431",
+    "Sektör": "İnşaat dengesi",
+    "Kural / tanım": "İnşaat süreleri korunur",
+    "Değer": "Evet",
+    "Birim": null,
+    "Kaynak": "V0.0.2.16 / Oyun Kuralları",
+    "Durum": "Dosyadaki onay kaydı",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "432",
+    "Sektör": "İnşaat dengesi",
+    "Kural / tanım": "Açılış seviyeleri ve bölüm sayıları korunur",
+    "Değer": "Evet",
+    "Birim": null,
+    "Kaynak": "V0.0.2.16 / Oyun Kuralları",
+    "Durum": "Dosyadaki onay kaydı",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "433",
+    "Sektör": "İnşaat dengesi",
+    "Kural / tanım": "Gayrimenkul fiyatı %50–150; 5 dk; azami %5 değişim",
+    "Değer": "Evet",
+    "Birim": null,
+    "Kaynak": "V0.0.2.16 / Oyun Kuralları",
+    "Durum": "Dosyadaki onay kaydı",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "434",
+    "Sektör": "İnşaat dengesi",
+    "Kural / tanım": "Depo geliştirme kalıcı yatırım olarak ayrı hesaplanır",
+    "Değer": "Evet",
+    "Birim": null,
+    "Kaynak": "V0.0.2.16 / Oyun Kuralları",
+    "Durum": "Dosyadaki onay kaydı",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "435",
+    "Sektör": "Enerji dengesi",
+    "Kural / tanım": "GES günlük gelir",
+    "Değer": 3100,
+    "Birim": "TL/gün",
+    "Kaynak": "V0.0.2.16 / Oyun Kuralları",
+    "Durum": "Dosyadaki onay kaydı",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "436",
+    "Sektör": "Enerji dengesi",
+    "Kural / tanım": "RES günlük gelir",
+    "Değer": 7000,
+    "Birim": "TL/gün",
+    "Kaynak": "V0.0.2.16 / Oyun Kuralları",
+    "Durum": "Dosyadaki onay kaydı",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "437",
+    "Sektör": "Enerji dengesi",
+    "Kural / tanım": "BES günlük gelir",
+    "Değer": 14000,
+    "Birim": "TL/gün",
+    "Kaynak": "V0.0.2.16 / Oyun Kuralları",
+    "Durum": "Dosyadaki onay kaydı",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "438",
+    "Sektör": "Enerji dengesi",
+    "Kural / tanım": "JES günlük gelir",
+    "Değer": 29000,
+    "Birim": "TL/gün",
+    "Kaynak": "V0.0.2.16 / Oyun Kuralları",
+    "Durum": "Dosyadaki onay kaydı",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "439",
+    "Sektör": "Enerji dengesi",
+    "Kural / tanım": "HES günlük gelir",
+    "Değer": 55000,
+    "Birim": "TL/gün",
+    "Kaynak": "V0.0.2.16 / Oyun Kuralları",
+    "Durum": "Dosyadaki onay kaydı",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "440",
+    "Sektör": "Enerji dengesi",
+    "Kural / tanım": "Doğal Gaz günlük gelir",
+    "Değer": 120000,
+    "Birim": "TL/gün",
+    "Kaynak": "V0.0.2.16 / Oyun Kuralları",
+    "Durum": "Dosyadaki onay kaydı",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "441",
+    "Sektör": "Enerji dengesi",
+    "Kural / tanım": "Termik günlük gelir",
+    "Değer": 305000,
+    "Birim": "TL/gün",
+    "Kaynak": "V0.0.2.16 / Oyun Kuralları",
+    "Durum": "Dosyadaki onay kaydı",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "442",
+    "Sektör": "Enerji dengesi",
+    "Kural / tanım": "NES günlük gelir",
+    "Değer": 1300000,
+    "Birim": "TL/gün",
+    "Kaynak": "V0.0.2.16 / Oyun Kuralları",
+    "Durum": "Dosyadaki onay kaydı",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "443",
+    "Sektör": "Enerji dengesi",
+    "Kural / tanım": "Santral referans fiyatları korunur",
+    "Değer": "Evet",
+    "Birim": null,
+    "Kaynak": "V0.0.2.16 / Oyun Kuralları",
+    "Durum": "Dosyadaki onay kaydı",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "444",
+    "Sektör": "Enerji dengesi",
+    "Kural / tanım": "Kurulum malzemeleri ve miktarları korunur",
+    "Değer": "Evet",
+    "Birim": null,
+    "Kaynak": "V0.0.2.16 / Oyun Kuralları",
+    "Durum": "Dosyadaki onay kaydı",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "445",
+    "Sektör": "Enerji dengesi",
+    "Kural / tanım": "Arsa 100.000 TL, anında kurulum ve açılış seviyeleri korunur",
+    "Değer": "Evet",
+    "Birim": null,
+    "Kaynak": "V0.0.2.16 / Oyun Kuralları",
+    "Durum": "Dosyadaki onay kaydı",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "446",
+    "Sektör": "Enerji dengesi",
+    "Kural / tanım": "Dinamik fiyat %50–150; 5 dk; en fazla %5 değişim; %10 alış primi",
+    "Değer": "Evet",
+    "Birim": null,
+    "Kaynak": "V0.0.2.16 / Oyun Kuralları",
+    "Durum": "Dosyadaki onay kaydı",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "447",
+    "Sektör": "Enerji dengesi",
+    "Kural / tanım": "Saatlik otomatik ve çevrimdışı gelir; kuruş farkı sonraki ödemeye devredilir",
+    "Değer": "Evet",
+    "Birim": null,
+    "Kaynak": "V0.0.2.16 / Oyun Kuralları",
+    "Durum": "Dosyadaki onay kaydı",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "448",
+    "Sektör": "Enerji dengesi",
+    "Kural / tanım": "Depo yatırımı ayrı hesaplanır; üstel maliyet artışı yeniden incelenecek",
+    "Değer": "Evet",
+    "Birim": null,
+    "Kaynak": "V0.0.2.16 / Oyun Kuralları",
+    "Durum": "Dosyadaki onay kaydı",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "449",
+    "Sektör": "Banka dengesi",
+    "Kural / tanım": "1 günlük vade: mevduat / kredi günlük faiz",
+    "Değer": "%0.10 / %0.60",
+    "Birim": null,
+    "Kaynak": "V0.0.2.16 / Oyun Kuralları",
+    "Durum": "Dosyadaki onay kaydı",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "450",
+    "Sektör": "Banka dengesi",
+    "Kural / tanım": "3 günlük vade: mevduat / kredi günlük faiz",
+    "Değer": "%0.12 / %0.55",
+    "Birim": null,
+    "Kaynak": "V0.0.2.16 / Oyun Kuralları",
+    "Durum": "Dosyadaki onay kaydı",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "451",
+    "Sektör": "Banka dengesi",
+    "Kural / tanım": "7 günlük vade: mevduat / kredi günlük faiz",
+    "Değer": "%0.15 / %0.50",
+    "Birim": null,
+    "Kaynak": "V0.0.2.16 / Oyun Kuralları",
+    "Durum": "Dosyadaki onay kaydı",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "452",
+    "Sektör": "Banka dengesi",
+    "Kural / tanım": "15 günlük vade: mevduat / kredi günlük faiz",
+    "Değer": "%0.18 / %0.45",
+    "Birim": null,
+    "Kaynak": "V0.0.2.16 / Oyun Kuralları",
+    "Durum": "Dosyadaki onay kaydı",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "453",
+    "Sektör": "Banka dengesi",
+    "Kural / tanım": "30 günlük vade: mevduat / kredi günlük faiz",
+    "Değer": "%0.22 / %0.40",
+    "Birim": null,
+    "Kaynak": "V0.0.2.16 / Oyun Kuralları",
+    "Durum": "Dosyadaki onay kaydı",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "454",
+    "Sektör": "Banka dengesi",
+    "Kural / tanım": "90 günlük vade: mevduat / kredi günlük faiz",
+    "Değer": "%0.25 / %0.35",
+    "Birim": null,
+    "Kaynak": "V0.0.2.16 / Oyun Kuralları",
+    "Durum": "Dosyadaki onay kaydı",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "455",
+    "Sektör": "Banka dengesi",
+    "Kural / tanım": "Banka açılış seviyesi",
+    "Değer": 5,
+    "Birim": null,
+    "Kaynak": "V0.0.2.16 / Oyun Kuralları",
+    "Durum": "Dosyadaki onay kaydı",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "456",
+    "Sektör": "Banka dengesi",
+    "Kural / tanım": "Mevcut seviye bazlı kredi limitleri korunur",
+    "Değer": "Evet",
+    "Birim": null,
+    "Kaynak": "V0.0.2.16 / Oyun Kuralları",
+    "Durum": "Dosyadaki onay kaydı",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "457",
+    "Sektör": "Banka dengesi",
+    "Kural / tanım": "Pozitif net varlık kredi sınırı",
+    "Değer": 0.5,
+    "Birim": null,
+    "Kaynak": "V0.0.2.16 / Oyun Kuralları",
+    "Durum": "Dosyadaki onay kaydı",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "458",
+    "Sektör": "Banka dengesi",
+    "Kural / tanım": "Minimum kredi ve vadeli mevduat TL",
+    "Değer": 1000,
+    "Birim": null,
+    "Kaynak": "V0.0.2.16 / Oyun Kuralları",
+    "Durum": "Dosyadaki onay kaydı",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "459",
+    "Sektör": "Banka dengesi",
+    "Kural / tanım": "Basit faiz korunur",
+    "Değer": "Evet",
+    "Birim": null,
+    "Kaynak": "V0.0.2.16 / Oyun Kuralları",
+    "Durum": "Dosyadaki onay kaydı",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "460",
+    "Sektör": "Banka dengesi",
+    "Kural / tanım": "Eşit günlük taksit; kuruş farkı son taksitte kapatılır",
+    "Değer": "Evet",
+    "Birim": null,
+    "Kaynak": "V0.0.2.16 / Oyun Kuralları",
+    "Durum": "Dosyadaki onay kaydı",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "461",
+    "Sektör": "Banka dengesi",
+    "Kural / tanım": "Ödenmemiş taksite günlük basit gecikme faizi",
+    "Değer": 0.005,
+    "Birim": null,
+    "Kaynak": "V0.0.2.16 / Oyun Kuralları",
+    "Durum": "Dosyadaki onay kaydı",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "462",
+    "Sektör": "Banka dengesi",
+    "Kural / tanım": "Gecikmiş borç varken yeni kredi yok; haciz yok",
+    "Değer": "Evet",
+    "Birim": null,
+    "Kaynak": "V0.0.2.16 / Oyun Kuralları",
+    "Durum": "Dosyadaki onay kaydı",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "463",
+    "Sektör": "Banka dengesi",
+    "Kural / tanım": "Erken mevduat: anapara; erken kredi: kalan anapara ve birikmiş ödenmemiş faiz",
+    "Değer": "Evet",
+    "Birim": null,
+    "Kaynak": "V0.0.2.16 / Oyun Kuralları",
+    "Durum": "Dosyadaki onay kaydı",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "464",
+    "Sektör": "Banka dengesi",
+    "Kural / tanım": "Açılış faiz oranı vade boyunca sabit",
+    "Değer": "Evet",
+    "Birim": null,
+    "Kaynak": "V0.0.2.16 / Oyun Kuralları",
+    "Durum": "Dosyadaki onay kaydı",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "465",
+    "Sektör": "Banka dengesi",
+    "Kural / tanım": "Çevrimdışı vadeler, taksitler ve gecikmeler kronolojik hesaplanır",
+    "Değer": "Evet",
+    "Birim": null,
+    "Kaynak": "V0.0.2.16 / Oyun Kuralları",
+    "Durum": "Dosyadaki onay kaydı",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "466",
+    "Sektör": "Banka dengesi",
+    "Kural / tanım": "Borsa kuralları korunur; fiyat motoru dinamik piyasa aşamasında test edilir",
+    "Değer": "Evet",
+    "Birim": null,
+    "Kaynak": "V0.0.2.16 / Oyun Kuralları",
+    "Durum": "Dosyadaki onay kaydı",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "467",
+    "Sektör": "XP dengesi",
+    "Kural / tanım": "Sonraki seviye XP",
+    "Değer": "round(100 * level^1.7)",
+    "Birim": "XP",
+    "Kaynak": "V0.0.2.16 / Oyun Kuralları",
+    "Durum": "Dosyadaki onay kaydı",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "468",
+    "Sektör": "XP dengesi",
+    "Kural / tanım": "Tarım XP",
+    "Değer": 0.1,
+    "Birim": "oran",
+    "Kaynak": "V0.0.2.16 / Oyun Kuralları",
+    "Durum": "Dosyadaki onay kaydı",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "469",
+    "Sektör": "XP dengesi",
+    "Kural / tanım": "Üretim XP",
+    "Değer": 0.1,
+    "Birim": "oran",
+    "Kaynak": "V0.0.2.16 / Oyun Kuralları",
+    "Durum": "Dosyadaki onay kaydı",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "470",
+    "Sektör": "XP dengesi",
+    "Kural / tanım": "Şehir merkezi XP",
+    "Değer": 0.1,
+    "Birim": "oran",
+    "Kaynak": "V0.0.2.16 / Oyun Kuralları",
+    "Durum": "Dosyadaki onay kaydı",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "471",
+    "Sektör": "XP dengesi",
+    "Kural / tanım": "Madencilik XP",
+    "Değer": 0.1,
+    "Birim": "oran",
+    "Kaynak": "V0.0.2.16 / Oyun Kuralları",
+    "Durum": "Dosyadaki onay kaydı",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "472",
+    "Sektör": "XP dengesi",
+    "Kural / tanım": "Ormancılık XP",
+    "Değer": 0.1,
+    "Birim": "oran",
+    "Kaynak": "V0.0.2.16 / Oyun Kuralları",
+    "Durum": "Dosyadaki onay kaydı",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "473",
+    "Sektör": "XP dengesi",
+    "Kural / tanım": "Lojistik pozitif net gelir XP",
+    "Değer": 0.05,
+    "Birim": "oran",
+    "Kaynak": "V0.0.2.16 / Oyun Kuralları",
+    "Durum": "Dosyadaki onay kaydı",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "474",
+    "Sektör": "XP dengesi",
+    "Kural / tanım": "İnşaat nakit gideri XP",
+    "Değer": 0.01,
+    "Birim": "oran",
+    "Kaynak": "V0.0.2.16 / Oyun Kuralları",
+    "Durum": "Dosyadaki onay kaydı",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "475",
+    "Sektör": "XP dengesi",
+    "Kural / tanım": "İlk tesis türü alımı ve geliştirme XP",
+    "Değer": 0.001,
+    "Birim": "oran",
+    "Kaynak": "V0.0.2.16 / Oyun Kuralları",
+    "Durum": "Dosyadaki onay kaydı",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "476",
+    "Sektör": "XP dengesi",
+    "Kural / tanım": "İlk santral türü kurulumu XP",
+    "Değer": 0.001,
+    "Birim": "oran",
+    "Kaynak": "V0.0.2.16 / Oyun Kuralları",
+    "Durum": "Dosyadaki onay kaydı",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "477",
+    "Sektör": "XP dengesi",
+    "Kural / tanım": "Pasif gelir ve normal ticaret XP",
+    "Değer": 0,
+    "Birim": "XP",
+    "Kaynak": "V0.0.2.16 / Oyun Kuralları",
+    "Durum": "Dosyadaki onay kaydı",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "478",
+    "Sektör": "XP dengesi",
+    "Kural / tanım": "XP yuvarlama",
+    "Değer": "Bağımsız uygun işlem başına en yakın tam sayı, minimum 1; pozitif net kazancı olmayan lojistik hariç",
+    "Birim": null,
+    "Kaynak": "V0.0.2.16 / Oyun Kuralları",
+    "Durum": "Dosyadaki onay kaydı",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "479",
+    "Sektör": "XP dengesi",
+    "Kural / tanım": "Seviye ödülleri",
+    "Değer": "Seviye × 100 TL; 10 katı seviyelerde 5 kat ödül",
+    "Birim": null,
+    "Kaynak": "V0.0.2.16 / Oyun Kuralları",
+    "Durum": "Dosyadaki onay kaydı",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "480",
+    "Sektör": "XP dengesi",
+    "Kural / tanım": "15 başarım ve ödülleri",
+    "Değer": "Korunur",
+    "Birim": null,
+    "Kaynak": "V0.0.2.16 / Oyun Kuralları",
+    "Durum": "Dosyadaki onay kaydı",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "481",
+    "Sektör": "XP dengesi",
+    "Kural / tanım": "10 oyuncu unvanı ve aralıkları",
+    "Değer": "Korunur",
+    "Birim": null,
+    "Kaynak": "V0.0.2.16 / Oyun Kuralları",
+    "Durum": "Dosyadaki onay kaydı",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "482",
+    "Sektör": "XP dengesi",
+    "Kural / tanım": "Seviye sınırı ve XP devri",
+    "Değer": "Sınırsız; fazla XP devri ve çoklu seviye atlama",
+    "Birim": null,
+    "Kaynak": "V0.0.2.16 / Oyun Kuralları",
+    "Durum": "Dosyadaki onay kaydı",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "483",
+    "Sektör": "XP dengesi",
+    "Kural / tanım": "Çevrimdışı XP",
+    "Değer": "Uygun tamamlanan işlemlere tek sefer XP",
+    "Birim": null,
+    "Kaynak": "V0.0.2.16 / Oyun Kuralları",
+    "Durum": "Dosyadaki onay kaydı",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "484",
+    "Sektör": "XP dengesi",
+    "Kural / tanım": "Ekonomik test",
+    "Değer": "Yeniden yatırım, stok, kapasite ve sektör açılışları oyun motorunda test edilecek",
+    "Birim": null,
+    "Kaynak": "V0.0.2.16 / Oyun Kuralları",
+    "Durum": "Dosyadaki onay kaydı",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "485",
+    "Sektör": "Piyasa",
+    "Kural / tanım": "Ortak fiyat motoru",
+    "Değer": "Dört piyasa; bağımsız parametreler",
+    "Birim": null,
+    "Kaynak": "V0.0.2.16 / Oyun Kuralları",
+    "Durum": "Dosyadaki onay kaydı",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "486",
+    "Sektör": "Piyasa",
+    "Kural / tanım": "Pazar fiyat sınırları",
+    "Değer": "%25–175",
+    "Birim": null,
+    "Kaynak": "V0.0.2.16 / Oyun Kuralları",
+    "Durum": "Dosyadaki onay kaydı",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "487",
+    "Sektör": "Piyasa",
+    "Kural / tanım": "Gayrimenkul fiyat sınırları",
+    "Değer": "%50–150",
+    "Birim": null,
+    "Kaynak": "V0.0.2.16 / Oyun Kuralları",
+    "Durum": "Dosyadaki onay kaydı",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "488",
+    "Sektör": "Piyasa",
+    "Kural / tanım": "Enerji fiyat sınırları",
+    "Değer": "%50–150",
+    "Birim": null,
+    "Kaynak": "V0.0.2.16 / Oyun Kuralları",
+    "Durum": "Dosyadaki onay kaydı",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "489",
+    "Sektör": "Piyasa",
+    "Kural / tanım": "Borsa fiyat sınırları",
+    "Değer": "%10–300",
+    "Birim": null,
+    "Kaynak": "V0.0.2.16 / Oyun Kuralları",
+    "Durum": "Dosyadaki onay kaydı",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "490",
+    "Sektör": "Piyasa",
+    "Kural / tanım": "Güncelleme süreleri",
+    "Değer": "Pazar/borsa 180 sn; gayrimenkul/enerji 300 sn",
+    "Birim": null,
+    "Kaynak": "V0.0.2.16 / Oyun Kuralları",
+    "Durum": "Dosyadaki onay kaydı",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "491",
+    "Sektör": "Piyasa",
+    "Kural / tanım": "Maksimum fiyat değişimi",
+    "Değer": "Pazar/borsa ±%10; gayrimenkul/enerji ±%5",
+    "Birim": null,
+    "Kaynak": "V0.0.2.16 / Oyun Kuralları",
+    "Durum": "Dosyadaki onay kaydı",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "492",
+    "Sektör": "Piyasa",
+    "Kural / tanım": "Rastgele hareket",
+    "Değer": "Pazar ±%4; gayrimenkul/enerji ±%2; borsa ±%5",
+    "Birim": null,
+    "Kaynak": "V0.0.2.16 / Oyun Kuralları",
+    "Durum": "Dosyadaki onay kaydı",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "493",
+    "Sektör": "Piyasa",
+    "Kural / tanım": "Referans fiyata dönüş",
+    "Değer": "Pazar %3; gayrimenkul/enerji %2; borsa %1,5; referans sapmasına uygulanır",
+    "Birim": null,
+    "Kaynak": "V0.0.2.16 / Oyun Kuralları",
+    "Durum": "Dosyadaki onay kaydı",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "494",
+    "Sektör": "Piyasa",
+    "Kural / tanım": "Sanal arz ve talep",
+    "Değer": "Pazar ±%2; gayrimenkul/enerji ±%1; borsa ±%3",
+    "Birim": null,
+    "Kaynak": "V0.0.2.16 / Oyun Kuralları",
+    "Durum": "Dosyadaki onay kaydı",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "495",
+    "Sektör": "Piyasa",
+    "Kural / tanım": "Oyuncu işlem etkisi",
+    "Değer": "Pazar ±%4; gayrimenkul/enerji ±%2; borsa ±%3",
+    "Birim": null,
+    "Kaynak": "V0.0.2.16 / Oyun Kuralları",
+    "Durum": "Dosyadaki onay kaydı",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "496",
+    "Sektör": "Piyasa",
+    "Kural / tanım": "Referans işlem hacimleri",
+    "Değer": "Pazar 1000 adet; gayrimenkul 10 bölüm; enerji 5 santral; borsa 10000 lot",
+    "Birim": null,
+    "Kaynak": "V0.0.2.16 / Oyun Kuralları",
+    "Durum": "Dosyadaki onay kaydı",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "497",
+    "Sektör": "Piyasa",
+    "Kural / tanım": "Net işlem hacmi",
+    "Değer": "Her fiyat kalemi için alım eksi satım",
+    "Birim": null,
+    "Kaynak": "V0.0.2.16 / Oyun Kuralları",
+    "Durum": "Dosyadaki onay kaydı",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "498",
+    "Sektör": "Piyasa",
+    "Kural / tanım": "İşlem etkisinin zamanı",
+    "Değer": "Sonraki güncellemede bir kez uygulanır ve sıfırlanır",
+    "Birim": null,
+    "Kaynak": "V0.0.2.16 / Oyun Kuralları",
+    "Durum": "Dosyadaki onay kaydı",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "499",
+    "Sektör": "Piyasa",
+    "Kural / tanım": "Fiyat bağımsızlığı",
+    "Değer": "Her ürün, bina türü, santral türü ve hisse bağımsız",
+    "Birim": null,
+    "Kaynak": "V0.0.2.16 / Oyun Kuralları",
+    "Durum": "Dosyadaki onay kaydı",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "500",
+    "Sektör": "Piyasa",
+    "Kural / tanım": "Alış primleri ve komisyon",
+    "Değer": "Pazar %20; enerji %10 alış primi; borsa %0,10 işlem komisyonu",
+    "Birim": null,
+    "Kaynak": "V0.0.2.16 / Oyun Kuralları",
+    "Durum": "Dosyadaki onay kaydı",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "501",
+    "Sektör": "Piyasa",
+    "Kural / tanım": "Çevrimdışı fiyatlar",
+    "Değer": "Tüm geçen adımlar kronolojik hesaplanır",
+    "Birim": null,
+    "Kaynak": "V0.0.2.16 / Oyun Kuralları",
+    "Durum": "Dosyadaki onay kaydı",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "502",
+    "Sektör": "Piyasa",
+    "Kural / tanım": "Rastgele sayı durumu",
+    "Değer": "Kaydedilir; yeniden açılış hareketleri değiştirmez",
+    "Birim": null,
+    "Kaynak": "V0.0.2.16 / Oyun Kuralları",
+    "Durum": "Dosyadaki onay kaydı",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "503",
+    "Sektör": "Piyasa",
+    "Kural / tanım": "Fiyat geçmişi",
+    "Değer": "Pazar 30 gün; diğerleri 90 gün",
+    "Birim": null,
+    "Kaynak": "V0.0.2.16 / Oyun Kuralları",
+    "Durum": "Dosyadaki onay kaydı",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "504",
+    "Sektör": "Piyasa",
+    "Kural / tanım": "Veri optimizasyonu",
+    "Değer": "Son 24 saat ayrıntılı; eski veriler saatlik açılış, kapanış, min, maks",
+    "Birim": null,
+    "Kaynak": "V0.0.2.16 / Oyun Kuralları",
+    "Durum": "Dosyadaki onay kaydı",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "505",
+    "Sektör": "Piyasa",
+    "Kural / tanım": "Fiyat hassasiyeti",
+    "Değer": "Kuruş hassasiyeti; yuvarlama sonrası sınırlar korunur",
+    "Birim": null,
+    "Kaynak": "V0.0.2.16 / Oyun Kuralları",
+    "Durum": "Dosyadaki onay kaydı",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "506",
+    "Sektör": "Piyasa",
+    "Kural / tanım": "İşlem onayı",
+    "Değer": "Fiyat değişirse yeni tutarla yeniden onay",
+    "Birim": null,
+    "Kaynak": "V0.0.2.16 / Oyun Kuralları",
+    "Durum": "Dosyadaki onay kaydı",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "507",
+    "Sektör": "Piyasa",
+    "Kural / tanım": "Ekonomik testler",
+    "Değer": "Aşırı hacim, uzun çevrimdışı süre ve manipülasyon motor testlerinde",
+    "Birim": null,
+    "Kaynak": "V0.0.2.16 / Oyun Kuralları",
+    "Durum": "Dosyadaki onay kaydı",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "508",
+    "Sektör": "Depo",
+    "Kural / tanım": "Başlangıç deposu",
+    "Değer": 500,
+    "Birim": "adet",
+    "Kaynak": "V0.0.2.16 / Oyun Kuralları",
+    "Durum": "Dosyadaki onay kaydı",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "509",
+    "Sektör": "Depo",
+    "Kural / tanım": "Kapasite artışı",
+    "Değer": 500,
+    "Birim": "adet",
+    "Kaynak": "V0.0.2.16 / Oyun Kuralları",
+    "Durum": "Dosyadaki onay kaydı",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "510",
+    "Sektör": "Depo",
+    "Kural / tanım": "İlk geliştirme maliyeti",
+    "Değer": 10000,
+    "Birim": "TL",
+    "Kaynak": "V0.0.2.16 / Oyun Kuralları",
+    "Durum": "Dosyadaki onay kaydı",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "511",
+    "Sektör": "Depo",
+    "Kural / tanım": "Geliştirme maliyet artışı",
+    "Değer": 0.02,
+    "Birim": "Bileşik oran; önceki fiyat × 1,02",
+    "Kaynak": "V0.0.2.16 / Oyun Kuralları",
+    "Durum": "Dosyadaki onay kaydı",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "512",
+    "Sektör": "Depo",
+    "Kural / tanım": "Maksimum depo seviyesi",
+    "Değer": "Sınırsız",
+    "Birim": null,
+    "Kaynak": "V0.0.2.16 / Oyun Kuralları",
+    "Durum": "Dosyadaki onay kaydı",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "513",
+    "Sektör": "Depo",
+    "Kural / tanım": "Toplu geliştirme",
+    "Değer": "Tek işlemde birden fazla seviye",
+    "Birim": null,
+    "Kaynak": "V0.0.2.16 / Oyun Kuralları",
+    "Durum": "Dosyadaki onay kaydı",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "514",
+    "Sektör": "Depo",
+    "Kural / tanım": "Geliştirme süresi",
+    "Değer": "Anında",
+    "Birim": null,
+    "Kaynak": "V0.0.2.16 / Oyun Kuralları",
+    "Durum": "Dosyadaki onay kaydı",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "515",
+    "Sektör": "Depo",
+    "Kural / tanım": "İşletme giderleri",
+    "Değer": "Yok",
+    "Birim": null,
+    "Kaynak": "V0.0.2.16 / Oyun Kuralları",
+    "Durum": "Dosyadaki onay kaydı",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "516",
+    "Sektör": "Depo",
+    "Kural / tanım": "Ortak depo",
+    "Değer": "Tüm sektörler",
+    "Birim": null,
+    "Kaynak": "V0.0.2.16 / Oyun Kuralları",
+    "Durum": "Dosyadaki onay kaydı",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "517",
+    "Sektör": "Depo",
+    "Kural / tanım": "Ürün kapasitesi",
+    "Değer": 1,
+    "Birim": "adet",
+    "Kaynak": "V0.0.2.16 / Oyun Kuralları",
+    "Durum": "Dosyadaki onay kaydı",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "518",
+    "Sektör": "Depo",
+    "Kural / tanım": "Depo doluluk kuralları",
+    "Değer": "Mevcut hasat, üretim ve stok aktarım kuralları korunur",
+    "Birim": null,
+    "Kaynak": "V0.0.2.16 / Oyun Kuralları",
+    "Durum": "Dosyadaki onay kaydı",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "519",
+    "Sektör": "Depo",
+    "Kural / tanım": "Yatırım maliyeti",
+    "Değer": "Kalıcı ve tekrar kullanılabilir altyapı",
+    "Birim": null,
+    "Kaynak": "V0.0.2.16 / Oyun Kuralları",
+    "Durum": "Dosyadaki onay kaydı",
+    "Güncel bağlantı": null
+  },
+  {
+    "Kimlik": "529",
+    "Sektör": "Teknik",
+    "Kural / tanım": "Genişletilebilir oyun veri mimarisi",
+    "Değer": "Başlangıç veri seti; yeni ürün, hammadde, reçete ve tesisler mevcut oyuncu kayıtları korunarak eklenebilir.",
+    "Birim": null,
+    "Kaynak": "Kullanıcının son talebi",
+    "Durum": "Onaylı prensip",
+    "Güncel bağlantı": null
+  }
+]

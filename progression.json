@@ -1,0 +1,346 @@
+{
+  "XP ve Seviye": [
+    {
+      "Kimlik": 301,
+      "Tanım": "Başlangıç seviye",
+      "Değer": 1,
+      "Birim": "seviye",
+      "Kaynak": "Kullanıcı onayı",
+      "Durum": "Onaylandı"
+    },
+    {
+      "Kimlik": 302,
+      "Tanım": "Başlangıç XP",
+      "Değer": 0,
+      "Birim": "XP",
+      "Kaynak": "Kullanıcı onayı",
+      "Durum": "Onaylandı"
+    },
+    {
+      "Kimlik": 303,
+      "Tanım": "Seviye sınırı",
+      "Değer": "Sınırsız",
+      "Birim": null,
+      "Kaynak": "Kullanıcı onayı",
+      "Durum": "Onaylandı"
+    },
+    {
+      "Kimlik": 304,
+      "Tanım": "Sonraki seviye XP",
+      "Değer": "round(100 * level^1.7)",
+      "Birim": "XP",
+      "Kaynak": "Kullanıcı onayı 467",
+      "Durum": "Onaylandı"
+    },
+    {
+      "Kimlik": 305,
+      "Tanım": "Otomatik seviye",
+      "Değer": "Evet",
+      "Birim": null,
+      "Kaynak": "Kullanıcı onayı",
+      "Durum": "Onaylandı"
+    },
+    {
+      "Kimlik": 306,
+      "Tanım": "Fazla XP devri",
+      "Değer": "Evet",
+      "Birim": null,
+      "Kaynak": "Kullanıcı onayı",
+      "Durum": "Onaylandı"
+    },
+    {
+      "Kimlik": 307,
+      "Tanım": "Çoklu seviye atlama",
+      "Değer": "Evet",
+      "Birim": null,
+      "Kaynak": "Kullanıcı onayı",
+      "Durum": "Onaylandı"
+    },
+    {
+      "Kimlik": 308,
+      "Tanım": "Seviye kaybı",
+      "Değer": "Hayır",
+      "Birim": null,
+      "Kaynak": "Kullanıcı onayı",
+      "Durum": "Onaylandı"
+    },
+    {
+      "Kimlik": 309,
+      "Tanım": "Hasat",
+      "Değer": 0.1,
+      "Birim": "oran",
+      "Kaynak": "Kullanıcı onayı",
+      "Durum": "Onaylandı"
+    },
+    {
+      "Kimlik": 310,
+      "Tanım": "Depoya aktarılan fabrika çıktısı",
+      "Değer": 0.1,
+      "Birim": "oran",
+      "Kaynak": "Kullanıcı onayı",
+      "Durum": "Onaylandı"
+    },
+    {
+      "Kimlik": 311,
+      "Tanım": "Şehir tüketim referans geliri",
+      "Değer": 0.1,
+      "Birim": "oran",
+      "Kaynak": "Kullanıcı onayı",
+      "Durum": "Onaylandı"
+    },
+    {
+      "Kimlik": 312,
+      "Tanım": "Toplanan maden",
+      "Değer": 0.1,
+      "Birim": "oran",
+      "Kaynak": "Kullanıcı onayı",
+      "Durum": "Onaylandı"
+    },
+    {
+      "Kimlik": 313,
+      "Tanım": "Hasat edilen tomruk",
+      "Değer": 0.1,
+      "Birim": "oran",
+      "Kaynak": "Kullanıcı onayı",
+      "Durum": "Onaylandı"
+    },
+    {
+      "Kimlik": 314,
+      "Tanım": "Pozitif net lojistik geliri",
+      "Değer": 0.05,
+      "Birim": "oran",
+      "Kaynak": "Kullanıcı onayı",
+      "Durum": "Onaylandı"
+    },
+    {
+      "Kimlik": 315,
+      "Tanım": "Tamamlanan inşaat nakit gideri",
+      "Değer": 0.01,
+      "Birim": "oran",
+      "Kaynak": "Kullanıcı onayı",
+      "Durum": "Onaylandı"
+    },
+    {
+      "Kimlik": 316,
+      "Tanım": "Tesis türü ilk alış",
+      "Değer": 0.001,
+      "Birim": "oran",
+      "Kaynak": "Kullanıcı onayı",
+      "Durum": "Onaylandı"
+    },
+    {
+      "Kimlik": 317,
+      "Tanım": "Tesis geliştirme",
+      "Değer": 0.001,
+      "Birim": "oran",
+      "Kaynak": "Kullanıcı onayı",
+      "Durum": "Onaylandı"
+    },
+    {
+      "Kimlik": 318,
+      "Tanım": "Santral türü ilk kurulum referans değeri",
+      "Değer": 0.001,
+      "Birim": "oran",
+      "Kaynak": "Kullanıcı onayı",
+      "Durum": "Onaylandı"
+    },
+    {
+      "Kimlik": 319,
+      "Tanım": "Bağımsız tamamlanan uygun işlem minimum XP",
+      "Değer": 1,
+      "Birim": "XP",
+      "Kaynak": "Kullanıcı onayı",
+      "Durum": "Onaylandı"
+    },
+    {
+      "Kimlik": 320,
+      "Tanım": "Bağımsız işlem yuvarlama",
+      "Değer": "En yakın tam sayı",
+      "Birim": null,
+      "Kaynak": "Kullanıcı onayı",
+      "Durum": "Onaylandı"
+    },
+    {
+      "Kimlik": 321,
+      "Tanım": "Ürün XP fiyatı",
+      "Değer": "Referans",
+      "Birim": null,
+      "Kaynak": "Kullanıcı onayı",
+      "Durum": "Onaylandı"
+    },
+    {
+      "Kimlik": 322,
+      "Tanım": "Ticaret XP",
+      "Değer": "Hayır; belirtilen ilk yatırım hariç",
+      "Birim": null,
+      "Kaynak": "Kullanıcı onayı",
+      "Durum": "Onaylandı"
+    },
+    {
+      "Kimlik": 323,
+      "Tanım": "Pasif gelir XP",
+      "Değer": "Hayır",
+      "Birim": null,
+      "Kaynak": "Kullanıcı onayı",
+      "Durum": "Onaylandı"
+    },
+    {
+      "Kimlik": 324,
+      "Tanım": "İptal XP",
+      "Değer": "Hayır",
+      "Birim": null,
+      "Kaynak": "Kullanıcı onayı",
+      "Durum": "Onaylandı"
+    },
+    {
+      "Kimlik": 325,
+      "Tanım": "Çevrimdışı uygun XP",
+      "Değer": "Evet",
+      "Birim": null,
+      "Kaynak": "Kullanıcı onayı",
+      "Durum": "Onaylandı"
+    },
+    {
+      "Kimlik": 326,
+      "Tanım": "Seviye nakit ödülü katsayısı",
+      "Değer": 100,
+      "Birim": "TL/seviye",
+      "Kaynak": "Kullanıcı onayı",
+      "Durum": "Onaylandı"
+    },
+    {
+      "Kimlik": 327,
+      "Tanım": "10 katı seviyelerde ödül çarpanı",
+      "Değer": 5,
+      "Birim": "çarpan",
+      "Kaynak": "Kullanıcı onayı",
+      "Durum": "Onaylandı"
+    },
+    {
+      "Kimlik": 328,
+      "Tanım": "Otomatik tek sefer ödül",
+      "Değer": "Evet",
+      "Birim": null,
+      "Kaynak": "Kullanıcı onayı",
+      "Durum": "Onaylandı"
+    },
+    {
+      "Kimlik": 329,
+      "Tanım": "Açılan içerikler korunur",
+      "Değer": "Evet",
+      "Birim": null,
+      "Kaynak": "Kullanıcı onayı",
+      "Durum": "Onaylandı"
+    },
+    {
+      "Kimlik": 330,
+      "Tanım": "Açılış bildirimi",
+      "Değer": "Evet",
+      "Birim": null,
+      "Kaynak": "Kullanıcı onayı",
+      "Durum": "Onaylandı"
+    },
+    {
+      "Kimlik": 331,
+      "Tanım": "Unvanlar",
+      "Değer": "Oyuncu Unvanları",
+      "Birim": null,
+      "Kaynak": "Kullanıcı onayı",
+      "Durum": "Onaylandı"
+    },
+    {
+      "Kimlik": 332,
+      "Tanım": "Unvan etkisi",
+      "Değer": "Kozmetik",
+      "Birim": null,
+      "Kaynak": "Kullanıcı onayı",
+      "Durum": "Onaylandı"
+    },
+    {
+      "Kimlik": 333,
+      "Tanım": "Başarım sayısı",
+      "Değer": 15,
+      "Birim": "adet",
+      "Kaynak": "Kullanıcı onayı",
+      "Durum": "Onaylandı"
+    },
+    {
+      "Kimlik": 334,
+      "Tanım": "Başarım ödülü",
+      "Değer": "Otomatik tek sefer",
+      "Birim": null,
+      "Kaynak": "Kullanıcı onayı",
+      "Durum": "Onaylandı"
+    },
+    {
+      "Kimlik": 335,
+      "Tanım": "Profil istatistikleri",
+      "Değer": "Evet",
+      "Birim": null,
+      "Kaynak": "Kullanıcı onayı",
+      "Durum": "Onaylandı"
+    }
+  ],
+  "Oyuncu Unvanları": [
+    {
+      "Alt seviye": 1,
+      "Üst seviye": 4,
+      "Unvan": "Yeni Girişimci",
+      "Kaynak": "331–332"
+    },
+    {
+      "Alt seviye": 5,
+      "Üst seviye": 9,
+      "Unvan": "Küçük İşletme Sahibi",
+      "Kaynak": "331–332"
+    },
+    {
+      "Alt seviye": 10,
+      "Üst seviye": 19,
+      "Unvan": "Tüccar",
+      "Kaynak": "331–332"
+    },
+    {
+      "Alt seviye": 20,
+      "Üst seviye": 29,
+      "Unvan": "Sanayici",
+      "Kaynak": "331–332"
+    },
+    {
+      "Alt seviye": 30,
+      "Üst seviye": 49,
+      "Unvan": "Yatırımcı",
+      "Kaynak": "331–332"
+    },
+    {
+      "Alt seviye": 50,
+      "Üst seviye": 74,
+      "Unvan": "İş İnsanı",
+      "Kaynak": "331–332"
+    },
+    {
+      "Alt seviye": 75,
+      "Üst seviye": 99,
+      "Unvan": "Holding Sahibi",
+      "Kaynak": "331–332"
+    },
+    {
+      "Alt seviye": 100,
+      "Üst seviye": 149,
+      "Unvan": "Ekonomi Devi",
+      "Kaynak": "331–332"
+    },
+    {
+      "Alt seviye": 150,
+      "Üst seviye": 199,
+      "Unvan": "İmparatorluk Sahibi",
+      "Kaynak": "331–332"
+    },
+    {
+      "Alt seviye": 200,
+      "Üst seviye": null,
+      "Unvan": "Ekonomi İmparatoru",
+      "Kaynak": "331–332"
+    }
+  ]
+}

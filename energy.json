@@ -1,0 +1,294 @@
+{
+  "Enerji Santralleri": [
+    {
+      "Santral": "GES",
+      "Seviye": 15,
+      "Referans TL": 250000,
+      "Günlük gelir TL": 3100,
+      "Arsa adet": 1,
+      "Kaynak": "227–230/234.A; 435 kullanıcı onayı"
+    },
+    {
+      "Santral": "RES",
+      "Seviye": 25,
+      "Referans TL": 750000,
+      "Günlük gelir TL": 7000,
+      "Arsa adet": 1,
+      "Kaynak": "227–230/234.A; 436 kullanıcı onayı"
+    },
+    {
+      "Santral": "BES",
+      "Seviye": 35,
+      "Referans TL": 1500000,
+      "Günlük gelir TL": 14000,
+      "Arsa adet": 1,
+      "Kaynak": "227–230/234.A; 437 kullanıcı onayı"
+    },
+    {
+      "Santral": "JES",
+      "Seviye": 45,
+      "Referans TL": 3000000,
+      "Günlük gelir TL": 29000,
+      "Arsa adet": 1,
+      "Kaynak": "227–230/234.A; 438 kullanıcı onayı"
+    },
+    {
+      "Santral": "HES",
+      "Seviye": 55,
+      "Referans TL": 5000000,
+      "Günlük gelir TL": 55000,
+      "Arsa adet": 1,
+      "Kaynak": "227–230/234.A; 439 kullanıcı onayı"
+    },
+    {
+      "Santral": "Doğal Gaz",
+      "Seviye": 65,
+      "Referans TL": 10000000,
+      "Günlük gelir TL": 120000,
+      "Arsa adet": 1,
+      "Kaynak": "227–230/234.A; 440 kullanıcı onayı"
+    },
+    {
+      "Santral": "Termik",
+      "Seviye": 75,
+      "Referans TL": 25000000,
+      "Günlük gelir TL": 305000,
+      "Arsa adet": 1,
+      "Kaynak": "227–230/234.A; 441 kullanıcı onayı"
+    },
+    {
+      "Santral": "NES",
+      "Seviye": 90,
+      "Referans TL": 100000000,
+      "Günlük gelir TL": 1300000,
+      "Arsa adet": 1,
+      "Kaynak": "227–230/234.A; 442 kullanıcı onayı"
+    }
+  ],
+  "Enerji Malzemeleri": [
+    {
+      "Santral": "GES",
+      "Ürün ID": "P0110",
+      "Malzeme": "Beton",
+      "Miktar": 100,
+      "Kaynak": "235.A"
+    },
+    {
+      "Santral": "GES",
+      "Ürün ID": "P0105",
+      "Malzeme": "Çelik",
+      "Miktar": 50,
+      "Kaynak": "235.A"
+    },
+    {
+      "Santral": "GES",
+      "Ürün ID": "P0111",
+      "Malzeme": "Bakır kablo",
+      "Miktar": 100,
+      "Kaynak": "235.A"
+    },
+    {
+      "Santral": "GES",
+      "Ürün ID": "P0112",
+      "Malzeme": "Alüminyum profil",
+      "Miktar": 200,
+      "Kaynak": "235.A"
+    },
+    {
+      "Santral": "RES",
+      "Ürün ID": "P0110",
+      "Malzeme": "Beton",
+      "Miktar": 300,
+      "Kaynak": "235.A"
+    },
+    {
+      "Santral": "RES",
+      "Ürün ID": "P0105",
+      "Malzeme": "Çelik",
+      "Miktar": 250,
+      "Kaynak": "235.A"
+    },
+    {
+      "Santral": "RES",
+      "Ürün ID": "P0111",
+      "Malzeme": "Bakır kablo",
+      "Miktar": 200,
+      "Kaynak": "235.A"
+    },
+    {
+      "Santral": "RES",
+      "Ürün ID": "P0112",
+      "Malzeme": "Alüminyum profil",
+      "Miktar": 100,
+      "Kaynak": "235.A"
+    },
+    {
+      "Santral": "BES",
+      "Ürün ID": "P0110",
+      "Malzeme": "Beton",
+      "Miktar": 600,
+      "Kaynak": "235.A"
+    },
+    {
+      "Santral": "BES",
+      "Ürün ID": "P0105",
+      "Malzeme": "Çelik",
+      "Miktar": 400,
+      "Kaynak": "235.A"
+    },
+    {
+      "Santral": "BES",
+      "Ürün ID": "P0111",
+      "Malzeme": "Bakır kablo",
+      "Miktar": 300,
+      "Kaynak": "235.A"
+    },
+    {
+      "Santral": "BES",
+      "Ürün ID": "P0112",
+      "Malzeme": "Alüminyum profil",
+      "Miktar": 150,
+      "Kaynak": "235.A"
+    },
+    {
+      "Santral": "JES",
+      "Ürün ID": "P0110",
+      "Malzeme": "Beton",
+      "Miktar": 1000,
+      "Kaynak": "235.A"
+    },
+    {
+      "Santral": "JES",
+      "Ürün ID": "P0105",
+      "Malzeme": "Çelik",
+      "Miktar": 750,
+      "Kaynak": "235.A"
+    },
+    {
+      "Santral": "JES",
+      "Ürün ID": "P0111",
+      "Malzeme": "Bakır kablo",
+      "Miktar": 500,
+      "Kaynak": "235.A"
+    },
+    {
+      "Santral": "JES",
+      "Ürün ID": "P0112",
+      "Malzeme": "Alüminyum profil",
+      "Miktar": 250,
+      "Kaynak": "235.A"
+    },
+    {
+      "Santral": "HES",
+      "Ürün ID": "P0110",
+      "Malzeme": "Beton",
+      "Miktar": 3000,
+      "Kaynak": "235.A"
+    },
+    {
+      "Santral": "HES",
+      "Ürün ID": "P0105",
+      "Malzeme": "Çelik",
+      "Miktar": 1500,
+      "Kaynak": "235.A"
+    },
+    {
+      "Santral": "HES",
+      "Ürün ID": "P0111",
+      "Malzeme": "Bakır kablo",
+      "Miktar": 750,
+      "Kaynak": "235.A"
+    },
+    {
+      "Santral": "HES",
+      "Ürün ID": "P0112",
+      "Malzeme": "Alüminyum profil",
+      "Miktar": 400,
+      "Kaynak": "235.A"
+    },
+    {
+      "Santral": "Doğal Gaz",
+      "Ürün ID": "P0110",
+      "Malzeme": "Beton",
+      "Miktar": 5000,
+      "Kaynak": "235.A"
+    },
+    {
+      "Santral": "Doğal Gaz",
+      "Ürün ID": "P0105",
+      "Malzeme": "Çelik",
+      "Miktar": 3000,
+      "Kaynak": "235.A"
+    },
+    {
+      "Santral": "Doğal Gaz",
+      "Ürün ID": "P0111",
+      "Malzeme": "Bakır kablo",
+      "Miktar": 1500,
+      "Kaynak": "235.A"
+    },
+    {
+      "Santral": "Doğal Gaz",
+      "Ürün ID": "P0112",
+      "Malzeme": "Alüminyum profil",
+      "Miktar": 750,
+      "Kaynak": "235.A"
+    },
+    {
+      "Santral": "Termik",
+      "Ürün ID": "P0110",
+      "Malzeme": "Beton",
+      "Miktar": 10000,
+      "Kaynak": "235.A"
+    },
+    {
+      "Santral": "Termik",
+      "Ürün ID": "P0105",
+      "Malzeme": "Çelik",
+      "Miktar": 5000,
+      "Kaynak": "235.A"
+    },
+    {
+      "Santral": "Termik",
+      "Ürün ID": "P0111",
+      "Malzeme": "Bakır kablo",
+      "Miktar": 2500,
+      "Kaynak": "235.A"
+    },
+    {
+      "Santral": "Termik",
+      "Ürün ID": "P0112",
+      "Malzeme": "Alüminyum profil",
+      "Miktar": 1500,
+      "Kaynak": "235.A"
+    },
+    {
+      "Santral": "NES",
+      "Ürün ID": "P0110",
+      "Malzeme": "Beton",
+      "Miktar": 25000,
+      "Kaynak": "235.A"
+    },
+    {
+      "Santral": "NES",
+      "Ürün ID": "P0105",
+      "Malzeme": "Çelik",
+      "Miktar": 15000,
+      "Kaynak": "235.A"
+    },
+    {
+      "Santral": "NES",
+      "Ürün ID": "P0111",
+      "Malzeme": "Bakır kablo",
+      "Miktar": 10000,
+      "Kaynak": "235.A"
+    },
+    {
+      "Santral": "NES",
+      "Ürün ID": "P0112",
+      "Malzeme": "Alüminyum profil",
+      "Miktar": 5000,
+      "Kaynak": "235.A"
+    }
+  ]
+}

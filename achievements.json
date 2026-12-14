@@ -1,0 +1,137 @@
+[
+  {
+    "Kimlik": "A01",
+    "Ad": "İlk Hasat",
+    "Ölçüt": "Hasat edilen mahsul",
+    "Hedef": 1,
+    "XP ödülü": 10,
+    "Nakit ödülü TL": 50,
+    "Kaynak": "333–334"
+  },
+  {
+    "Kimlik": "A02",
+    "Ad": "Bereketli Topraklar",
+    "Ölçüt": "Hasat edilen mahsul",
+    "Hedef": 1000,
+    "XP ödülü": 500,
+    "Nakit ödülü TL": 5000,
+    "Kaynak": "333–334"
+  },
+  {
+    "Kimlik": "A03",
+    "Ad": "Büyük Çiftçi",
+    "Ölçüt": "Tarla",
+    "Hedef": 100,
+    "XP ödülü": 2500,
+    "Nakit ödülü TL": 25000,
+    "Kaynak": "333–334"
+  },
+  {
+    "Kimlik": "A04",
+    "Ad": "İlk Fabrikam",
+    "Ölçüt": "Fabrika",
+    "Hedef": 1,
+    "XP ödülü": 100,
+    "Nakit ödülü TL": 1000,
+    "Kaynak": "333–334"
+  },
+  {
+    "Kimlik": "A05",
+    "Ad": "Sanayi Devi",
+    "Ölçüt": "Fabrika",
+    "Hedef": 50,
+    "XP ödülü": 5000,
+    "Nakit ödülü TL": 50000,
+    "Kaynak": "333–334"
+  },
+  {
+    "Kimlik": "A06",
+    "Ad": "Depo Kralı",
+    "Ölçüt": "Depo kapasitesi",
+    "Hedef": 10000,
+    "XP ödülü": 2500,
+    "Nakit ödülü TL": 25000,
+    "Kaynak": "333–334"
+  },
+  {
+    "Kimlik": "A07",
+    "Ad": "Yolların Efendisi",
+    "Ölçüt": "Tamamlanan lojistik",
+    "Hedef": 1000,
+    "XP ödülü": 5000,
+    "Nakit ödülü TL": 50000,
+    "Kaynak": "333–334"
+  },
+  {
+    "Kimlik": "A08",
+    "Ad": "Maden Kralı",
+    "Ölçüt": "Maden ürünü",
+    "Hedef": 10000,
+    "XP ödülü": 5000,
+    "Nakit ödülü TL": 50000,
+    "Kaynak": "333–334"
+  },
+  {
+    "Kimlik": "A09",
+    "Ad": "Orman Kralı",
+    "Ölçüt": "Tomruk",
+    "Hedef": 10000,
+    "XP ödülü": 5000,
+    "Nakit ödülü TL": 50000,
+    "Kaynak": "333–334"
+  },
+  {
+    "Kimlik": "A10",
+    "Ad": "İlk Evim",
+    "Ölçüt": "Tamamlanan inşaat",
+    "Hedef": 1,
+    "XP ödülü": 500,
+    "Nakit ödülü TL": 5000,
+    "Kaynak": "333–334"
+  },
+  {
+    "Kimlik": "A11",
+    "Ad": "Emlak Devi",
+    "Ölçüt": "Bağımsız bölüm",
+    "Hedef": 100,
+    "XP ödülü": 10000,
+    "Nakit ödülü TL": 100000,
+    "Kaynak": "333–334"
+  },
+  {
+    "Kimlik": "A12",
+    "Ad": "Enerji Devi",
+    "Ölçüt": "Santral",
+    "Hedef": 100,
+    "XP ödülü": 15000,
+    "Nakit ödülü TL": 150000,
+    "Kaynak": "333–334"
+  },
+  {
+    "Kimlik": "A13",
+    "Ad": "Milyoner",
+    "Ölçüt": "Net varlık TL",
+    "Hedef": 1000000,
+    "XP ödülü": 1000,
+    "Nakit ödülü TL": 10000,
+    "Kaynak": "333–334"
+  },
+  {
+    "Kimlik": "A14",
+    "Ad": "Multimilyoner",
+    "Ölçüt": "Net varlık TL",
+    "Hedef": 100000000,
+    "XP ödülü": 10000,
+    "Nakit ödülü TL": 100000,
+    "Kaynak": "333–334"
+  },
+  {
+    "Kimlik": "A15",
+    "Ad": "Milyarder",
+    "Ölçüt": "Net varlık TL",
+    "Hedef": 1000000000,
+    "XP ödülü": 50000,
+    "Nakit ödülü TL": 500000,
+    "Kaynak": "333–334"
+  }
+]

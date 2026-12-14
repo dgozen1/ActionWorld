@@ -1,0 +1,138 @@
+{
+  "Banka Mevduat": [
+    {
+      "Vade gün": 1,
+      "Günlük oran": 0.001,
+      "Kaynak": "449"
+    },
+    {
+      "Vade gün": 3,
+      "Günlük oran": 0.0012,
+      "Kaynak": "450"
+    },
+    {
+      "Vade gün": 7,
+      "Günlük oran": 0.0015,
+      "Kaynak": "451"
+    },
+    {
+      "Vade gün": 15,
+      "Günlük oran": 0.0018,
+      "Kaynak": "452"
+    },
+    {
+      "Vade gün": 30,
+      "Günlük oran": 0.0022,
+      "Kaynak": "453"
+    },
+    {
+      "Vade gün": 90,
+      "Günlük oran": 0.0025,
+      "Kaynak": "454"
+    }
+  ],
+  "Banka Kredi": [
+    {
+      "Vade gün": 1,
+      "Günlük oran": 0.006,
+      "Kaynak": "449"
+    },
+    {
+      "Vade gün": 3,
+      "Günlük oran": 0.0055,
+      "Kaynak": "450"
+    },
+    {
+      "Vade gün": 7,
+      "Günlük oran": 0.005,
+      "Kaynak": "451"
+    },
+    {
+      "Vade gün": 15,
+      "Günlük oran": 0.0045,
+      "Kaynak": "452"
+    },
+    {
+      "Vade gün": 30,
+      "Günlük oran": 0.004,
+      "Kaynak": "453"
+    },
+    {
+      "Vade gün": 90,
+      "Günlük oran": 0.0035,
+      "Kaynak": "454"
+    }
+  ],
+  "Kredi Limitleri": [
+    {
+      "Alt seviye": 5,
+      "Üst seviye": 9,
+      "Limit TL": 25000,
+      "Net varlık oranı": 0.5,
+      "Kaynak": "270–271"
+    },
+    {
+      "Alt seviye": 10,
+      "Üst seviye": 19,
+      "Limit TL": 100000,
+      "Net varlık oranı": 0.5,
+      "Kaynak": "270–271"
+    },
+    {
+      "Alt seviye": 20,
+      "Üst seviye": 29,
+      "Limit TL": 500000,
+      "Net varlık oranı": 0.5,
+      "Kaynak": "270–271"
+    },
+    {
+      "Alt seviye": 30,
+      "Üst seviye": 39,
+      "Limit TL": 1000000,
+      "Net varlık oranı": 0.5,
+      "Kaynak": "270–271"
+    },
+    {
+      "Alt seviye": 40,
+      "Üst seviye": 49,
+      "Limit TL": 5000000,
+      "Net varlık oranı": 0.5,
+      "Kaynak": "270–271"
+    },
+    {
+      "Alt seviye": 50,
+      "Üst seviye": 64,
+      "Limit TL": 10000000,
+      "Net varlık oranı": 0.5,
+      "Kaynak": "270–271"
+    },
+    {
+      "Alt seviye": 65,
+      "Üst seviye": 79,
+      "Limit TL": 25000000,
+      "Net varlık oranı": 0.5,
+      "Kaynak": "270–271"
+    },
+    {
+      "Alt seviye": 80,
+      "Üst seviye": 89,
+      "Limit TL": 50000000,
+      "Net varlık oranı": 0.5,
+      "Kaynak": "270–271"
+    },
+    {
+      "Alt seviye": 90,
+      "Üst seviye": 99,
+      "Limit TL": 100000000,
+      "Net varlık oranı": 0.5,
+      "Kaynak": "270–271"
+    },
+    {
+      "Alt seviye": 100,
+      "Üst seviye": null,
+      "Limit TL": 250000000,
+      "Net varlık oranı": 0.5,
+      "Kaynak": "270–271"
+    }
+  ]
+}

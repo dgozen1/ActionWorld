@@ -1,0 +1,56 @@
+[
+  {
+    "Ürün ID": "P0093",
+    "Ad": "Taş",
+    "Seviye": 5,
+    "Maliyet TL": 5,
+    "Süre sn": 300,
+    "Referans TL": 30,
+    "Kaynak": "155–159"
+  },
+  {
+    "Ürün ID": "P0094",
+    "Ad": "Kömür",
+    "Seviye": 8,
+    "Maliyet TL": 15,
+    "Süre sn": 600,
+    "Referans TL": 75,
+    "Kaynak": "155–159"
+  },
+  {
+    "Ürün ID": "P0095",
+    "Ad": "Demir cevheri",
+    "Seviye": 10,
+    "Maliyet TL": 25,
+    "Süre sn": 900,
+    "Referans TL": 120,
+    "Kaynak": "155–159"
+  },
+  {
+    "Ürün ID": "P0096",
+    "Ad": "Bakır cevheri",
+    "Seviye": 15,
+    "Maliyet TL": 40,
+    "Süre sn": 1500,
+    "Referans TL": 200,
+    "Kaynak": "155–159"
+  },
+  {
+    "Ürün ID": "P0097",
+    "Ad": "Boksit",
+    "Seviye": 20,
+    "Maliyet TL": 60,
+    "Süre sn": 2400,
+    "Referans TL": 350,
+    "Kaynak": "155–159"
+  },
+  {
+    "Ürün ID": "P0098",
+    "Ad": "Gümüş cevheri",
+    "Seviye": 30,
+    "Maliyet TL": 150,
+    "Süre sn": 3600,
+    "Referans TL": 850,
+    "Kaynak": "155–159"
+  }
+]

@@ -1,0 +1,30 @@
+[
+  {
+    "Araç": "Kamyonet",
+    "Alış TL": 50000,
+    "Seviye": 5,
+    "Kapasite": 100,
+    "Kaynak": "107–110"
+  },
+  {
+    "Araç": "Kamyon",
+    "Alış TL": 150000,
+    "Seviye": 10,
+    "Kapasite": 300,
+    "Kaynak": "107–110"
+  },
+  {
+    "Araç": "Tır",
+    "Alış TL": 400000,
+    "Seviye": 15,
+    "Kapasite": 1000,
+    "Kaynak": "107–110"
+  },
+  {
+    "Araç": "Frigorifik tır",
+    "Alış TL": 600000,
+    "Seviye": 20,
+    "Kapasite": 1000,
+    "Kaynak": "107–110"
+  }
+]

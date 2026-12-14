@@ -1,0 +1,302 @@
+{
+  "İnşaat": [
+    {
+      "Bina": "Müstakil Ev",
+      "Seviye": 10,
+      "Bölüm": 1,
+      "Nakit TL": 50000,
+      "Süre sn": 7200,
+      "Kaynak": "191–196"
+    },
+    {
+      "Bina": "Küçük Apartman",
+      "Seviye": 15,
+      "Bölüm": 4,
+      "Nakit TL": 150000,
+      "Süre sn": 21600,
+      "Kaynak": "191–196"
+    },
+    {
+      "Bina": "Orta Apartman",
+      "Seviye": 25,
+      "Bölüm": 10,
+      "Nakit TL": 350000,
+      "Süre sn": 43200,
+      "Kaynak": "191–196"
+    },
+    {
+      "Bina": "Büyük Apartman",
+      "Seviye": 35,
+      "Bölüm": 20,
+      "Nakit TL": 750000,
+      "Süre sn": 86400,
+      "Kaynak": "191–196"
+    },
+    {
+      "Bina": "Rezidans",
+      "Seviye": 50,
+      "Bölüm": 50,
+      "Nakit TL": 2000000,
+      "Süre sn": 172800,
+      "Kaynak": "191–196"
+    },
+    {
+      "Bina": "İş Merkezi",
+      "Seviye": 65,
+      "Bölüm": 30,
+      "Nakit TL": 3000000,
+      "Süre sn": 259200,
+      "Kaynak": "191–196"
+    }
+  ],
+  "İnşaat Malzemeleri": [
+    {
+      "Bina": "Müstakil Ev",
+      "Ürün ID": "P0110",
+      "Malzeme": "Beton",
+      "Miktar": 100,
+      "Kaynak": "196"
+    },
+    {
+      "Bina": "Müstakil Ev",
+      "Ürün ID": "P0105",
+      "Malzeme": "Çelik",
+      "Miktar": 50,
+      "Kaynak": "196"
+    },
+    {
+      "Bina": "Müstakil Ev",
+      "Ürün ID": "P0114",
+      "Malzeme": "Kereste",
+      "Miktar": 30,
+      "Kaynak": "196"
+    },
+    {
+      "Bina": "Müstakil Ev",
+      "Ürün ID": "P0111",
+      "Malzeme": "Bakır kablo",
+      "Miktar": 20,
+      "Kaynak": "196"
+    },
+    {
+      "Bina": "Müstakil Ev",
+      "Ürün ID": "P0112",
+      "Malzeme": "Alüminyum profil",
+      "Miktar": 10,
+      "Kaynak": "196"
+    },
+    {
+      "Bina": "Küçük Apartman",
+      "Ürün ID": "P0110",
+      "Malzeme": "Beton",
+      "Miktar": 400,
+      "Kaynak": "196"
+    },
+    {
+      "Bina": "Küçük Apartman",
+      "Ürün ID": "P0105",
+      "Malzeme": "Çelik",
+      "Miktar": 200,
+      "Kaynak": "196"
+    },
+    {
+      "Bina": "Küçük Apartman",
+      "Ürün ID": "P0114",
+      "Malzeme": "Kereste",
+      "Miktar": 100,
+      "Kaynak": "196"
+    },
+    {
+      "Bina": "Küçük Apartman",
+      "Ürün ID": "P0111",
+      "Malzeme": "Bakır kablo",
+      "Miktar": 80,
+      "Kaynak": "196"
+    },
+    {
+      "Bina": "Küçük Apartman",
+      "Ürün ID": "P0112",
+      "Malzeme": "Alüminyum profil",
+      "Miktar": 40,
+      "Kaynak": "196"
+    },
+    {
+      "Bina": "Orta Apartman",
+      "Ürün ID": "P0110",
+      "Malzeme": "Beton",
+      "Miktar": 1000,
+      "Kaynak": "196"
+    },
+    {
+      "Bina": "Orta Apartman",
+      "Ürün ID": "P0105",
+      "Malzeme": "Çelik",
+      "Miktar": 500,
+      "Kaynak": "196"
+    },
+    {
+      "Bina": "Orta Apartman",
+      "Ürün ID": "P0114",
+      "Malzeme": "Kereste",
+      "Miktar": 250,
+      "Kaynak": "196"
+    },
+    {
+      "Bina": "Orta Apartman",
+      "Ürün ID": "P0111",
+      "Malzeme": "Bakır kablo",
+      "Miktar": 200,
+      "Kaynak": "196"
+    },
+    {
+      "Bina": "Orta Apartman",
+      "Ürün ID": "P0112",
+      "Malzeme": "Alüminyum profil",
+      "Miktar": 100,
+      "Kaynak": "196"
+    },
+    {
+      "Bina": "Büyük Apartman",
+      "Ürün ID": "P0110",
+      "Malzeme": "Beton",
+      "Miktar": 2000,
+      "Kaynak": "196"
+    },
+    {
+      "Bina": "Büyük Apartman",
+      "Ürün ID": "P0105",
+      "Malzeme": "Çelik",
+      "Miktar": 1000,
+      "Kaynak": "196"
+    },
+    {
+      "Bina": "Büyük Apartman",
+      "Ürün ID": "P0114",
+      "Malzeme": "Kereste",
+      "Miktar": 500,
+      "Kaynak": "196"
+    },
+    {
+      "Bina": "Büyük Apartman",
+      "Ürün ID": "P0111",
+      "Malzeme": "Bakır kablo",
+      "Miktar": 400,
+      "Kaynak": "196"
+    },
+    {
+      "Bina": "Büyük Apartman",
+      "Ürün ID": "P0112",
+      "Malzeme": "Alüminyum profil",
+      "Miktar": 200,
+      "Kaynak": "196"
+    },
+    {
+      "Bina": "Rezidans",
+      "Ürün ID": "P0110",
+      "Malzeme": "Beton",
+      "Miktar": 5000,
+      "Kaynak": "196"
+    },
+    {
+      "Bina": "Rezidans",
+      "Ürün ID": "P0105",
+      "Malzeme": "Çelik",
+      "Miktar": 2500,
+      "Kaynak": "196"
+    },
+    {
+      "Bina": "Rezidans",
+      "Ürün ID": "P0114",
+      "Malzeme": "Kereste",
+      "Miktar": 1000,
+      "Kaynak": "196"
+    },
+    {
+      "Bina": "Rezidans",
+      "Ürün ID": "P0111",
+      "Malzeme": "Bakır kablo",
+      "Miktar": 1000,
+      "Kaynak": "196"
+    },
+    {
+      "Bina": "Rezidans",
+      "Ürün ID": "P0112",
+      "Malzeme": "Alüminyum profil",
+      "Miktar": 750,
+      "Kaynak": "196"
+    },
+    {
+      "Bina": "İş Merkezi",
+      "Ürün ID": "P0110",
+      "Malzeme": "Beton",
+      "Miktar": 6000,
+      "Kaynak": "196"
+    },
+    {
+      "Bina": "İş Merkezi",
+      "Ürün ID": "P0105",
+      "Malzeme": "Çelik",
+      "Miktar": 3000,
+      "Kaynak": "196"
+    },
+    {
+      "Bina": "İş Merkezi",
+      "Ürün ID": "P0114",
+      "Malzeme": "Kereste",
+      "Miktar": 800,
+      "Kaynak": "196"
+    },
+    {
+      "Bina": "İş Merkezi",
+      "Ürün ID": "P0111",
+      "Malzeme": "Bakır kablo",
+      "Miktar": 1500,
+      "Kaynak": "196"
+    },
+    {
+      "Bina": "İş Merkezi",
+      "Ürün ID": "P0112",
+      "Malzeme": "Alüminyum profil",
+      "Miktar": 1200,
+      "Kaynak": "196"
+    }
+  ],
+  "Gayrimenkul": [
+    {
+      "Bina": "Müstakil Ev",
+      "Referans TL/bölüm": 295000,
+      "Günlük kira TL": 1400,
+      "Kaynak": "Kullanıcı onayı 423"
+    },
+    {
+      "Bina": "Küçük Apartman",
+      "Referans TL/bölüm": 180000,
+      "Günlük kira TL": 900,
+      "Kaynak": "Kullanıcı onayı 424"
+    },
+    {
+      "Bina": "Orta Apartman",
+      "Referans TL/bölüm": 160000,
+      "Günlük kira TL": 800,
+      "Kaynak": "Kullanıcı onayı 425"
+    },
+    {
+      "Bina": "Büyük Apartman",
+      "Referans TL/bölüm": 160000,
+      "Günlük kira TL": 900,
+      "Kaynak": "Kullanıcı onayı 426"
+    },
+    {
+      "Bina": "Rezidans",
+      "Referans TL/bölüm": 170000,
+      "Günlük kira TL": 1100,
+      "Kaynak": "Kullanıcı onayı 427"
+    },
+    {
+      "Bina": "İş Merkezi",
+      "Referans TL/bölüm": 395000,
+      "Günlük kira TL": 2650,
+      "Kaynak": "Kullanıcı onayı 428"
+    }
+  ]
+}

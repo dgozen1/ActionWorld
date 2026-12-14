@@ -1,0 +1,92 @@
+[
+  {
+    "Kod": "AGR01",
+    "Şirket": "Agro Tarım",
+    "Referans TL": 25,
+    "Kaynak": "287"
+  },
+  {
+    "Kod": "GDA01",
+    "Şirket": "Bereket Gıda",
+    "Referans TL": 45,
+    "Kaynak": "287"
+  },
+  {
+    "Kod": "HAY01",
+    "Şirket": "Anadolu Hayvancılık",
+    "Referans TL": 35,
+    "Kaynak": "287"
+  },
+  {
+    "Kod": "TEK01",
+    "Şirket": "Atlas Tekstil",
+    "Referans TL": 60,
+    "Kaynak": "287"
+  },
+  {
+    "Kod": "SAN01",
+    "Şirket": "Birlik Sanayi",
+    "Referans TL": 100,
+    "Kaynak": "287"
+  },
+  {
+    "Kod": "LOJ01",
+    "Şirket": "Rota Lojistik",
+    "Referans TL": 80,
+    "Kaynak": "287"
+  },
+  {
+    "Kod": "MAD01",
+    "Şirket": "Zirve Madencilik",
+    "Referans TL": 125,
+    "Kaynak": "287"
+  },
+  {
+    "Kod": "CEL01",
+    "Şirket": "Demirhan Çelik",
+    "Referans TL": 150,
+    "Kaynak": "287"
+  },
+  {
+    "Kod": "ORM01",
+    "Şirket": "Yeşil Orman",
+    "Referans TL": 50,
+    "Kaynak": "287"
+  },
+  {
+    "Kod": "MOB01",
+    "Şirket": "Modern Mobilya",
+    "Referans TL": 75,
+    "Kaynak": "287"
+  },
+  {
+    "Kod": "INS01",
+    "Şirket": "Ufuk İnşaat",
+    "Referans TL": 200,
+    "Kaynak": "287"
+  },
+  {
+    "Kod": "GYO01",
+    "Şirket": "Kent Gayrimenkul",
+    "Referans TL": 250,
+    "Kaynak": "287"
+  },
+  {
+    "Kod": "ENR01",
+    "Şirket": "Güç Enerji",
+    "Referans TL": 300,
+    "Kaynak": "287"
+  },
+  {
+    "Kod": "BNK01",
+    "Şirket": "Merkez Finans",
+    "Referans TL": 175,
+    "Kaynak": "287"
+  },
+  {
+    "Kod": "HLD01",
+    "Şirket": "Global Holding",
+    "Referans TL": 500,
+    "Kaynak": "287"
+  }
+]

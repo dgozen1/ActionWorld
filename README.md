@@ -1,0 +1,4 @@
+# V0.6.0 – Maden ve Ormancılık
+V0.5.0 üzerine eklenen modüller: resources.dart, resource_screen.dart. SQLite şema 6; eski kayıtlar korunur. Başlangıç paketleri, ek alan, toplu başlatma, tekli/toplu toplama, depo sınırı, iptal, UTC bitiş zamanı, XP ve 10.000 toplama başarımı. Ağaçlar hasattan sonra yeniden dikilir. Fabrika reçeteleri önceki veri paketinde zaten bulunur.
+
+Flutter SDK olan bilgisayarda: `flutter create --platforms=android .`, `flutter pub get`, `flutter test`, `flutter run`. Önce yedek alın. GitHub için lib dosyalarını lib altında, JSON dosyalarını assets/data altında tutun. SDK bu ortamda yok; Dart derleme ve cihaz testleri yapılmadı. SQL şema ve geçiş kontrolü Python SQLite ile yapıldı. Eski modüllerin eksikleri devam ediyor. Yeni ekran örnek fiyatları mevcut parametrelerle uyumludur; Excel değiştirilmedi.

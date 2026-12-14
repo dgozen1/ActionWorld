@@ -1,0 +1,47 @@
+[
+  {
+    "Ürün ID": "P0099",
+    "Ağaç": "Kavak",
+    "Seviye": 8,
+    "Dikim TL": 50,
+    "Süre sn": 1800,
+    "Referans TL": 250,
+    "Kaynak": "176–180"
+  },
+  {
+    "Ürün ID": "P0100",
+    "Ağaç": "Çam",
+    "Seviye": 12,
+    "Dikim TL": 100,
+    "Süre sn": 3600,
+    "Referans TL": 500,
+    "Kaynak": "176–180"
+  },
+  {
+    "Ürün ID": "P0101",
+    "Ağaç": "Kayın",
+    "Seviye": 18,
+    "Dikim TL": 200,
+    "Süre sn": 7200,
+    "Referans TL": 1000,
+    "Kaynak": "176–180"
+  },
+  {
+    "Ürün ID": "P0102",
+    "Ağaç": "Meşe",
+    "Seviye": 25,
+    "Dikim TL": 350,
+    "Süre sn": 14400,
+    "Referans TL": 2000,
+    "Kaynak": "176–180"
+  },
+  {
+    "Ürün ID": "P0103",
+    "Ağaç": "Ceviz",
+    "Seviye": 35,
+    "Dikim TL": 600,
+    "Süre sn": 28800,
+    "Referans TL": 4000,
+    "Kaynak": "176–180"
+  }
+]

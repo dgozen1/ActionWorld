@@ -1,0 +1,92 @@
+[
+  {
+    "Parametre": "Başlangıç nakit TL",
+    "Değer": 1000,
+    "Kaynak": "4"
+  },
+  {
+    "Parametre": "Başlangıç seviye",
+    "Değer": 1,
+    "Kaynak": "5"
+  },
+  {
+    "Parametre": "Tarla",
+    "Değer": 10,
+    "Kaynak": "6"
+  },
+  {
+    "Parametre": "Depo",
+    "Değer": 500,
+    "Kaynak": "7"
+  },
+  {
+    "Parametre": "Ek tarla TL",
+    "Değer": 10000,
+    "Kaynak": "22"
+  },
+  {
+    "Parametre": "Bakım oranı",
+    "Değer": 0.5,
+    "Kaynak": "29"
+  },
+  {
+    "Parametre": "Depo geliştirme TL",
+    "Değer": 10000,
+    "Kaynak": "510 (94 güncellendi)"
+  },
+  {
+    "Parametre": "Depo seviye artışı",
+    "Değer": 500,
+    "Kaynak": "93"
+  },
+  {
+    "Parametre": "Şehir satış primi",
+    "Değer": 0.3,
+    "Kaynak": "79"
+  },
+  {
+    "Parametre": "Maden ilk saha bedeli",
+    "Değer": 50000,
+    "Kaynak": "152"
+  },
+  {
+    "Parametre": "Maden ilk saha adedi",
+    "Değer": 5,
+    "Kaynak": "152"
+  },
+  {
+    "Parametre": "Maden ek saha TL",
+    "Değer": 25000,
+    "Kaynak": "153"
+  },
+  {
+    "Parametre": "Orman ilk alan TL",
+    "Değer": 30000,
+    "Kaynak": "173"
+  },
+  {
+    "Parametre": "Orman ilk alan adedi",
+    "Değer": 5,
+    "Kaynak": "173"
+  },
+  {
+    "Parametre": "Orman ek alan TL",
+    "Değer": 15000,
+    "Kaynak": "174"
+  },
+  {
+    "Parametre": "Arsa TL",
+    "Değer": 100000,
+    "Kaynak": "188"
+  },
+  {
+    "Parametre": "Depo geliştirme bileşik artış oranı",
+    "Değer": 0.02,
+    "Kaynak": "511"
+  },
+  {
+    "Parametre": "Depo toplu geliştirme",
+    "Değer": true,
+    "Kaynak": "513"
+  }
+]

@@ -1,0 +1,1046 @@
+[
+  {
+    "Ürün ID": "P0001",
+    "Ad": "Buğday",
+    "Referans TL": 8,
+    "Açılış seviyesi": 1,
+    "Tür": "Mahsul",
+    "Kaynak": "Bahçe!2",
+    "Pazar alış seviyesi": 1
+  },
+  {
+    "Ürün ID": "P0002",
+    "Ad": "Domates",
+    "Referans TL": 15,
+    "Açılış seviyesi": 1,
+    "Tür": "Mahsul",
+    "Kaynak": "Bahçe!3",
+    "Pazar alış seviyesi": 1
+  },
+  {
+    "Ürün ID": "P0003",
+    "Ad": "Mısır",
+    "Referans TL": 40,
+    "Açılış seviyesi": 1,
+    "Tür": "Mahsul",
+    "Kaynak": "Bahçe!4",
+    "Pazar alış seviyesi": 1
+  },
+  {
+    "Ürün ID": "P0004",
+    "Ad": "Çarliston Biber",
+    "Referans TL": 45,
+    "Açılış seviyesi": 2,
+    "Tür": "Mahsul",
+    "Kaynak": "Bahçe!5",
+    "Pazar alış seviyesi": 2
+  },
+  {
+    "Ürün ID": "P0005",
+    "Ad": "Salatalık",
+    "Referans TL": 50,
+    "Açılış seviyesi": 2,
+    "Tür": "Mahsul",
+    "Kaynak": "Bahçe!6",
+    "Pazar alış seviyesi": 2
+  },
+  {
+    "Ürün ID": "P0006",
+    "Ad": "Marul",
+    "Referans TL": 20,
+    "Açılış seviyesi": 3,
+    "Tür": "Mahsul",
+    "Kaynak": "Bahçe!7",
+    "Pazar alış seviyesi": 3
+  },
+  {
+    "Ürün ID": "P0007",
+    "Ad": "Kapya Biber",
+    "Referans TL": 35,
+    "Açılış seviyesi": 3,
+    "Tür": "Mahsul",
+    "Kaynak": "Bahçe!8",
+    "Pazar alış seviyesi": 3
+  },
+  {
+    "Ürün ID": "P0008",
+    "Ad": "Havuç",
+    "Referans TL": 40,
+    "Açılış seviyesi": 4,
+    "Tür": "Mahsul",
+    "Kaynak": "Bahçe!9",
+    "Pazar alış seviyesi": 4
+  },
+  {
+    "Ürün ID": "P0009",
+    "Ad": "Arpa",
+    "Referans TL": 85,
+    "Açılış seviyesi": 5,
+    "Tür": "Mahsul",
+    "Kaynak": "Bahçe!10",
+    "Pazar alış seviyesi": 5
+  },
+  {
+    "Ürün ID": "P0010",
+    "Ad": "Pirinç",
+    "Referans TL": 80,
+    "Açılış seviyesi": 6,
+    "Tür": "Mahsul",
+    "Kaynak": "Bahçe!11",
+    "Pazar alış seviyesi": 6
+  },
+  {
+    "Ürün ID": "P0011",
+    "Ad": "Lahana",
+    "Referans TL": 110,
+    "Açılış seviyesi": 9,
+    "Tür": "Mahsul",
+    "Kaynak": "Bahçe!12",
+    "Pazar alış seviyesi": 9
+  },
+  {
+    "Ürün ID": "P0012",
+    "Ad": "Karnabahar",
+    "Referans TL": 175,
+    "Açılış seviyesi": 11,
+    "Tür": "Mahsul",
+    "Kaynak": "Bahçe!13",
+    "Pazar alış seviyesi": 11
+  },
+  {
+    "Ürün ID": "P0013",
+    "Ad": "Taze Fasulye",
+    "Referans TL": 90,
+    "Açılış seviyesi": 12,
+    "Tür": "Mahsul",
+    "Kaynak": "Bahçe!14",
+    "Pazar alış seviyesi": 12
+  },
+  {
+    "Ürün ID": "P0014",
+    "Ad": "Avokado",
+    "Referans TL": 150,
+    "Açılış seviyesi": 12,
+    "Tür": "Mahsul",
+    "Kaynak": "Bahçe!15",
+    "Pazar alış seviyesi": 12
+  },
+  {
+    "Ürün ID": "P0015",
+    "Ad": "Bal Kabağı",
+    "Referans TL": 250,
+    "Açılış seviyesi": 13,
+    "Tür": "Mahsul",
+    "Kaynak": "Bahçe!16",
+    "Pazar alış seviyesi": 13
+  },
+  {
+    "Ürün ID": "P0016",
+    "Ad": "Kırmızı Lahana",
+    "Referans TL": 340,
+    "Açılış seviyesi": 15,
+    "Tür": "Mahsul",
+    "Kaynak": "Bahçe!17",
+    "Pazar alış seviyesi": 15
+  },
+  {
+    "Ürün ID": "P0017",
+    "Ad": "Ayçiçeği",
+    "Referans TL": 480,
+    "Açılış seviyesi": 17,
+    "Tür": "Mahsul",
+    "Kaynak": "Bahçe!18",
+    "Pazar alış seviyesi": 17
+  },
+  {
+    "Ürün ID": "P0018",
+    "Ad": "Elma",
+    "Referans TL": 100,
+    "Açılış seviyesi": 20,
+    "Tür": "Mahsul",
+    "Kaynak": "Bahçe!19",
+    "Pazar alış seviyesi": 20
+  },
+  {
+    "Ürün ID": "P0019",
+    "Ad": "Portakal",
+    "Referans TL": 150,
+    "Açılış seviyesi": 20,
+    "Tür": "Mahsul",
+    "Kaynak": "Bahçe!20",
+    "Pazar alış seviyesi": 20
+  },
+  {
+    "Ürün ID": "P0020",
+    "Ad": "Çiğ Kahve Çekirdeği",
+    "Referans TL": 175,
+    "Açılış seviyesi": 21,
+    "Tür": "Mahsul",
+    "Kaynak": "Bahçe!21",
+    "Pazar alış seviyesi": 21
+  },
+  {
+    "Ürün ID": "P0021",
+    "Ad": "Orman Meyveleri",
+    "Referans TL": 130,
+    "Açılış seviyesi": 23,
+    "Tür": "Mahsul",
+    "Kaynak": "Bahçe!22",
+    "Pazar alış seviyesi": 23
+  },
+  {
+    "Ürün ID": "P0022",
+    "Ad": "Sakız Kabağı",
+    "Referans TL": 560,
+    "Açılış seviyesi": 28,
+    "Tür": "Mahsul",
+    "Kaynak": "Bahçe!23",
+    "Pazar alış seviyesi": 28
+  },
+  {
+    "Ürün ID": "P0023",
+    "Ad": "Sırık Fasulye",
+    "Referans TL": 160,
+    "Açılış seviyesi": 31,
+    "Tür": "Mahsul",
+    "Kaynak": "Bahçe!24",
+    "Pazar alış seviyesi": 31
+  },
+  {
+    "Ürün ID": "P0024",
+    "Ad": "Şıralık Elma",
+    "Referans TL": 180,
+    "Açılış seviyesi": 46,
+    "Tür": "Mahsul",
+    "Kaynak": "Bahçe!25",
+    "Pazar alış seviyesi": 46
+  },
+  {
+    "Ürün ID": "P0025",
+    "Ad": "Kiraz",
+    "Referans TL": 220,
+    "Açılış seviyesi": 66,
+    "Tür": "Mahsul",
+    "Kaynak": "Bahçe!26",
+    "Pazar alış seviyesi": 66
+  },
+  {
+    "Ürün ID": "P0026",
+    "Ad": "Üzüm",
+    "Referans TL": 250,
+    "Açılış seviyesi": 67,
+    "Tür": "Mahsul",
+    "Kaynak": "Bahçe!27",
+    "Pazar alış seviyesi": 67
+  },
+  {
+    "Ürün ID": "P0027",
+    "Ad": "Yumurta",
+    "Referans TL": 50,
+    "Açılış seviyesi": 1,
+    "Tür": "Ürün",
+    "Kaynak": "Üretim Tesisleri!2",
+    "Pazar alış seviyesi": 1
+  },
+  {
+    "Ürün ID": "P0028",
+    "Ad": "Hayvan yemi",
+    "Referans TL": 60,
+    "Açılış seviyesi": 2,
+    "Tür": "Ürün",
+    "Kaynak": "Üretim Tesisleri!2",
+    "Pazar alış seviyesi": 2
+  },
+  {
+    "Ürün ID": "P0029",
+    "Ad": "Ayçiçek yağı",
+    "Referans TL": 1600,
+    "Açılış seviyesi": 17,
+    "Tür": "Ürün",
+    "Kaynak": "Üretim Tesisleri!6",
+    "Pazar alış seviyesi": 17
+  },
+  {
+    "Ürün ID": "P0030",
+    "Ad": "Süt",
+    "Referans TL": 80,
+    "Açılış seviyesi": 4,
+    "Tür": "Ürün",
+    "Kaynak": "Üretim Tesisleri!7",
+    "Pazar alış seviyesi": 4
+  },
+  {
+    "Ürün ID": "P0031",
+    "Ad": "Peynir",
+    "Referans TL": 230,
+    "Açılış seviyesi": 9,
+    "Tür": "Ürün",
+    "Kaynak": "Üretim Tesisleri!8",
+    "Pazar alış seviyesi": 9
+  },
+  {
+    "Ürün ID": "P0032",
+    "Ad": "Keçi peyniri",
+    "Referans TL": 1350,
+    "Açılış seviyesi": 55,
+    "Tür": "Ürün",
+    "Kaynak": "Üretim Tesisleri!9",
+    "Pazar alış seviyesi": 55
+  },
+  {
+    "Ürün ID": "P0033",
+    "Ad": "Keçi sütü",
+    "Referans TL": 185,
+    "Açılış seviyesi": 54,
+    "Tür": "Ürün",
+    "Kaynak": "Üretim Tesisleri!9",
+    "Pazar alış seviyesi": 54
+  },
+  {
+    "Ürün ID": "P0034",
+    "Ad": "Eşek peyniri",
+    "Referans TL": 3750,
+    "Açılış seviyesi": 69,
+    "Tür": "Ürün",
+    "Kaynak": "Üretim Tesisleri!10",
+    "Pazar alış seviyesi": 69
+  },
+  {
+    "Ürün ID": "P0035",
+    "Ad": "Eşek sütü",
+    "Referans TL": 250,
+    "Açılış seviyesi": 64,
+    "Tür": "Ürün",
+    "Kaynak": "Üretim Tesisleri!10",
+    "Pazar alış seviyesi": 64
+  },
+  {
+    "Ürün ID": "P0036",
+    "Ad": "Tahıl kırması",
+    "Referans TL": 180,
+    "Açılış seviyesi": 6,
+    "Tür": "Ürün",
+    "Kaynak": "Üretim Tesisleri!11",
+    "Pazar alış seviyesi": 6
+  },
+  {
+    "Ürün ID": "P0037",
+    "Ad": "Un",
+    "Referans TL": 60,
+    "Açılış seviyesi": 6,
+    "Tür": "Ürün",
+    "Kaynak": "Üretim Tesisleri!12",
+    "Pazar alış seviyesi": 6
+  },
+  {
+    "Ürün ID": "P0038",
+    "Ad": "Doğal gübre",
+    "Referans TL": 260,
+    "Açılış seviyesi": 14,
+    "Tür": "Ürün",
+    "Kaynak": "Üretim Tesisleri!14",
+    "Pazar alış seviyesi": 14
+  },
+  {
+    "Ürün ID": "P0039",
+    "Ad": "Trüf mantarı",
+    "Referans TL": 230,
+    "Açılış seviyesi": 29,
+    "Tür": "Ürün",
+    "Kaynak": "Üretim Tesisleri!16",
+    "Pazar alış seviyesi": 29
+  },
+  {
+    "Ürün ID": "P0040",
+    "Ad": "Bal",
+    "Referans TL": 35,
+    "Açılış seviyesi": 34,
+    "Tür": "Ürün",
+    "Kaynak": "Üretim Tesisleri!18",
+    "Pazar alış seviyesi": 34
+  },
+  {
+    "Ürün ID": "P0041",
+    "Ad": "Balmumu",
+    "Referans TL": 150,
+    "Açılış seviyesi": 34,
+    "Tür": "Ürün",
+    "Kaynak": "Kullanıcı onayı – kural 388",
+    "Pazar alış seviyesi": 34
+  },
+  {
+    "Ürün ID": "P0042",
+    "Ad": "Yün",
+    "Referans TL": 190,
+    "Açılış seviyesi": 37,
+    "Tür": "Ürün",
+    "Kaynak": "Üretim Tesisleri!19",
+    "Pazar alış seviyesi": 37
+  },
+  {
+    "Ürün ID": "P0043",
+    "Ad": "Taze salata",
+    "Referans TL": 450,
+    "Açılış seviyesi": 11,
+    "Tür": "Ürün",
+    "Kaynak": "Üretim Tesisleri!24",
+    "Pazar alış seviyesi": 11
+  },
+  {
+    "Ürün ID": "P0044",
+    "Ad": "Sebze kutusu",
+    "Referans TL": 1700,
+    "Açılış seviyesi": 13,
+    "Tür": "Ürün",
+    "Kaynak": "Üretim Tesisleri!25",
+    "Pazar alış seviyesi": 13
+  },
+  {
+    "Ürün ID": "P0045",
+    "Ad": "Lahana turşusu",
+    "Referans TL": 1100,
+    "Açılış seviyesi": 15,
+    "Tür": "Ürün",
+    "Kaynak": "Üretim Tesisleri!26",
+    "Pazar alış seviyesi": 15
+  },
+  {
+    "Ürün ID": "P0046",
+    "Ad": "Meyve bahçesi salatası",
+    "Referans TL": 1200,
+    "Açılış seviyesi": 20,
+    "Tür": "Ürün",
+    "Kaynak": "Üretim Tesisleri!27",
+    "Pazar alış seviyesi": 20
+  },
+  {
+    "Ürün ID": "P0047",
+    "Ad": "Hasat sepeti",
+    "Referans TL": 5900,
+    "Açılış seviyesi": 35,
+    "Tür": "Ürün",
+    "Kaynak": "Üretim Tesisleri!28",
+    "Pazar alış seviyesi": 35
+  },
+  {
+    "Ürün ID": "P0048",
+    "Ad": "Elma suyu",
+    "Referans TL": 650,
+    "Açılış seviyesi": 21,
+    "Tür": "Ürün",
+    "Kaynak": "Üretim Tesisleri!28",
+    "Pazar alış seviyesi": 21
+  },
+  {
+    "Ürün ID": "P0049",
+    "Ad": "Orman meyvesi konservesi",
+    "Referans TL": 850,
+    "Açılış seviyesi": 24,
+    "Tür": "Ürün",
+    "Kaynak": "Üretim Tesisleri!28",
+    "Pazar alış seviyesi": 24
+  },
+  {
+    "Ürün ID": "P0050",
+    "Ad": "Taze ekmek",
+    "Referans TL": 340,
+    "Açılış seviyesi": 8,
+    "Tür": "Ürün",
+    "Kaynak": "Üretim Tesisleri!28",
+    "Pazar alış seviyesi": 8
+  },
+  {
+    "Ürün ID": "P0051",
+    "Ad": "Sebze güveci",
+    "Referans TL": 1100,
+    "Açılış seviyesi": 12,
+    "Tür": "Ürün",
+    "Kaynak": "Üretim Tesisleri!29",
+    "Pazar alış seviyesi": 12
+  },
+  {
+    "Ürün ID": "P0052",
+    "Ad": "Taze fasulye graten",
+    "Referans TL": 1650,
+    "Açılış seviyesi": 16,
+    "Tür": "Ürün",
+    "Kaynak": "Üretim Tesisleri!30",
+    "Pazar alış seviyesi": 16
+  },
+  {
+    "Ürün ID": "P0053",
+    "Ad": "Trüflü omlet",
+    "Referans TL": 880,
+    "Açılış seviyesi": 30,
+    "Tür": "Ürün",
+    "Kaynak": "Üretim Tesisleri!31",
+    "Pazar alış seviyesi": 30
+  },
+  {
+    "Ürün ID": "P0054",
+    "Ad": "Kabak çorbası",
+    "Referans TL": 2700,
+    "Açılış seviyesi": 32,
+    "Tür": "Ürün",
+    "Kaynak": "Üretim Tesisleri!32",
+    "Pazar alış seviyesi": 32
+  },
+  {
+    "Ürün ID": "P0055",
+    "Ad": "Ödüllü ürün",
+    "Referans TL": 9800,
+    "Açılış seviyesi": 80,
+    "Tür": "Ürün",
+    "Kaynak": "Üretim Tesisleri!51",
+    "Pazar alış seviyesi": 80
+  },
+  {
+    "Ürün ID": "P0056",
+    "Ad": "İplik",
+    "Referans TL": 420,
+    "Açılış seviyesi": 43,
+    "Tür": "Ürün",
+    "Kaynak": "Üretim Tesisleri!52",
+    "Pazar alış seviyesi": 43
+  },
+  {
+    "Ürün ID": "P0057",
+    "Ad": "Kumaş",
+    "Referans TL": 2600,
+    "Açılış seviyesi": 45,
+    "Tür": "Ürün",
+    "Kaynak": "Üretim Tesisleri!53",
+    "Pazar alış seviyesi": 45
+  },
+  {
+    "Ürün ID": "P0058",
+    "Ad": "Tişört",
+    "Referans TL": 1200,
+    "Açılış seviyesi": 46,
+    "Tür": "Ürün",
+    "Kaynak": "Üretim Tesisleri!54",
+    "Pazar alış seviyesi": 46
+  },
+  {
+    "Ürün ID": "P0059",
+    "Ad": "Pantolon",
+    "Referans TL": 2000,
+    "Açılış seviyesi": 47,
+    "Tür": "Ürün",
+    "Kaynak": "Üretim Tesisleri!55",
+    "Pazar alış seviyesi": 47
+  },
+  {
+    "Ürün ID": "P0060",
+    "Ad": "Ceket",
+    "Referans TL": 4500,
+    "Açılış seviyesi": 48,
+    "Tür": "Ürün",
+    "Kaynak": "Üretim Tesisleri!56",
+    "Pazar alış seviyesi": 48
+  },
+  {
+    "Ürün ID": "P0061",
+    "Ad": "Nevresim",
+    "Referans TL": 4500,
+    "Açılış seviyesi": 49,
+    "Tür": "Ürün",
+    "Kaynak": "Üretim Tesisleri!57",
+    "Pazar alış seviyesi": 49
+  },
+  {
+    "Ürün ID": "P0062",
+    "Ad": "Çarşaf",
+    "Referans TL": 2750,
+    "Açılış seviyesi": 49,
+    "Tür": "Ürün",
+    "Kaynak": "Üretim Tesisleri!58",
+    "Pazar alış seviyesi": 49
+  },
+  {
+    "Ürün ID": "P0063",
+    "Ad": "Yastık Kılıfı",
+    "Referans TL": 450,
+    "Açılış seviyesi": 49,
+    "Tür": "Ürün",
+    "Kaynak": "Üretim Tesisleri!59",
+    "Pazar alış seviyesi": 49
+  },
+  {
+    "Ürün ID": "P0064",
+    "Ad": "Mobilya Kumaşı",
+    "Referans TL": 7000,
+    "Açılış seviyesi": 50,
+    "Tür": "Ürün",
+    "Kaynak": "Üretim Tesisleri!60",
+    "Pazar alış seviyesi": 50
+  },
+  {
+    "Ürün ID": "P0065",
+    "Ad": "Balmumu mumları",
+    "Referans TL": 1150,
+    "Açılış seviyesi": 58,
+    "Tür": "Ürün",
+    "Kaynak": "Üretim Tesisleri!61",
+    "Pazar alış seviyesi": 58
+  },
+  {
+    "Ürün ID": "P0066",
+    "Ad": "Yün battaniye",
+    "Referans TL": 9800,
+    "Açılış seviyesi": 60,
+    "Tür": "Ürün",
+    "Kaynak": "Üretim Tesisleri!62",
+    "Pazar alış seviyesi": 60
+  },
+  {
+    "Ürün ID": "P0067",
+    "Ad": "Eşek sütü sabunu",
+    "Referans TL": 2200,
+    "Açılış seviyesi": 64,
+    "Tür": "Ürün",
+    "Kaynak": "Üretim Tesisleri!63",
+    "Pazar alış seviyesi": 64
+  },
+  {
+    "Ürün ID": "P0068",
+    "Ad": "Banyo sepeti",
+    "Referans TL": 16800,
+    "Açılış seviyesi": 77,
+    "Tür": "Ürün",
+    "Kaynak": "Üretim Tesisleri!64",
+    "Pazar alış seviyesi": 77
+  },
+  {
+    "Ürün ID": "P0069",
+    "Ad": "Bal kabağı turtası",
+    "Referans TL": 1250,
+    "Açılış seviyesi": 13,
+    "Tür": "Ürün",
+    "Kaynak": "Üretim Tesisleri!80",
+    "Pazar alış seviyesi": 13
+  },
+  {
+    "Ürün ID": "P0070",
+    "Ad": "Elmalı turta",
+    "Referans TL": 1200,
+    "Açılış seviyesi": 22,
+    "Tür": "Ürün",
+    "Kaynak": "Üretim Tesisleri!84",
+    "Pazar alış seviyesi": 22
+  },
+  {
+    "Ürün ID": "P0071",
+    "Ad": "Meyveli tart",
+    "Referans TL": 3000,
+    "Açılış seviyesi": 38,
+    "Tür": "Ürün",
+    "Kaynak": "Üretim Tesisleri!86",
+    "Pazar alış seviyesi": 38
+  },
+  {
+    "Ürün ID": "P0072",
+    "Ad": "Elma ve orman meyvesi suyu",
+    "Referans TL": 780,
+    "Açılış seviyesi": 26,
+    "Tür": "Ürün",
+    "Kaynak": "Üretim Tesisleri!87",
+    "Pazar alış seviyesi": 26
+  },
+  {
+    "Ürün ID": "P0073",
+    "Ad": "Orman meyveli smoothie",
+    "Referans TL": 810,
+    "Açılış seviyesi": 23,
+    "Tür": "Ürün",
+    "Kaynak": "Üretim Tesisleri!88",
+    "Pazar alış seviyesi": 23
+  },
+  {
+    "Ürün ID": "P0074",
+    "Ad": "Ballı elma kompostosu",
+    "Referans TL": 640,
+    "Açılış seviyesi": 24,
+    "Tür": "Ürün",
+    "Kaynak": "Üretim Tesisleri!89",
+    "Pazar alış seviyesi": 24
+  },
+  {
+    "Ürün ID": "P0075",
+    "Ad": "Elma sirkesi",
+    "Referans TL": 1150,
+    "Açılış seviyesi": 24,
+    "Tür": "Ürün",
+    "Kaynak": "Üretim Tesisleri!90",
+    "Pazar alış seviyesi": 24
+  },
+  {
+    "Ürün ID": "P0076",
+    "Ad": "Taze fasulye turşusu",
+    "Referans TL": 4100,
+    "Açılış seviyesi": 25,
+    "Tür": "Ürün",
+    "Kaynak": "Üretim Tesisleri!91",
+    "Pazar alış seviyesi": 25
+  },
+  {
+    "Ürün ID": "P0077",
+    "Ad": "Orman meyveli cheesecake",
+    "Referans TL": 2250,
+    "Açılış seviyesi": 33,
+    "Tür": "Ürün",
+    "Kaynak": "Üretim Tesisleri!94",
+    "Pazar alış seviyesi": 33
+  },
+  {
+    "Ürün ID": "P0078",
+    "Ad": "Elma şırası",
+    "Referans TL": 1650,
+    "Açılış seviyesi": 47,
+    "Tür": "Ürün",
+    "Kaynak": "Üretim Tesisleri!102",
+    "Pazar alış seviyesi": 47
+  },
+  {
+    "Ürün ID": "P0079",
+    "Ad": "Kiraz reçeli",
+    "Referans TL": 2700,
+    "Açılış seviyesi": 67,
+    "Tür": "Ürün",
+    "Kaynak": "Üretim Tesisleri!113",
+    "Pazar alış seviyesi": 67
+  },
+  {
+    "Ürün ID": "P0080",
+    "Ad": "Vişneli turta",
+    "Referans TL": 2900,
+    "Açılış seviyesi": 68,
+    "Tür": "Ürün",
+    "Kaynak": "Üretim Tesisleri!114",
+    "Pazar alış seviyesi": 68
+  },
+  {
+    "Ürün ID": "P0081",
+    "Ad": "Portakal suyu",
+    "Referans TL": 400,
+    "Açılış seviyesi": 48,
+    "Tür": "Ürün",
+    "Kaynak": "Üretim Tesisleri!121",
+    "Pazar alış seviyesi": 48
+  },
+  {
+    "Ürün ID": "P0082",
+    "Ad": "Üzüm suyu",
+    "Referans TL": 1100,
+    "Açılış seviyesi": 68,
+    "Tür": "Ürün",
+    "Kaynak": "Üretim Tesisleri!122",
+    "Pazar alış seviyesi": 68
+  },
+  {
+    "Ürün ID": "P0083",
+    "Ad": "Mısır Konservesi",
+    "Referans TL": 180,
+    "Açılış seviyesi": 30,
+    "Tür": "Ürün",
+    "Kaynak": "Üretim Tesisleri!128",
+    "Pazar alış seviyesi": 30
+  },
+  {
+    "Ürün ID": "P0084",
+    "Ad": "Taze Fasulye Konservesi",
+    "Referans TL": 400,
+    "Açılış seviyesi": 31,
+    "Tür": "Ürün",
+    "Kaynak": "Üretim Tesisleri!129",
+    "Pazar alış seviyesi": 31
+  },
+  {
+    "Ürün ID": "P0085",
+    "Ad": "Kavrulmuş kahve çekirdeği",
+    "Referans TL": 250,
+    "Açılış seviyesi": 22,
+    "Tür": "Ürün",
+    "Kaynak": "Üretim Tesisleri!130",
+    "Pazar alış seviyesi": 22
+  },
+  {
+    "Ürün ID": "P0086",
+    "Ad": "Donuk Taze Fasulye",
+    "Referans TL": 300,
+    "Açılış seviyesi": 68,
+    "Tür": "Ürün",
+    "Kaynak": "Üretim Tesisleri!131",
+    "Pazar alış seviyesi": 68
+  },
+  {
+    "Ürün ID": "P0087",
+    "Ad": "Donuk Lahana",
+    "Referans TL": 350,
+    "Açılış seviyesi": 68,
+    "Tür": "Ürün",
+    "Kaynak": "Üretim Tesisleri!132",
+    "Pazar alış seviyesi": 68
+  },
+  {
+    "Ürün ID": "P0088",
+    "Ad": "Donuk Karnabahar",
+    "Referans TL": 500,
+    "Açılış seviyesi": 68,
+    "Tür": "Ürün",
+    "Kaynak": "Üretim Tesisleri!133",
+    "Pazar alış seviyesi": 68
+  },
+  {
+    "Ürün ID": "P0089",
+    "Ad": "Donuk Orman meyvesi",
+    "Referans TL": 400,
+    "Açılış seviyesi": 68,
+    "Tür": "Ürün",
+    "Kaynak": "Üretim Tesisleri!134",
+    "Pazar alış seviyesi": 68
+  },
+  {
+    "Ürün ID": "P0090",
+    "Ad": "Espresso",
+    "Referans TL": 80,
+    "Açılış seviyesi": 23,
+    "Tür": "Tüketim",
+    "Kaynak": "Üretim Tesisleri!141",
+    "Pazar alış seviyesi": null
+  },
+  {
+    "Ürün ID": "P0091",
+    "Ad": "Filtre Kahve",
+    "Referans TL": 125,
+    "Açılış seviyesi": 23,
+    "Tür": "Tüketim",
+    "Kaynak": "Üretim Tesisleri!142",
+    "Pazar alış seviyesi": null
+  },
+  {
+    "Ürün ID": "P0092",
+    "Ad": "Pilav",
+    "Referans TL": 110,
+    "Açılış seviyesi": 23,
+    "Tür": "Tüketim",
+    "Kaynak": "Üretim Tesisleri!143",
+    "Pazar alış seviyesi": null
+  },
+  {
+    "Ürün ID": "P0093",
+    "Ad": "Taş",
+    "Referans TL": 30,
+    "Açılış seviyesi": 5,
+    "Tür": "Maden",
+    "Kaynak": "155–159",
+    "Pazar alış seviyesi": 5
+  },
+  {
+    "Ürün ID": "P0094",
+    "Ad": "Kömür",
+    "Referans TL": 75,
+    "Açılış seviyesi": 8,
+    "Tür": "Maden",
+    "Kaynak": "155–159",
+    "Pazar alış seviyesi": 8
+  },
+  {
+    "Ürün ID": "P0095",
+    "Ad": "Demir cevheri",
+    "Referans TL": 120,
+    "Açılış seviyesi": 10,
+    "Tür": "Maden",
+    "Kaynak": "155–159",
+    "Pazar alış seviyesi": 10
+  },
+  {
+    "Ürün ID": "P0096",
+    "Ad": "Bakır cevheri",
+    "Referans TL": 200,
+    "Açılış seviyesi": 15,
+    "Tür": "Maden",
+    "Kaynak": "155–159",
+    "Pazar alış seviyesi": 15
+  },
+  {
+    "Ürün ID": "P0097",
+    "Ad": "Boksit",
+    "Referans TL": 350,
+    "Açılış seviyesi": 20,
+    "Tür": "Maden",
+    "Kaynak": "155–159",
+    "Pazar alış seviyesi": 20
+  },
+  {
+    "Ürün ID": "P0098",
+    "Ad": "Gümüş cevheri",
+    "Referans TL": 850,
+    "Açılış seviyesi": 30,
+    "Tür": "Maden",
+    "Kaynak": "155–159",
+    "Pazar alış seviyesi": 30
+  },
+  {
+    "Ürün ID": "P0099",
+    "Ad": "Kavak tomruğu",
+    "Referans TL": 250,
+    "Açılış seviyesi": 8,
+    "Tür": "Tomruk",
+    "Kaynak": "176–180",
+    "Pazar alış seviyesi": 8
+  },
+  {
+    "Ürün ID": "P0100",
+    "Ad": "Çam tomruğu",
+    "Referans TL": 500,
+    "Açılış seviyesi": 12,
+    "Tür": "Tomruk",
+    "Kaynak": "176–180",
+    "Pazar alış seviyesi": 12
+  },
+  {
+    "Ürün ID": "P0101",
+    "Ad": "Kayın tomruğu",
+    "Referans TL": 1000,
+    "Açılış seviyesi": 18,
+    "Tür": "Tomruk",
+    "Kaynak": "176–180",
+    "Pazar alış seviyesi": 18
+  },
+  {
+    "Ürün ID": "P0102",
+    "Ad": "Meşe tomruğu",
+    "Referans TL": 2000,
+    "Açılış seviyesi": 25,
+    "Tür": "Tomruk",
+    "Kaynak": "176–180",
+    "Pazar alış seviyesi": 25
+  },
+  {
+    "Ürün ID": "P0103",
+    "Ad": "Ceviz tomruğu",
+    "Referans TL": 4000,
+    "Açılış seviyesi": 35,
+    "Tür": "Tomruk",
+    "Kaynak": "176–180",
+    "Pazar alış seviyesi": 35
+  },
+  {
+    "Ürün ID": "P0104",
+    "Ad": "Demir",
+    "Referans TL": 200,
+    "Açılış seviyesi": 10,
+    "Tür": "Ara ürün",
+    "Kaynak": "391–398",
+    "Pazar alış seviyesi": 10
+  },
+  {
+    "Ürün ID": "P0105",
+    "Ad": "Çelik",
+    "Referans TL": 350,
+    "Açılış seviyesi": 15,
+    "Tür": "Ara ürün",
+    "Kaynak": "391–398",
+    "Pazar alış seviyesi": 10
+  },
+  {
+    "Ürün ID": "P0106",
+    "Ad": "Bakır",
+    "Referans TL": 300,
+    "Açılış seviyesi": 15,
+    "Tür": "Ara ürün",
+    "Kaynak": "391–398",
+    "Pazar alış seviyesi": 15
+  },
+  {
+    "Ürün ID": "P0107",
+    "Ad": "Alüminyum",
+    "Referans TL": 500,
+    "Açılış seviyesi": 20,
+    "Tür": "Ara ürün",
+    "Kaynak": "391–398",
+    "Pazar alış seviyesi": 20
+  },
+  {
+    "Ürün ID": "P0108",
+    "Ad": "Gümüş",
+    "Referans TL": 1250,
+    "Açılış seviyesi": 30,
+    "Tür": "Ara ürün",
+    "Kaynak": "391–398",
+    "Pazar alış seviyesi": 30
+  },
+  {
+    "Ürün ID": "P0109",
+    "Ad": "Çimento",
+    "Referans TL": 125,
+    "Açılış seviyesi": 12,
+    "Tür": "Ara ürün",
+    "Kaynak": "391–398",
+    "Pazar alış seviyesi": 12
+  },
+  {
+    "Ürün ID": "P0110",
+    "Ad": "Beton",
+    "Referans TL": 150,
+    "Açılış seviyesi": 18,
+    "Tür": "Ara ürün",
+    "Kaynak": "391–398",
+    "Pazar alış seviyesi": 10
+  },
+  {
+    "Ürün ID": "P0111",
+    "Ad": "Bakır kablo",
+    "Referans TL": 300,
+    "Açılış seviyesi": 25,
+    "Tür": "Ara ürün",
+    "Kaynak": "391–398",
+    "Pazar alış seviyesi": 10
+  },
+  {
+    "Ürün ID": "P0112",
+    "Ad": "Alüminyum profil",
+    "Referans TL": 700,
+    "Açılış seviyesi": 20,
+    "Tür": "Ara ürün",
+    "Kaynak": "391–398",
+    "Pazar alış seviyesi": 10
+  },
+  {
+    "Ürün ID": "P0113",
+    "Ad": "Gümüş takı",
+    "Referans TL": 3500,
+    "Açılış seviyesi": 35,
+    "Tür": "Ara ürün",
+    "Kaynak": "391–398",
+    "Pazar alış seviyesi": 35
+  },
+  {
+    "Ürün ID": "P0114",
+    "Ad": "Kereste",
+    "Referans TL": 200,
+    "Açılış seviyesi": 8,
+    "Tür": "Ara ürün",
+    "Kaynak": "391–398",
+    "Pazar alış seviyesi": 8
+  },
+  {
+    "Ürün ID": "P0115",
+    "Ad": "Mobilya",
+    "Referans TL": 1500,
+    "Açılış seviyesi": 20,
+    "Tür": "Ara ürün",
+    "Kaynak": "391–398",
+    "Pazar alış seviyesi": 20
+  },
+  {
+    "Ürün ID": "P0116",
+    "Ad": "Kağıt",
+    "Referans TL": 80,
+    "Açılış seviyesi": 15,
+    "Tür": "Ara ürün",
+    "Kaynak": "391–398",
+    "Pazar alış seviyesi": 15
+  }
+]

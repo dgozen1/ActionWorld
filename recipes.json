@@ -1,0 +1,4883 @@
+[
+  {
+    "Reçete ID": "R0001",
+    "Tesis ID": "F001",
+    "Sektör": "Çiftlik",
+    "İşlem türü": "Üretim",
+    "Seviye": 1,
+    "Süre sn": 300,
+    "Kaynak fiyat TL": 50,
+    "Kaynak satır": 2,
+    "Uygulanan fiyat kaynağı": null,
+    "inputs": [
+      {
+        "Reçete ID": "R0001",
+        "Ürün ID": "P0028",
+        "Miktar": 1,
+        "Kaynak adı": "Hayvan yemi"
+      }
+    ],
+    "outputs": [
+      {
+        "Reçete ID": "R0001",
+        "Ürün ID": "P0027",
+        "Miktar": 3,
+        "Kaynak adı": "Yumurta"
+      }
+    ]
+  },
+  {
+    "Reçete ID": "R0002",
+    "Tesis ID": "F002",
+    "Sektör": "Çiftlik",
+    "İşlem türü": "Üretim",
+    "Seviye": 2,
+    "Süre sn": 120,
+    "Kaynak fiyat TL": 60,
+    "Kaynak satır": 3,
+    "Uygulanan fiyat kaynağı": null,
+    "inputs": [
+      {
+        "Reçete ID": "R0002",
+        "Ürün ID": "P0003",
+        "Miktar": 2,
+        "Kaynak adı": "Mısır"
+      }
+    ],
+    "outputs": [
+      {
+        "Reçete ID": "R0002",
+        "Ürün ID": "P0028",
+        "Miktar": 2,
+        "Kaynak adı": "Hayvan yemi"
+      }
+    ]
+  },
+  {
+    "Reçete ID": "R0003",
+    "Tesis ID": "F002",
+    "Sektör": "Çiftlik",
+    "İşlem türü": "Üretim",
+    "Seviye": 2,
+    "Süre sn": 120,
+    "Kaynak fiyat TL": 60,
+    "Kaynak satır": 4,
+    "Uygulanan fiyat kaynağı": null,
+    "inputs": [
+      {
+        "Reçete ID": "R0003",
+        "Ürün ID": "P0001",
+        "Miktar": 5,
+        "Kaynak adı": "Buğday"
+      }
+    ],
+    "outputs": [
+      {
+        "Reçete ID": "R0003",
+        "Ürün ID": "P0028",
+        "Miktar": 1,
+        "Kaynak adı": "Hayvan yemi"
+      }
+    ]
+  },
+  {
+    "Reçete ID": "R0004",
+    "Tesis ID": "F002",
+    "Sektör": "Çiftlik",
+    "İşlem türü": "Üretim",
+    "Seviye": 5,
+    "Süre sn": 120,
+    "Kaynak fiyat TL": 60,
+    "Kaynak satır": 5,
+    "Uygulanan fiyat kaynağı": null,
+    "inputs": [
+      {
+        "Reçete ID": "R0004",
+        "Ürün ID": "P0009",
+        "Miktar": 2,
+        "Kaynak adı": "Arpa"
+      }
+    ],
+    "outputs": [
+      {
+        "Reçete ID": "R0004",
+        "Ürün ID": "P0028",
+        "Miktar": 5,
+        "Kaynak adı": "Hayvan yemi"
+      }
+    ]
+  },
+  {
+    "Reçete ID": "R0005",
+    "Tesis ID": "F002",
+    "Sektör": "Çiftlik",
+    "İşlem türü": "Üretim",
+    "Seviye": 17,
+    "Süre sn": 14400,
+    "Kaynak fiyat TL": 1600,
+    "Kaynak satır": 6,
+    "Uygulanan fiyat kaynağı": null,
+    "inputs": [
+      {
+        "Reçete ID": "R0005",
+        "Ürün ID": "P0017",
+        "Miktar": 2,
+        "Kaynak adı": "Ayçiçeği"
+      }
+    ],
+    "outputs": [
+      {
+        "Reçete ID": "R0005",
+        "Ürün ID": "P0029",
+        "Miktar": 1,
+        "Kaynak adı": "Ayçiçek yağı"
+      }
+    ]
+  },
+  {
+    "Reçete ID": "R0006",
+    "Tesis ID": "F003",
+    "Sektör": "Çiftlik",
+    "İşlem türü": "Üretim",
+    "Seviye": 4,
+    "Süre sn": 600,
+    "Kaynak fiyat TL": 80,
+    "Kaynak satır": 7,
+    "Uygulanan fiyat kaynağı": null,
+    "inputs": [
+      {
+        "Reçete ID": "R0006",
+        "Ürün ID": "P0028",
+        "Miktar": 1,
+        "Kaynak adı": "Hayvan yemi"
+      }
+    ],
+    "outputs": [
+      {
+        "Reçete ID": "R0006",
+        "Ürün ID": "P0030",
+        "Miktar": 2,
+        "Kaynak adı": "Süt"
+      }
+    ]
+  },
+  {
+    "Reçete ID": "R0007",
+    "Tesis ID": "F004",
+    "Sektör": "Çiftlik",
+    "İşlem türü": "Üretim",
+    "Seviye": 9,
+    "Süre sn": 1800,
+    "Kaynak fiyat TL": 230,
+    "Kaynak satır": 8,
+    "Uygulanan fiyat kaynağı": null,
+    "inputs": [
+      {
+        "Reçete ID": "R0007",
+        "Ürün ID": "P0030",
+        "Miktar": 2,
+        "Kaynak adı": "Süt"
+      }
+    ],
+    "outputs": [
+      {
+        "Reçete ID": "R0007",
+        "Ürün ID": "P0031",
+        "Miktar": 1,
+        "Kaynak adı": "Peynir"
+      }
+    ]
+  },
+  {
+    "Reçete ID": "R0008",
+    "Tesis ID": "F004",
+    "Sektör": "Çiftlik",
+    "İşlem türü": "Üretim",
+    "Seviye": 55,
+    "Süre sn": 10800,
+    "Kaynak fiyat TL": 1350,
+    "Kaynak satır": 9,
+    "Uygulanan fiyat kaynağı": null,
+    "inputs": [
+      {
+        "Reçete ID": "R0008",
+        "Ürün ID": "P0033",
+        "Miktar": 4,
+        "Kaynak adı": "Keçi sütü"
+      }
+    ],
+    "outputs": [
+      {
+        "Reçete ID": "R0008",
+        "Ürün ID": "P0032",
+        "Miktar": 1,
+        "Kaynak adı": "Keçi peyniri"
+      }
+    ]
+  },
+  {
+    "Reçete ID": "R0009",
+    "Tesis ID": "F004",
+    "Sektör": "Çiftlik",
+    "İşlem türü": "Üretim",
+    "Seviye": 69,
+    "Süre sn": 14400,
+    "Kaynak fiyat TL": 3750,
+    "Kaynak satır": 10,
+    "Uygulanan fiyat kaynağı": null,
+    "inputs": [
+      {
+        "Reçete ID": "R0009",
+        "Ürün ID": "P0035",
+        "Miktar": 6,
+        "Kaynak adı": "Eşek sütü"
+      },
+      {
+        "Reçete ID": "R0009",
+        "Ürün ID": "P0033",
+        "Miktar": 4,
+        "Kaynak adı": "Keçi sütü"
+      }
+    ],
+    "outputs": [
+      {
+        "Reçete ID": "R0009",
+        "Ürün ID": "P0034",
+        "Miktar": 1,
+        "Kaynak adı": "Eşek peyniri"
+      }
+    ]
+  },
+  {
+    "Reçete ID": "R0010",
+    "Tesis ID": "F005",
+    "Sektör": "Çiftlik",
+    "İşlem türü": "Üretim",
+    "Seviye": 6,
+    "Süre sn": 1200,
+    "Kaynak fiyat TL": 180,
+    "Kaynak satır": 11,
+    "Uygulanan fiyat kaynağı": null,
+    "inputs": [
+      {
+        "Reçete ID": "R0010",
+        "Ürün ID": "P0001",
+        "Miktar": 8,
+        "Kaynak adı": "Buğday"
+      },
+      {
+        "Reçete ID": "R0010",
+        "Ürün ID": "P0009",
+        "Miktar": 4,
+        "Kaynak adı": "Arpa"
+      }
+    ],
+    "outputs": [
+      {
+        "Reçete ID": "R0010",
+        "Ürün ID": "P0036",
+        "Miktar": 3,
+        "Kaynak adı": "Tahıl kırması"
+      }
+    ]
+  },
+  {
+    "Reçete ID": "R0011",
+    "Tesis ID": "F005",
+    "Sektör": "Çiftlik",
+    "İşlem türü": "Üretim",
+    "Seviye": 6,
+    "Süre sn": 240,
+    "Kaynak fiyat TL": 60,
+    "Kaynak satır": 12,
+    "Uygulanan fiyat kaynağı": null,
+    "inputs": [
+      {
+        "Reçete ID": "R0011",
+        "Ürün ID": "P0036",
+        "Miktar": 1,
+        "Kaynak adı": "Tahıl kırması"
+      }
+    ],
+    "outputs": [
+      {
+        "Reçete ID": "R0011",
+        "Ürün ID": "P0037",
+        "Miktar": 4,
+        "Kaynak adı": "Un"
+      }
+    ]
+  },
+  {
+    "Reçete ID": "R0012",
+    "Tesis ID": "F005",
+    "Sektör": "Çiftlik",
+    "İşlem türü": "Üretim",
+    "Seviye": 14,
+    "Süre sn": 720,
+    "Kaynak fiyat TL": 60,
+    "Kaynak satır": 13,
+    "Uygulanan fiyat kaynağı": null,
+    "inputs": [
+      {
+        "Reçete ID": "R0012",
+        "Ürün ID": "P0036",
+        "Miktar": 3,
+        "Kaynak adı": "Tahıl kırması"
+      }
+    ],
+    "outputs": [
+      {
+        "Reçete ID": "R0012",
+        "Ürün ID": "P0037",
+        "Miktar": 14,
+        "Kaynak adı": "Un"
+      }
+    ]
+  },
+  {
+    "Reçete ID": "R0013",
+    "Tesis ID": "F005",
+    "Sektör": "Çiftlik",
+    "İşlem türü": "Üretim",
+    "Seviye": 14,
+    "Süre sn": 1800,
+    "Kaynak fiyat TL": 260,
+    "Kaynak satır": 14,
+    "Uygulanan fiyat kaynağı": null,
+    "inputs": [
+      {
+        "Reçete ID": "R0013",
+        "Ürün ID": "P0036",
+        "Miktar": 2,
+        "Kaynak adı": "Tahıl kırması"
+      },
+      {
+        "Reçete ID": "R0013",
+        "Ürün ID": "P0011",
+        "Miktar": 2,
+        "Kaynak adı": "Lahana"
+      }
+    ],
+    "outputs": [
+      {
+        "Reçete ID": "R0013",
+        "Ürün ID": "P0038",
+        "Miktar": 3,
+        "Kaynak adı": "Doğal gübre"
+      }
+    ]
+  },
+  {
+    "Reçete ID": "R0014",
+    "Tesis ID": "F005",
+    "Sektör": "Çiftlik",
+    "İşlem türü": "Üretim",
+    "Seviye": 18,
+    "Süre sn": 1200,
+    "Kaynak fiyat TL": 60,
+    "Kaynak satır": 15,
+    "Uygulanan fiyat kaynağı": null,
+    "inputs": [
+      {
+        "Reçete ID": "R0014",
+        "Ürün ID": "P0009",
+        "Miktar": 8,
+        "Kaynak adı": "Arpa"
+      }
+    ],
+    "outputs": [
+      {
+        "Reçete ID": "R0014",
+        "Ürün ID": "P0028",
+        "Miktar": 17,
+        "Kaynak adı": "Hayvan yemi"
+      }
+    ]
+  },
+  {
+    "Reçete ID": "R0015",
+    "Tesis ID": "F006",
+    "Sektör": "Çiftlik",
+    "İşlem türü": "Üretim",
+    "Seviye": 29,
+    "Süre sn": 4800,
+    "Kaynak fiyat TL": 230,
+    "Kaynak satır": 16,
+    "Uygulanan fiyat kaynağı": null,
+    "inputs": [
+      {
+        "Reçete ID": "R0015",
+        "Ürün ID": "P0028",
+        "Miktar": 2,
+        "Kaynak adı": "Hayvan yemi"
+      }
+    ],
+    "outputs": [
+      {
+        "Reçete ID": "R0015",
+        "Ürün ID": "P0039",
+        "Miktar": 2,
+        "Kaynak adı": "Trüf mantarı"
+      }
+    ]
+  },
+  {
+    "Reçete ID": "R0016",
+    "Tesis ID": "F006",
+    "Sektör": "Çiftlik",
+    "İşlem türü": "Üretim",
+    "Seviye": 36,
+    "Süre sn": 6000,
+    "Kaynak fiyat TL": 230,
+    "Kaynak satır": 17,
+    "Uygulanan fiyat kaynağı": null,
+    "inputs": [
+      {
+        "Reçete ID": "R0016",
+        "Ürün ID": "P0003",
+        "Miktar": 6,
+        "Kaynak adı": "Mısır"
+      },
+      {
+        "Reçete ID": "R0016",
+        "Ürün ID": "P0006",
+        "Miktar": 8,
+        "Kaynak adı": "Marul"
+      }
+    ],
+    "outputs": [
+      {
+        "Reçete ID": "R0016",
+        "Ürün ID": "P0039",
+        "Miktar": 3,
+        "Kaynak adı": "Trüf mantarı"
+      }
+    ]
+  },
+  {
+    "Reçete ID": "R0017",
+    "Tesis ID": "F007",
+    "Sektör": "Çiftlik",
+    "İşlem türü": "Üretim",
+    "Seviye": 34,
+    "Süre sn": 7200,
+    "Kaynak fiyat TL": 35,
+    "Kaynak satır": 18,
+    "Uygulanan fiyat kaynağı": "35 TL yalnız Bal; Balmumu 150 TL (Ürünler)",
+    "inputs": [
+      {
+        "Reçete ID": "R0017",
+        "Ürün ID": "P0017",
+        "Miktar": 1,
+        "Kaynak adı": "Ayçiçeği"
+      }
+    ],
+    "outputs": [
+      {
+        "Reçete ID": "R0017",
+        "Ürün ID": "P0040",
+        "Miktar": 4,
+        "Kaynak adı": "Bal"
+      },
+      {
+        "Reçete ID": "R0017",
+        "Ürün ID": "P0041",
+        "Miktar": 4,
+        "Kaynak adı": "Balmumu"
+      }
+    ]
+  },
+  {
+    "Reçete ID": "R0018",
+    "Tesis ID": "F008",
+    "Sektör": "Çiftlik",
+    "İşlem türü": "Üretim",
+    "Seviye": 37,
+    "Süre sn": 3600,
+    "Kaynak fiyat TL": 190,
+    "Kaynak satır": 19,
+    "Uygulanan fiyat kaynağı": null,
+    "inputs": [
+      {
+        "Reçete ID": "R0018",
+        "Ürün ID": "P0028",
+        "Miktar": 2,
+        "Kaynak adı": "Hayvan yemi"
+      }
+    ],
+    "outputs": [
+      {
+        "Reçete ID": "R0018",
+        "Ürün ID": "P0042",
+        "Miktar": 2,
+        "Kaynak adı": "Yün"
+      }
+    ]
+  },
+  {
+    "Reçete ID": "R0019",
+    "Tesis ID": "F008",
+    "Sektör": "Çiftlik",
+    "İşlem türü": "Üretim",
+    "Seviye": 39,
+    "Süre sn": 4500,
+    "Kaynak fiyat TL": 190,
+    "Kaynak satır": 20,
+    "Uygulanan fiyat kaynağı": null,
+    "inputs": [
+      {
+        "Reçete ID": "R0019",
+        "Ürün ID": "P0009",
+        "Miktar": 4,
+        "Kaynak adı": "Arpa"
+      }
+    ],
+    "outputs": [
+      {
+        "Reçete ID": "R0019",
+        "Ürün ID": "P0042",
+        "Miktar": 3,
+        "Kaynak adı": "Yün"
+      }
+    ]
+  },
+  {
+    "Reçete ID": "R0020",
+    "Tesis ID": "F009",
+    "Sektör": "Çiftlik",
+    "İşlem türü": "Üretim",
+    "Seviye": 54,
+    "Süre sn": 3000,
+    "Kaynak fiyat TL": 185,
+    "Kaynak satır": 21,
+    "Uygulanan fiyat kaynağı": null,
+    "inputs": [
+      {
+        "Reçete ID": "R0020",
+        "Ürün ID": "P0028",
+        "Miktar": 2,
+        "Kaynak adı": "Hayvan yemi"
+      }
+    ],
+    "outputs": [
+      {
+        "Reçete ID": "R0020",
+        "Ürün ID": "P0033",
+        "Miktar": 2,
+        "Kaynak adı": "Keçi sütü"
+      }
+    ]
+  },
+  {
+    "Reçete ID": "R0021",
+    "Tesis ID": "F009",
+    "Sektör": "Çiftlik",
+    "İşlem türü": "Üretim",
+    "Seviye": 56,
+    "Süre sn": 4200,
+    "Kaynak fiyat TL": 185,
+    "Kaynak satır": 22,
+    "Uygulanan fiyat kaynağı": null,
+    "inputs": [
+      {
+        "Reçete ID": "R0021",
+        "Ürün ID": "P0006",
+        "Miktar": 6,
+        "Kaynak adı": "Marul"
+      },
+      {
+        "Reçete ID": "R0021",
+        "Ürün ID": "P0009",
+        "Miktar": 2,
+        "Kaynak adı": "Arpa"
+      }
+    ],
+    "outputs": [
+      {
+        "Reçete ID": "R0021",
+        "Ürün ID": "P0033",
+        "Miktar": 3,
+        "Kaynak adı": "Keçi sütü"
+      }
+    ]
+  },
+  {
+    "Reçete ID": "R0022",
+    "Tesis ID": "F010",
+    "Sektör": "Çiftlik",
+    "İşlem türü": "Üretim",
+    "Seviye": 64,
+    "Süre sn": 3600,
+    "Kaynak fiyat TL": 250,
+    "Kaynak satır": 23,
+    "Uygulanan fiyat kaynağı": null,
+    "inputs": [
+      {
+        "Reçete ID": "R0022",
+        "Ürün ID": "P0028",
+        "Miktar": 3,
+        "Kaynak adı": "Hayvan yemi"
+      }
+    ],
+    "outputs": [
+      {
+        "Reçete ID": "R0022",
+        "Ürün ID": "P0035",
+        "Miktar": 2,
+        "Kaynak adı": "Eşek sütü"
+      }
+    ]
+  },
+  {
+    "Reçete ID": "R0023",
+    "Tesis ID": "F011",
+    "Sektör": "Çiftlik",
+    "İşlem türü": "Üretim",
+    "Seviye": 11,
+    "Süre sn": 900,
+    "Kaynak fiyat TL": 450,
+    "Kaynak satır": 24,
+    "Uygulanan fiyat kaynağı": null,
+    "inputs": [
+      {
+        "Reçete ID": "R0023",
+        "Ürün ID": "P0006",
+        "Miktar": 4,
+        "Kaynak adı": "Marul"
+      },
+      {
+        "Reçete ID": "R0023",
+        "Ürün ID": "P0011",
+        "Miktar": 2,
+        "Kaynak adı": "Lahana"
+      }
+    ],
+    "outputs": [
+      {
+        "Reçete ID": "R0023",
+        "Ürün ID": "P0043",
+        "Miktar": 1,
+        "Kaynak adı": "Taze salata"
+      }
+    ]
+  },
+  {
+    "Reçete ID": "R0024",
+    "Tesis ID": "F011",
+    "Sektör": "Çiftlik",
+    "İşlem türü": "Üretim",
+    "Seviye": 13,
+    "Süre sn": 3600,
+    "Kaynak fiyat TL": 1700,
+    "Kaynak satır": 25,
+    "Uygulanan fiyat kaynağı": null,
+    "inputs": [
+      {
+        "Reçete ID": "R0024",
+        "Ürün ID": "P0011",
+        "Miktar": 4,
+        "Kaynak adı": "Lahana"
+      },
+      {
+        "Reçete ID": "R0024",
+        "Ürün ID": "P0012",
+        "Miktar": 4,
+        "Kaynak adı": "Karnabahar"
+      }
+    ],
+    "outputs": [
+      {
+        "Reçete ID": "R0024",
+        "Ürün ID": "P0044",
+        "Miktar": 1,
+        "Kaynak adı": "Sebze kutusu"
+      }
+    ]
+  },
+  {
+    "Reçete ID": "R0025",
+    "Tesis ID": "F011",
+    "Sektör": "Çiftlik",
+    "İşlem türü": "Üretim",
+    "Seviye": 15,
+    "Süre sn": 7200,
+    "Kaynak fiyat TL": 1100,
+    "Kaynak satır": 26,
+    "Uygulanan fiyat kaynağı": null,
+    "inputs": [
+      {
+        "Reçete ID": "R0025",
+        "Ürün ID": "P0016",
+        "Miktar": 2,
+        "Kaynak adı": "Kırmızı lahana"
+      }
+    ],
+    "outputs": [
+      {
+        "Reçete ID": "R0025",
+        "Ürün ID": "P0045",
+        "Miktar": 1,
+        "Kaynak adı": "Lahana turşusu"
+      }
+    ]
+  },
+  {
+    "Reçete ID": "R0026",
+    "Tesis ID": "F011",
+    "Sektör": "Çiftlik",
+    "İşlem türü": "Üretim",
+    "Seviye": 20,
+    "Süre sn": 2700,
+    "Kaynak fiyat TL": 1200,
+    "Kaynak satır": 27,
+    "Uygulanan fiyat kaynağı": null,
+    "inputs": [
+      {
+        "Reçete ID": "R0026",
+        "Ürün ID": "P0018",
+        "Miktar": 2,
+        "Kaynak adı": "Elma"
+      },
+      {
+        "Reçete ID": "R0026",
+        "Ürün ID": "P0006",
+        "Miktar": 4,
+        "Kaynak adı": "Marul"
+      },
+      {
+        "Reçete ID": "R0026",
+        "Ürün ID": "P0031",
+        "Miktar": 2,
+        "Kaynak adı": "Peynir"
+      }
+    ],
+    "outputs": [
+      {
+        "Reçete ID": "R0026",
+        "Ürün ID": "P0046",
+        "Miktar": 1,
+        "Kaynak adı": "Meyve bahçesi salatası"
+      }
+    ]
+  },
+  {
+    "Reçete ID": "R0027",
+    "Tesis ID": "F011",
+    "Sektör": "Çiftlik",
+    "İşlem türü": "Üretim",
+    "Seviye": 35,
+    "Süre sn": 28800,
+    "Kaynak fiyat TL": 5900,
+    "Kaynak satır": 28,
+    "Uygulanan fiyat kaynağı": null,
+    "inputs": [
+      {
+        "Reçete ID": "R0027",
+        "Ürün ID": "P0048",
+        "Miktar": 2,
+        "Kaynak adı": "Elma suyu"
+      },
+      {
+        "Reçete ID": "R0027",
+        "Ürün ID": "P0049",
+        "Miktar": 2,
+        "Kaynak adı": "Orman meyvesi konservesi"
+      },
+      {
+        "Reçete ID": "R0027",
+        "Ürün ID": "P0050",
+        "Miktar": 2,
+        "Kaynak adı": "Taze ekmek"
+      }
+    ],
+    "outputs": [
+      {
+        "Reçete ID": "R0027",
+        "Ürün ID": "P0047",
+        "Miktar": 1,
+        "Kaynak adı": "Hasat sepeti"
+      }
+    ]
+  },
+  {
+    "Reçete ID": "R0028",
+    "Tesis ID": "F012",
+    "Sektör": "Çiftlik",
+    "İşlem türü": "Üretim",
+    "Seviye": 12,
+    "Süre sn": 7200,
+    "Kaynak fiyat TL": 1100,
+    "Kaynak satır": 29,
+    "Uygulanan fiyat kaynağı": null,
+    "inputs": [
+      {
+        "Reçete ID": "R0028",
+        "Ürün ID": "P0013",
+        "Miktar": 4,
+        "Kaynak adı": "Taze fasulye"
+      },
+      {
+        "Reçete ID": "R0028",
+        "Ürün ID": "P0003",
+        "Miktar": 3,
+        "Kaynak adı": "Mısır"
+      },
+      {
+        "Reçete ID": "R0028",
+        "Ürün ID": "P0011",
+        "Miktar": 2,
+        "Kaynak adı": "Lahana"
+      }
+    ],
+    "outputs": [
+      {
+        "Reçete ID": "R0028",
+        "Ürün ID": "P0051",
+        "Miktar": 1,
+        "Kaynak adı": "Sebze güveci"
+      }
+    ]
+  },
+  {
+    "Reçete ID": "R0029",
+    "Tesis ID": "F012",
+    "Sektör": "Çiftlik",
+    "İşlem türü": "Üretim",
+    "Seviye": 16,
+    "Süre sn": 10800,
+    "Kaynak fiyat TL": 1650,
+    "Kaynak satır": 30,
+    "Uygulanan fiyat kaynağı": null,
+    "inputs": [
+      {
+        "Reçete ID": "R0029",
+        "Ürün ID": "P0013",
+        "Miktar": 4,
+        "Kaynak adı": "Taze fasulye"
+      },
+      {
+        "Reçete ID": "R0029",
+        "Ürün ID": "P0031",
+        "Miktar": 2,
+        "Kaynak adı": "Peynir"
+      },
+      {
+        "Reçete ID": "R0029",
+        "Ürün ID": "P0030",
+        "Miktar": 2,
+        "Kaynak adı": "Süt"
+      }
+    ],
+    "outputs": [
+      {
+        "Reçete ID": "R0029",
+        "Ürün ID": "P0052",
+        "Miktar": 1,
+        "Kaynak adı": "Taze fasulye graten"
+      }
+    ]
+  },
+  {
+    "Reçete ID": "R0030",
+    "Tesis ID": "F012",
+    "Sektör": "Çiftlik",
+    "İşlem türü": "Üretim",
+    "Seviye": 30,
+    "Süre sn": 10800,
+    "Kaynak fiyat TL": 880,
+    "Kaynak satır": 31,
+    "Uygulanan fiyat kaynağı": null,
+    "inputs": [
+      {
+        "Reçete ID": "R0030",
+        "Ürün ID": "P0027",
+        "Miktar": 4,
+        "Kaynak adı": "Yumurta"
+      },
+      {
+        "Reçete ID": "R0030",
+        "Ürün ID": "P0031",
+        "Miktar": 2,
+        "Kaynak adı": "Peynir"
+      },
+      {
+        "Reçete ID": "R0030",
+        "Ürün ID": "P0039",
+        "Miktar": 2,
+        "Kaynak adı": "Trüf mantarı"
+      }
+    ],
+    "outputs": [
+      {
+        "Reçete ID": "R0030",
+        "Ürün ID": "P0053",
+        "Miktar": 2,
+        "Kaynak adı": "Trüflü omlet"
+      }
+    ]
+  },
+  {
+    "Reçete ID": "R0031",
+    "Tesis ID": "F012",
+    "Sektör": "Çiftlik",
+    "İşlem türü": "Üretim",
+    "Seviye": 32,
+    "Süre sn": 14400,
+    "Kaynak fiyat TL": 2700,
+    "Kaynak satır": 32,
+    "Uygulanan fiyat kaynağı": null,
+    "inputs": [
+      {
+        "Reçete ID": "R0031",
+        "Ürün ID": "P0022",
+        "Miktar": 2,
+        "Kaynak adı": "Sakız kabağı"
+      },
+      {
+        "Reçete ID": "R0031",
+        "Ürün ID": "P0023",
+        "Miktar": 3,
+        "Kaynak adı": "Sırık fasulye"
+      },
+      {
+        "Reçete ID": "R0031",
+        "Ürün ID": "P0030",
+        "Miktar": 2,
+        "Kaynak adı": "Süt"
+      }
+    ],
+    "outputs": [
+      {
+        "Reçete ID": "R0031",
+        "Ürün ID": "P0054",
+        "Miktar": 1,
+        "Kaynak adı": "Kabak çorbası"
+      }
+    ]
+  },
+  {
+    "Reçete ID": "R0032",
+    "Tesis ID": "F013",
+    "Sektör": "Çiftlik",
+    "İşlem türü": "Üretim",
+    "Seviye": 40,
+    "Süre sn": 7200,
+    "Kaynak fiyat TL": 175,
+    "Kaynak satır": 33,
+    "Uygulanan fiyat kaynağı": "Ürünler / P0012 (Bahçe; kural 389)",
+    "inputs": [
+      {
+        "Reçete ID": "R0032",
+        "Ürün ID": "P0038",
+        "Miktar": 1,
+        "Kaynak adı": "Doğal gübre"
+      }
+    ],
+    "outputs": [
+      {
+        "Reçete ID": "R0032",
+        "Ürün ID": "P0012",
+        "Miktar": 8,
+        "Kaynak adı": "Karnabahar"
+      }
+    ]
+  },
+  {
+    "Reçete ID": "R0033",
+    "Tesis ID": "F013",
+    "Sektör": "Çiftlik",
+    "İşlem türü": "Üretim",
+    "Seviye": 41,
+    "Süre sn": 14400,
+    "Kaynak fiyat TL": 250,
+    "Kaynak satır": 34,
+    "Uygulanan fiyat kaynağı": "Ürünler / P0015 (Bahçe; kural 389)",
+    "inputs": [
+      {
+        "Reçete ID": "R0033",
+        "Ürün ID": "P0038",
+        "Miktar": 1,
+        "Kaynak adı": "Doğal gübre"
+      }
+    ],
+    "outputs": [
+      {
+        "Reçete ID": "R0033",
+        "Ürün ID": "P0015",
+        "Miktar": 8,
+        "Kaynak adı": "Bal kabağı"
+      }
+    ]
+  },
+  {
+    "Reçete ID": "R0034",
+    "Tesis ID": "F013",
+    "Sektör": "Çiftlik",
+    "İşlem türü": "Üretim",
+    "Seviye": 42,
+    "Süre sn": 21600,
+    "Kaynak fiyat TL": 340,
+    "Kaynak satır": 35,
+    "Uygulanan fiyat kaynağı": "Ürünler / P0016 (Bahçe; kural 389)",
+    "inputs": [
+      {
+        "Reçete ID": "R0034",
+        "Ürün ID": "P0038",
+        "Miktar": 2,
+        "Kaynak adı": "Doğal gübre"
+      }
+    ],
+    "outputs": [
+      {
+        "Reçete ID": "R0034",
+        "Ürün ID": "P0016",
+        "Miktar": 8,
+        "Kaynak adı": "Kırmızı lahana"
+      }
+    ]
+  },
+  {
+    "Reçete ID": "R0035",
+    "Tesis ID": "F013",
+    "Sektör": "Çiftlik",
+    "İşlem türü": "Üretim",
+    "Seviye": 44,
+    "Süre sn": 28800,
+    "Kaynak fiyat TL": 560,
+    "Kaynak satır": 36,
+    "Uygulanan fiyat kaynağı": "Ürünler / P0022 (Bahçe; kural 389)",
+    "inputs": [
+      {
+        "Reçete ID": "R0035",
+        "Ürün ID": "P0038",
+        "Miktar": 2,
+        "Kaynak adı": "Doğal gübre"
+      }
+    ],
+    "outputs": [
+      {
+        "Reçete ID": "R0035",
+        "Ürün ID": "P0022",
+        "Miktar": 6,
+        "Kaynak adı": "Sakız kabağı"
+      }
+    ]
+  },
+  {
+    "Reçete ID": "R0036",
+    "Tesis ID": "F013",
+    "Sektör": "Çiftlik",
+    "İşlem türü": "Üretim",
+    "Seviye": 48,
+    "Süre sn": 28800,
+    "Kaynak fiyat TL": 480,
+    "Kaynak satır": 37,
+    "Uygulanan fiyat kaynağı": "Ürünler / P0017 (Bahçe; kural 389)",
+    "inputs": [
+      {
+        "Reçete ID": "R0036",
+        "Ürün ID": "P0038",
+        "Miktar": 2,
+        "Kaynak adı": "Doğal gübre"
+      }
+    ],
+    "outputs": [
+      {
+        "Reçete ID": "R0036",
+        "Ürün ID": "P0017",
+        "Miktar": 6,
+        "Kaynak adı": "Ayçiçeği"
+      }
+    ]
+  },
+  {
+    "Reçete ID": "R0037",
+    "Tesis ID": "F013",
+    "Sektör": "Çiftlik",
+    "İşlem türü": "Üretim",
+    "Seviye": 49,
+    "Süre sn": 3600,
+    "Kaynak fiyat TL": 8,
+    "Kaynak satır": 38,
+    "Uygulanan fiyat kaynağı": "Ürünler / P0001 (Bahçe; kural 389)",
+    "inputs": [
+      {
+        "Reçete ID": "R0037",
+        "Ürün ID": "P0038",
+        "Miktar": 1,
+        "Kaynak adı": "Doğal gübre"
+      }
+    ],
+    "outputs": [
+      {
+        "Reçete ID": "R0037",
+        "Ürün ID": "P0001",
+        "Miktar": 50,
+        "Kaynak adı": "Buğday"
+      }
+    ]
+  },
+  {
+    "Reçete ID": "R0038",
+    "Tesis ID": "F013",
+    "Sektör": "Çiftlik",
+    "İşlem türü": "Üretim",
+    "Seviye": 49,
+    "Süre sn": 3600,
+    "Kaynak fiyat TL": 15,
+    "Kaynak satır": 39,
+    "Uygulanan fiyat kaynağı": "Ürünler / P0002 (Bahçe; kural 389)",
+    "inputs": [
+      {
+        "Reçete ID": "R0038",
+        "Ürün ID": "P0038",
+        "Miktar": 1,
+        "Kaynak adı": "Doğal gübre"
+      }
+    ],
+    "outputs": [
+      {
+        "Reçete ID": "R0038",
+        "Ürün ID": "P0002",
+        "Miktar": 26,
+        "Kaynak adı": "Domates"
+      }
+    ]
+  },
+  {
+    "Reçete ID": "R0039",
+    "Tesis ID": "F013",
+    "Sektör": "Çiftlik",
+    "İşlem türü": "Üretim",
+    "Seviye": 50,
+    "Süre sn": 3600,
+    "Kaynak fiyat TL": 40,
+    "Kaynak satır": 40,
+    "Uygulanan fiyat kaynağı": "Ürünler / P0003 (Bahçe; kural 389)",
+    "inputs": [
+      {
+        "Reçete ID": "R0039",
+        "Ürün ID": "P0038",
+        "Miktar": 1,
+        "Kaynak adı": "Doğal gübre"
+      }
+    ],
+    "outputs": [
+      {
+        "Reçete ID": "R0039",
+        "Ürün ID": "P0003",
+        "Miktar": 20,
+        "Kaynak adı": "Mısır"
+      }
+    ]
+  },
+  {
+    "Reçete ID": "R0040",
+    "Tesis ID": "F013",
+    "Sektör": "Çiftlik",
+    "İşlem türü": "Üretim",
+    "Seviye": 50,
+    "Süre sn": 3600,
+    "Kaynak fiyat TL": 45,
+    "Kaynak satır": 41,
+    "Uygulanan fiyat kaynağı": "Ürünler / P0004 (Bahçe; kural 389)",
+    "inputs": [
+      {
+        "Reçete ID": "R0040",
+        "Ürün ID": "P0038",
+        "Miktar": 1,
+        "Kaynak adı": "Doğal gübre"
+      }
+    ],
+    "outputs": [
+      {
+        "Reçete ID": "R0040",
+        "Ürün ID": "P0004",
+        "Miktar": 15,
+        "Kaynak adı": "Çarliston Biber"
+      }
+    ]
+  },
+  {
+    "Reçete ID": "R0041",
+    "Tesis ID": "F013",
+    "Sektör": "Çiftlik",
+    "İşlem türü": "Üretim",
+    "Seviye": 51,
+    "Süre sn": 3600,
+    "Kaynak fiyat TL": 50,
+    "Kaynak satır": 42,
+    "Uygulanan fiyat kaynağı": "Ürünler / P0005 (Bahçe; kural 389)",
+    "inputs": [
+      {
+        "Reçete ID": "R0041",
+        "Ürün ID": "P0038",
+        "Miktar": 1,
+        "Kaynak adı": "Doğal gübre"
+      }
+    ],
+    "outputs": [
+      {
+        "Reçete ID": "R0041",
+        "Ürün ID": "P0005",
+        "Miktar": 12,
+        "Kaynak adı": "Salatalık"
+      }
+    ]
+  },
+  {
+    "Reçete ID": "R0042",
+    "Tesis ID": "F013",
+    "Sektör": "Çiftlik",
+    "İşlem türü": "Üretim",
+    "Seviye": 51,
+    "Süre sn": 4800,
+    "Kaynak fiyat TL": 20,
+    "Kaynak satır": 43,
+    "Uygulanan fiyat kaynağı": "Ürünler / P0006 (Bahçe; kural 389)",
+    "inputs": [
+      {
+        "Reçete ID": "R0042",
+        "Ürün ID": "P0038",
+        "Miktar": 2,
+        "Kaynak adı": "Doğal gübre"
+      }
+    ],
+    "outputs": [
+      {
+        "Reçete ID": "R0042",
+        "Ürün ID": "P0006",
+        "Miktar": 40,
+        "Kaynak adı": "Marul"
+      }
+    ]
+  },
+  {
+    "Reçete ID": "R0043",
+    "Tesis ID": "F013",
+    "Sektör": "Çiftlik",
+    "İşlem türü": "Üretim",
+    "Seviye": 52,
+    "Süre sn": 5400,
+    "Kaynak fiyat TL": 35,
+    "Kaynak satır": 44,
+    "Uygulanan fiyat kaynağı": "Ürünler / P0007 (Bahçe; kural 389)",
+    "inputs": [
+      {
+        "Reçete ID": "R0043",
+        "Ürün ID": "P0038",
+        "Miktar": 2,
+        "Kaynak adı": "Doğal gübre"
+      }
+    ],
+    "outputs": [
+      {
+        "Reçete ID": "R0043",
+        "Ürün ID": "P0007",
+        "Miktar": 23,
+        "Kaynak adı": "Kapya Biber"
+      }
+    ]
+  },
+  {
+    "Reçete ID": "R0044",
+    "Tesis ID": "F013",
+    "Sektör": "Çiftlik",
+    "İşlem türü": "Üretim",
+    "Seviye": 53,
+    "Süre sn": 6000,
+    "Kaynak fiyat TL": 40,
+    "Kaynak satır": 45,
+    "Uygulanan fiyat kaynağı": "Ürünler / P0008 (Bahçe; kural 389)",
+    "inputs": [
+      {
+        "Reçete ID": "R0044",
+        "Ürün ID": "P0038",
+        "Miktar": 2,
+        "Kaynak adı": "Doğal gübre"
+      }
+    ],
+    "outputs": [
+      {
+        "Reçete ID": "R0044",
+        "Ürün ID": "P0008",
+        "Miktar": 20,
+        "Kaynak adı": "Havuç"
+      }
+    ]
+  },
+  {
+    "Reçete ID": "R0045",
+    "Tesis ID": "F013",
+    "Sektör": "Çiftlik",
+    "İşlem türü": "Üretim",
+    "Seviye": 54,
+    "Süre sn": 6600,
+    "Kaynak fiyat TL": 85,
+    "Kaynak satır": 46,
+    "Uygulanan fiyat kaynağı": "Ürünler / P0009 (Bahçe; kural 389)",
+    "inputs": [
+      {
+        "Reçete ID": "R0045",
+        "Ürün ID": "P0038",
+        "Miktar": 2,
+        "Kaynak adı": "Doğal gübre"
+      }
+    ],
+    "outputs": [
+      {
+        "Reçete ID": "R0045",
+        "Ürün ID": "P0009",
+        "Miktar": 12,
+        "Kaynak adı": "Arpa"
+      }
+    ]
+  },
+  {
+    "Reçete ID": "R0046",
+    "Tesis ID": "F013",
+    "Sektör": "Çiftlik",
+    "İşlem türü": "Üretim",
+    "Seviye": 55,
+    "Süre sn": 6900,
+    "Kaynak fiyat TL": 80,
+    "Kaynak satır": 47,
+    "Uygulanan fiyat kaynağı": "Ürünler / P0010 (Bahçe; kural 389)",
+    "inputs": [
+      {
+        "Reçete ID": "R0046",
+        "Ürün ID": "P0038",
+        "Miktar": 2,
+        "Kaynak adı": "Doğal gübre"
+      }
+    ],
+    "outputs": [
+      {
+        "Reçete ID": "R0046",
+        "Ürün ID": "P0010",
+        "Miktar": 10,
+        "Kaynak adı": "Pirinç"
+      }
+    ]
+  },
+  {
+    "Reçete ID": "R0047",
+    "Tesis ID": "F013",
+    "Sektör": "Çiftlik",
+    "İşlem türü": "Üretim",
+    "Seviye": 56,
+    "Süre sn": 7200,
+    "Kaynak fiyat TL": 110,
+    "Kaynak satır": 48,
+    "Uygulanan fiyat kaynağı": "Ürünler / P0011 (Bahçe; kural 389)",
+    "inputs": [
+      {
+        "Reçete ID": "R0047",
+        "Ürün ID": "P0038",
+        "Miktar": 2,
+        "Kaynak adı": "Doğal gübre"
+      }
+    ],
+    "outputs": [
+      {
+        "Reçete ID": "R0047",
+        "Ürün ID": "P0011",
+        "Miktar": 8,
+        "Kaynak adı": "Lahana"
+      }
+    ]
+  },
+  {
+    "Reçete ID": "R0048",
+    "Tesis ID": "F013",
+    "Sektör": "Çiftlik",
+    "İşlem türü": "Üretim",
+    "Seviye": 57,
+    "Süre sn": 10800,
+    "Kaynak fiyat TL": 90,
+    "Kaynak satır": 49,
+    "Uygulanan fiyat kaynağı": "Ürünler / P0013 (Bahçe; kural 389)",
+    "inputs": [
+      {
+        "Reçete ID": "R0048",
+        "Ürün ID": "P0038",
+        "Miktar": 2,
+        "Kaynak adı": "Doğal gübre"
+      }
+    ],
+    "outputs": [
+      {
+        "Reçete ID": "R0048",
+        "Ürün ID": "P0013",
+        "Miktar": 8,
+        "Kaynak adı": "Taze Fasulye"
+      }
+    ]
+  },
+  {
+    "Reçete ID": "R0049",
+    "Tesis ID": "F013",
+    "Sektör": "Çiftlik",
+    "İşlem türü": "Üretim",
+    "Seviye": 58,
+    "Süre sn": 14400,
+    "Kaynak fiyat TL": 150,
+    "Kaynak satır": 50,
+    "Uygulanan fiyat kaynağı": "Ürünler / P0014 (Bahçe; kural 389)",
+    "inputs": [
+      {
+        "Reçete ID": "R0049",
+        "Ürün ID": "P0038",
+        "Miktar": 3,
+        "Kaynak adı": "Doğal gübre"
+      }
+    ],
+    "outputs": [
+      {
+        "Reçete ID": "R0049",
+        "Ürün ID": "P0014",
+        "Miktar": 8,
+        "Kaynak adı": "Avokado"
+      }
+    ]
+  },
+  {
+    "Reçete ID": "R0050",
+    "Tesis ID": "F013",
+    "Sektör": "Çiftlik",
+    "İşlem türü": "Üretim",
+    "Seviye": 80,
+    "Süre sn": 43200,
+    "Kaynak fiyat TL": 9800,
+    "Kaynak satır": 51,
+    "Uygulanan fiyat kaynağı": null,
+    "inputs": [
+      {
+        "Reçete ID": "R0050",
+        "Ürün ID": "P0022",
+        "Miktar": 3,
+        "Kaynak adı": "Sakız kabağı"
+      },
+      {
+        "Reçete ID": "R0050",
+        "Ürün ID": "P0012",
+        "Miktar": 6,
+        "Kaynak adı": "Karnabahar"
+      },
+      {
+        "Reçete ID": "R0050",
+        "Ürün ID": "P0016",
+        "Miktar": 3,
+        "Kaynak adı": "Kırmızı lahana"
+      },
+      {
+        "Reçete ID": "R0050",
+        "Ürün ID": "P0038",
+        "Miktar": 3,
+        "Kaynak adı": "Doğal gübre"
+      }
+    ],
+    "outputs": [
+      {
+        "Reçete ID": "R0050",
+        "Ürün ID": "P0055",
+        "Miktar": 1,
+        "Kaynak adı": "Ödüllü ürün"
+      }
+    ]
+  },
+  {
+    "Reçete ID": "R0051",
+    "Tesis ID": "F014",
+    "Sektör": "Fabrikalar",
+    "İşlem türü": "Üretim",
+    "Seviye": 43,
+    "Süre sn": 5400,
+    "Kaynak fiyat TL": 420,
+    "Kaynak satır": 52,
+    "Uygulanan fiyat kaynağı": null,
+    "inputs": [
+      {
+        "Reçete ID": "R0051",
+        "Ürün ID": "P0042",
+        "Miktar": 3,
+        "Kaynak adı": "Yün"
+      }
+    ],
+    "outputs": [
+      {
+        "Reçete ID": "R0051",
+        "Ürün ID": "P0056",
+        "Miktar": 2,
+        "Kaynak adı": "İplik"
+      }
+    ]
+  },
+  {
+    "Reçete ID": "R0052",
+    "Tesis ID": "F015",
+    "Sektör": "Fabrikalar",
+    "İşlem türü": "Üretim",
+    "Seviye": 45,
+    "Süre sn": 14400,
+    "Kaynak fiyat TL": 2600,
+    "Kaynak satır": 53,
+    "Uygulanan fiyat kaynağı": null,
+    "inputs": [
+      {
+        "Reçete ID": "R0052",
+        "Ürün ID": "P0056",
+        "Miktar": 4,
+        "Kaynak adı": "İplik"
+      }
+    ],
+    "outputs": [
+      {
+        "Reçete ID": "R0052",
+        "Ürün ID": "P0057",
+        "Miktar": 1,
+        "Kaynak adı": "Kumaş"
+      }
+    ]
+  },
+  {
+    "Reçete ID": "R0053",
+    "Tesis ID": "F016",
+    "Sektör": "Fabrikalar",
+    "İşlem türü": "Üretim",
+    "Seviye": 46,
+    "Süre sn": 3600,
+    "Kaynak fiyat TL": 1200,
+    "Kaynak satır": 54,
+    "Uygulanan fiyat kaynağı": null,
+    "inputs": [
+      {
+        "Reçete ID": "R0053",
+        "Ürün ID": "P0057",
+        "Miktar": 1,
+        "Kaynak adı": "Kumaş"
+      }
+    ],
+    "outputs": [
+      {
+        "Reçete ID": "R0053",
+        "Ürün ID": "P0058",
+        "Miktar": 3,
+        "Kaynak adı": "Tişört"
+      }
+    ]
+  },
+  {
+    "Reçete ID": "R0054",
+    "Tesis ID": "F016",
+    "Sektör": "Fabrikalar",
+    "İşlem türü": "Üretim",
+    "Seviye": 47,
+    "Süre sn": 4500,
+    "Kaynak fiyat TL": 2000,
+    "Kaynak satır": 55,
+    "Uygulanan fiyat kaynağı": null,
+    "inputs": [
+      {
+        "Reçete ID": "R0054",
+        "Ürün ID": "P0057",
+        "Miktar": 1,
+        "Kaynak adı": "Kumaş"
+      }
+    ],
+    "outputs": [
+      {
+        "Reçete ID": "R0054",
+        "Ürün ID": "P0059",
+        "Miktar": 2,
+        "Kaynak adı": "Pantolon"
+      }
+    ]
+  },
+  {
+    "Reçete ID": "R0055",
+    "Tesis ID": "F016",
+    "Sektör": "Fabrikalar",
+    "İşlem türü": "Üretim",
+    "Seviye": 48,
+    "Süre sn": 4500,
+    "Kaynak fiyat TL": 4500,
+    "Kaynak satır": 56,
+    "Uygulanan fiyat kaynağı": null,
+    "inputs": [
+      {
+        "Reçete ID": "R0055",
+        "Ürün ID": "P0057",
+        "Miktar": 1,
+        "Kaynak adı": "Kumaş"
+      }
+    ],
+    "outputs": [
+      {
+        "Reçete ID": "R0055",
+        "Ürün ID": "P0060",
+        "Miktar": 1,
+        "Kaynak adı": "Ceket"
+      }
+    ]
+  },
+  {
+    "Reçete ID": "R0056",
+    "Tesis ID": "F016",
+    "Sektör": "Fabrikalar",
+    "İşlem türü": "Üretim",
+    "Seviye": 49,
+    "Süre sn": 4200,
+    "Kaynak fiyat TL": 4500,
+    "Kaynak satır": 57,
+    "Uygulanan fiyat kaynağı": null,
+    "inputs": [
+      {
+        "Reçete ID": "R0056",
+        "Ürün ID": "P0057",
+        "Miktar": 1,
+        "Kaynak adı": "Kumaş"
+      }
+    ],
+    "outputs": [
+      {
+        "Reçete ID": "R0056",
+        "Ürün ID": "P0061",
+        "Miktar": 1,
+        "Kaynak adı": "Nevresim"
+      }
+    ]
+  },
+  {
+    "Reçete ID": "R0057",
+    "Tesis ID": "F016",
+    "Sektör": "Fabrikalar",
+    "İşlem türü": "Üretim",
+    "Seviye": 49,
+    "Süre sn": 4200,
+    "Kaynak fiyat TL": 2750,
+    "Kaynak satır": 58,
+    "Uygulanan fiyat kaynağı": null,
+    "inputs": [
+      {
+        "Reçete ID": "R0057",
+        "Ürün ID": "P0057",
+        "Miktar": 1,
+        "Kaynak adı": "Kumaş"
+      }
+    ],
+    "outputs": [
+      {
+        "Reçete ID": "R0057",
+        "Ürün ID": "P0062",
+        "Miktar": 2,
+        "Kaynak adı": "Çarşaf"
+      }
+    ]
+  },
+  {
+    "Reçete ID": "R0058",
+    "Tesis ID": "F016",
+    "Sektör": "Fabrikalar",
+    "İşlem türü": "Üretim",
+    "Seviye": 49,
+    "Süre sn": 1200,
+    "Kaynak fiyat TL": 450,
+    "Kaynak satır": 59,
+    "Uygulanan fiyat kaynağı": null,
+    "inputs": [
+      {
+        "Reçete ID": "R0058",
+        "Ürün ID": "P0057",
+        "Miktar": 1,
+        "Kaynak adı": "Kumaş"
+      }
+    ],
+    "outputs": [
+      {
+        "Reçete ID": "R0058",
+        "Ürün ID": "P0063",
+        "Miktar": 8,
+        "Kaynak adı": "Yastık Kılıfı"
+      }
+    ]
+  },
+  {
+    "Reçete ID": "R0059",
+    "Tesis ID": "F016",
+    "Sektör": "Fabrikalar",
+    "İşlem türü": "Üretim",
+    "Seviye": 50,
+    "Süre sn": 7200,
+    "Kaynak fiyat TL": 7000,
+    "Kaynak satır": 60,
+    "Uygulanan fiyat kaynağı": null,
+    "inputs": [
+      {
+        "Reçete ID": "R0059",
+        "Ürün ID": "P0057",
+        "Miktar": 2,
+        "Kaynak adı": "Kumaş"
+      }
+    ],
+    "outputs": [
+      {
+        "Reçete ID": "R0059",
+        "Ürün ID": "P0064",
+        "Miktar": 1,
+        "Kaynak adı": "Mobilya Kumaşı"
+      }
+    ]
+  },
+  {
+    "Reçete ID": "R0060",
+    "Tesis ID": "F017",
+    "Sektör": "Fabrikalar",
+    "İşlem türü": "Üretim",
+    "Seviye": 58,
+    "Süre sn": 6000,
+    "Kaynak fiyat TL": 1150,
+    "Kaynak satır": 61,
+    "Uygulanan fiyat kaynağı": null,
+    "inputs": [
+      {
+        "Reçete ID": "R0060",
+        "Ürün ID": "P0041",
+        "Miktar": 3,
+        "Kaynak adı": "Balmumu"
+      }
+    ],
+    "outputs": [
+      {
+        "Reçete ID": "R0060",
+        "Ürün ID": "P0065",
+        "Miktar": 1,
+        "Kaynak adı": "Balmumu mumları"
+      }
+    ]
+  },
+  {
+    "Reçete ID": "R0061",
+    "Tesis ID": "F017",
+    "Sektör": "Fabrikalar",
+    "İşlem türü": "Üretim",
+    "Seviye": 60,
+    "Süre sn": 28800,
+    "Kaynak fiyat TL": 9800,
+    "Kaynak satır": 62,
+    "Uygulanan fiyat kaynağı": null,
+    "inputs": [
+      {
+        "Reçete ID": "R0061",
+        "Ürün ID": "P0057",
+        "Miktar": 2,
+        "Kaynak adı": "Kumaş"
+      },
+      {
+        "Reçete ID": "R0061",
+        "Ürün ID": "P0042",
+        "Miktar": 6,
+        "Kaynak adı": "Yün"
+      }
+    ],
+    "outputs": [
+      {
+        "Reçete ID": "R0061",
+        "Ürün ID": "P0066",
+        "Miktar": 1,
+        "Kaynak adı": "Yün battaniye"
+      }
+    ]
+  },
+  {
+    "Reçete ID": "R0062",
+    "Tesis ID": "F017",
+    "Sektör": "Fabrikalar",
+    "İşlem türü": "Üretim",
+    "Seviye": 64,
+    "Süre sn": 21600,
+    "Kaynak fiyat TL": 2200,
+    "Kaynak satır": 63,
+    "Uygulanan fiyat kaynağı": null,
+    "inputs": [
+      {
+        "Reçete ID": "R0062",
+        "Ürün ID": "P0035",
+        "Miktar": 12,
+        "Kaynak adı": "Eşek sütü"
+      },
+      {
+        "Reçete ID": "R0062",
+        "Ürün ID": "P0029",
+        "Miktar": 2,
+        "Kaynak adı": "Ayçiçek yağı"
+      }
+    ],
+    "outputs": [
+      {
+        "Reçete ID": "R0062",
+        "Ürün ID": "P0067",
+        "Miktar": 4,
+        "Kaynak adı": "Eşek sütü sabunu"
+      }
+    ]
+  },
+  {
+    "Reçete ID": "R0063",
+    "Tesis ID": "F017",
+    "Sektör": "Fabrikalar",
+    "İşlem türü": "Üretim",
+    "Seviye": 77,
+    "Süre sn": 39600,
+    "Kaynak fiyat TL": 16800,
+    "Kaynak satır": 64,
+    "Uygulanan fiyat kaynağı": null,
+    "inputs": [
+      {
+        "Reçete ID": "R0063",
+        "Ürün ID": "P0067",
+        "Miktar": 2,
+        "Kaynak adı": "Eşek sütü sabunu"
+      },
+      {
+        "Reçete ID": "R0063",
+        "Ürün ID": "P0065",
+        "Miktar": 2,
+        "Kaynak adı": "Balmumu mumları"
+      },
+      {
+        "Reçete ID": "R0063",
+        "Ürün ID": "P0057",
+        "Miktar": 2,
+        "Kaynak adı": "Kumaş"
+      }
+    ],
+    "outputs": [
+      {
+        "Reçete ID": "R0063",
+        "Ürün ID": "P0068",
+        "Miktar": 1,
+        "Kaynak adı": "Banyo sepeti"
+      }
+    ]
+  },
+  {
+    "Reçete ID": "R0064",
+    "Tesis ID": "F018",
+    "Sektör": "Fabrikalar",
+    "İşlem türü": "Üretim",
+    "Seviye": 50,
+    "Süre sn": 2400,
+    "Kaynak fiyat TL": 180,
+    "Kaynak satır": 65,
+    "Uygulanan fiyat kaynağı": null,
+    "inputs": [
+      {
+        "Reçete ID": "R0064",
+        "Ürün ID": "P0001",
+        "Miktar": 160,
+        "Kaynak adı": "Buğday"
+      },
+      {
+        "Reçete ID": "R0064",
+        "Ürün ID": "P0009",
+        "Miktar": 80,
+        "Kaynak adı": "Arpa"
+      }
+    ],
+    "outputs": [
+      {
+        "Reçete ID": "R0064",
+        "Ürün ID": "P0036",
+        "Miktar": 60,
+        "Kaynak adı": "Tahıl kırması"
+      }
+    ]
+  },
+  {
+    "Reçete ID": "R0065",
+    "Tesis ID": "F018",
+    "Sektör": "Fabrikalar",
+    "İşlem türü": "Üretim",
+    "Seviye": 50,
+    "Süre sn": 3600,
+    "Kaynak fiyat TL": 260,
+    "Kaynak satır": 66,
+    "Uygulanan fiyat kaynağı": null,
+    "inputs": [
+      {
+        "Reçete ID": "R0065",
+        "Ürün ID": "P0036",
+        "Miktar": 40,
+        "Kaynak adı": "Tahıl kırması"
+      },
+      {
+        "Reçete ID": "R0065",
+        "Ürün ID": "P0011",
+        "Miktar": 40,
+        "Kaynak adı": "Lahana"
+      }
+    ],
+    "outputs": [
+      {
+        "Reçete ID": "R0065",
+        "Ürün ID": "P0038",
+        "Miktar": 60,
+        "Kaynak adı": "Doğal gübre"
+      }
+    ]
+  },
+  {
+    "Reçete ID": "R0066",
+    "Tesis ID": "F018",
+    "Sektör": "Fabrikalar",
+    "İşlem türü": "Üretim",
+    "Seviye": 50,
+    "Süre sn": 1440,
+    "Kaynak fiyat TL": 60,
+    "Kaynak satır": 67,
+    "Uygulanan fiyat kaynağı": null,
+    "inputs": [
+      {
+        "Reçete ID": "R0066",
+        "Ürün ID": "P0036",
+        "Miktar": 60,
+        "Kaynak adı": "Tahıl kırması"
+      }
+    ],
+    "outputs": [
+      {
+        "Reçete ID": "R0066",
+        "Ürün ID": "P0037",
+        "Miktar": 280,
+        "Kaynak adı": "Un"
+      }
+    ]
+  },
+  {
+    "Reçete ID": "R0067",
+    "Tesis ID": "F018",
+    "Sektör": "Fabrikalar",
+    "İşlem türü": "Üretim",
+    "Seviye": 50,
+    "Süre sn": 480,
+    "Kaynak fiyat TL": 60,
+    "Kaynak satır": 68,
+    "Uygulanan fiyat kaynağı": null,
+    "inputs": [
+      {
+        "Reçete ID": "R0067",
+        "Ürün ID": "P0036",
+        "Miktar": 20,
+        "Kaynak adı": "Tahıl kırması"
+      }
+    ],
+    "outputs": [
+      {
+        "Reçete ID": "R0067",
+        "Ürün ID": "P0037",
+        "Miktar": 80,
+        "Kaynak adı": "Un"
+      }
+    ]
+  },
+  {
+    "Reçete ID": "R0068",
+    "Tesis ID": "F018",
+    "Sektör": "Fabrikalar",
+    "İşlem türü": "Üretim",
+    "Seviye": 50,
+    "Süre sn": 2400,
+    "Kaynak fiyat TL": 60,
+    "Kaynak satır": 69,
+    "Uygulanan fiyat kaynağı": null,
+    "inputs": [
+      {
+        "Reçete ID": "R0068",
+        "Ürün ID": "P0009",
+        "Miktar": 160,
+        "Kaynak adı": "Arpa"
+      }
+    ],
+    "outputs": [
+      {
+        "Reçete ID": "R0068",
+        "Ürün ID": "P0028",
+        "Miktar": 340,
+        "Kaynak adı": "Hayvan yemi"
+      }
+    ]
+  },
+  {
+    "Reçete ID": "R0069",
+    "Tesis ID": "F018",
+    "Sektör": "Fabrikalar",
+    "İşlem türü": "Üretim",
+    "Seviye": 50,
+    "Süre sn": 240,
+    "Kaynak fiyat TL": 60,
+    "Kaynak satır": 70,
+    "Uygulanan fiyat kaynağı": null,
+    "inputs": [
+      {
+        "Reçete ID": "R0069",
+        "Ürün ID": "P0009",
+        "Miktar": 40,
+        "Kaynak adı": "Arpa"
+      }
+    ],
+    "outputs": [
+      {
+        "Reçete ID": "R0069",
+        "Ürün ID": "P0028",
+        "Miktar": 85,
+        "Kaynak adı": "Hayvan yemi"
+      }
+    ]
+  },
+  {
+    "Reçete ID": "R0070",
+    "Tesis ID": "F018",
+    "Sektör": "Fabrikalar",
+    "İşlem türü": "Üretim",
+    "Seviye": 50,
+    "Süre sn": 240,
+    "Kaynak fiyat TL": 60,
+    "Kaynak satır": 71,
+    "Uygulanan fiyat kaynağı": null,
+    "inputs": [
+      {
+        "Reçete ID": "R0070",
+        "Ürün ID": "P0003",
+        "Miktar": 40,
+        "Kaynak adı": "Mısır"
+      }
+    ],
+    "outputs": [
+      {
+        "Reçete ID": "R0070",
+        "Ürün ID": "P0028",
+        "Miktar": 40,
+        "Kaynak adı": "Hayvan yemi"
+      }
+    ]
+  },
+  {
+    "Reçete ID": "R0071",
+    "Tesis ID": "F018",
+    "Sektör": "Fabrikalar",
+    "İşlem türü": "Üretim",
+    "Seviye": 50,
+    "Süre sn": 240,
+    "Kaynak fiyat TL": 60,
+    "Kaynak satır": 72,
+    "Uygulanan fiyat kaynağı": null,
+    "inputs": [
+      {
+        "Reçete ID": "R0071",
+        "Ürün ID": "P0001",
+        "Miktar": 100,
+        "Kaynak adı": "Buğday"
+      }
+    ],
+    "outputs": [
+      {
+        "Reçete ID": "R0071",
+        "Ürün ID": "P0028",
+        "Miktar": 20,
+        "Kaynak adı": "Hayvan yemi"
+      }
+    ]
+  },
+  {
+    "Reçete ID": "R0072",
+    "Tesis ID": "F018",
+    "Sektör": "Fabrikalar",
+    "İşlem türü": "Üretim",
+    "Seviye": 50,
+    "Süre sn": 1800,
+    "Kaynak fiyat TL": 450,
+    "Kaynak satır": 73,
+    "Uygulanan fiyat kaynağı": null,
+    "inputs": [
+      {
+        "Reçete ID": "R0072",
+        "Ürün ID": "P0006",
+        "Miktar": 80,
+        "Kaynak adı": "Marul"
+      },
+      {
+        "Reçete ID": "R0072",
+        "Ürün ID": "P0011",
+        "Miktar": 40,
+        "Kaynak adı": "Lahana"
+      }
+    ],
+    "outputs": [
+      {
+        "Reçete ID": "R0072",
+        "Ürün ID": "P0043",
+        "Miktar": 20,
+        "Kaynak adı": "Taze salata"
+      }
+    ]
+  },
+  {
+    "Reçete ID": "R0073",
+    "Tesis ID": "F018",
+    "Sektör": "Fabrikalar",
+    "İşlem türü": "Üretim",
+    "Seviye": 50,
+    "Süre sn": 14400,
+    "Kaynak fiyat TL": 1100,
+    "Kaynak satır": 74,
+    "Uygulanan fiyat kaynağı": null,
+    "inputs": [
+      {
+        "Reçete ID": "R0073",
+        "Ürün ID": "P0016",
+        "Miktar": 20,
+        "Kaynak adı": "Kırmızı lahana"
+      }
+    ],
+    "outputs": [
+      {
+        "Reçete ID": "R0073",
+        "Ürün ID": "P0045",
+        "Miktar": 10,
+        "Kaynak adı": "Lahana turşusu"
+      }
+    ]
+  },
+  {
+    "Reçete ID": "R0074",
+    "Tesis ID": "F018",
+    "Sektör": "Fabrikalar",
+    "İşlem türü": "Üretim",
+    "Seviye": 50,
+    "Süre sn": 28800,
+    "Kaynak fiyat TL": 1600,
+    "Kaynak satır": 75,
+    "Uygulanan fiyat kaynağı": null,
+    "inputs": [
+      {
+        "Reçete ID": "R0074",
+        "Ürün ID": "P0017",
+        "Miktar": 20,
+        "Kaynak adı": "Ayçiçeği"
+      }
+    ],
+    "outputs": [
+      {
+        "Reçete ID": "R0074",
+        "Ürün ID": "P0029",
+        "Miktar": 10,
+        "Kaynak adı": "Ayçiçek yağı"
+      }
+    ]
+  },
+  {
+    "Reçete ID": "R0075",
+    "Tesis ID": "F018",
+    "Sektör": "Fabrikalar",
+    "İşlem türü": "Üretim",
+    "Seviye": 50,
+    "Süre sn": 1200,
+    "Kaynak fiyat TL": 80,
+    "Kaynak satır": 76,
+    "Uygulanan fiyat kaynağı": null,
+    "inputs": [
+      {
+        "Reçete ID": "R0075",
+        "Ürün ID": "P0028",
+        "Miktar": 20,
+        "Kaynak adı": "Hayvan yemi"
+      }
+    ],
+    "outputs": [
+      {
+        "Reçete ID": "R0075",
+        "Ürün ID": "P0030",
+        "Miktar": 40,
+        "Kaynak adı": "Süt"
+      }
+    ]
+  },
+  {
+    "Reçete ID": "R0076",
+    "Tesis ID": "F018",
+    "Sektör": "Fabrikalar",
+    "İşlem türü": "Üretim",
+    "Seviye": 50,
+    "Süre sn": 3600,
+    "Kaynak fiyat TL": 230,
+    "Kaynak satır": 77,
+    "Uygulanan fiyat kaynağı": null,
+    "inputs": [
+      {
+        "Reçete ID": "R0076",
+        "Ürün ID": "P0030",
+        "Miktar": 40,
+        "Kaynak adı": "Süt"
+      }
+    ],
+    "outputs": [
+      {
+        "Reçete ID": "R0076",
+        "Ürün ID": "P0031",
+        "Miktar": 20,
+        "Kaynak adı": "Peynir"
+      }
+    ]
+  },
+  {
+    "Reçete ID": "R0077",
+    "Tesis ID": "F018",
+    "Sektör": "Fabrikalar",
+    "İşlem türü": "Üretim",
+    "Seviye": 50,
+    "Süre sn": 600,
+    "Kaynak fiyat TL": 50,
+    "Kaynak satır": 78,
+    "Uygulanan fiyat kaynağı": null,
+    "inputs": [
+      {
+        "Reçete ID": "R0077",
+        "Ürün ID": "P0028",
+        "Miktar": 20,
+        "Kaynak adı": "Hayvan yemi"
+      }
+    ],
+    "outputs": [
+      {
+        "Reçete ID": "R0077",
+        "Ürün ID": "P0027",
+        "Miktar": 60,
+        "Kaynak adı": "Yumurta"
+      }
+    ]
+  },
+  {
+    "Reçete ID": "R0078",
+    "Tesis ID": "F018",
+    "Sektör": "Fabrikalar",
+    "İşlem türü": "Üretim",
+    "Seviye": 50,
+    "Süre sn": 2400,
+    "Kaynak fiyat TL": 340,
+    "Kaynak satır": 79,
+    "Uygulanan fiyat kaynağı": null,
+    "inputs": [
+      {
+        "Reçete ID": "R0078",
+        "Ürün ID": "P0037",
+        "Miktar": 80,
+        "Kaynak adı": "Un"
+      },
+      {
+        "Reçete ID": "R0078",
+        "Ürün ID": "P0030",
+        "Miktar": 40,
+        "Kaynak adı": "Süt"
+      }
+    ],
+    "outputs": [
+      {
+        "Reçete ID": "R0078",
+        "Ürün ID": "P0050",
+        "Miktar": 40,
+        "Kaynak adı": "Taze ekmek"
+      }
+    ]
+  },
+  {
+    "Reçete ID": "R0079",
+    "Tesis ID": "F018",
+    "Sektör": "Fabrikalar",
+    "İşlem türü": "Üretim",
+    "Seviye": 50,
+    "Süre sn": 14400,
+    "Kaynak fiyat TL": 1250,
+    "Kaynak satır": 80,
+    "Uygulanan fiyat kaynağı": null,
+    "inputs": [
+      {
+        "Reçete ID": "R0079",
+        "Ürün ID": "P0037",
+        "Miktar": 20,
+        "Kaynak adı": "Un"
+      },
+      {
+        "Reçete ID": "R0079",
+        "Ürün ID": "P0015",
+        "Miktar": 20,
+        "Kaynak adı": "Bal kabağı"
+      },
+      {
+        "Reçete ID": "R0079",
+        "Ürün ID": "P0027",
+        "Miktar": 20,
+        "Kaynak adı": "Yumurta"
+      }
+    ],
+    "outputs": [
+      {
+        "Reçete ID": "R0079",
+        "Ürün ID": "P0069",
+        "Miktar": 10,
+        "Kaynak adı": "Bal kabağı turtası"
+      }
+    ]
+  },
+  {
+    "Reçete ID": "R0080",
+    "Tesis ID": "F018",
+    "Sektör": "Fabrikalar",
+    "İşlem türü": "Üretim",
+    "Seviye": 50,
+    "Süre sn": 7200,
+    "Kaynak fiyat TL": 1700,
+    "Kaynak satır": 81,
+    "Uygulanan fiyat kaynağı": null,
+    "inputs": [
+      {
+        "Reçete ID": "R0080",
+        "Ürün ID": "P0011",
+        "Miktar": 80,
+        "Kaynak adı": "Lahana"
+      },
+      {
+        "Reçete ID": "R0080",
+        "Ürün ID": "P0012",
+        "Miktar": 80,
+        "Kaynak adı": "Karnabahar"
+      }
+    ],
+    "outputs": [
+      {
+        "Reçete ID": "R0080",
+        "Ürün ID": "P0044",
+        "Miktar": 20,
+        "Kaynak adı": "Sebze kutusu"
+      }
+    ]
+  },
+  {
+    "Reçete ID": "R0081",
+    "Tesis ID": "F018",
+    "Sektör": "Fabrikalar",
+    "İşlem türü": "Üretim",
+    "Seviye": 50,
+    "Süre sn": 14400,
+    "Kaynak fiyat TL": 1100,
+    "Kaynak satır": 82,
+    "Uygulanan fiyat kaynağı": null,
+    "inputs": [
+      {
+        "Reçete ID": "R0081",
+        "Ürün ID": "P0013",
+        "Miktar": 40,
+        "Kaynak adı": "Taze fasulye"
+      },
+      {
+        "Reçete ID": "R0081",
+        "Ürün ID": "P0003",
+        "Miktar": 30,
+        "Kaynak adı": "Mısır"
+      },
+      {
+        "Reçete ID": "R0081",
+        "Ürün ID": "P0011",
+        "Miktar": 20,
+        "Kaynak adı": "Lahana"
+      }
+    ],
+    "outputs": [
+      {
+        "Reçete ID": "R0081",
+        "Ürün ID": "P0051",
+        "Miktar": 10,
+        "Kaynak adı": "Sebze güveci"
+      }
+    ]
+  },
+  {
+    "Reçete ID": "R0082",
+    "Tesis ID": "F018",
+    "Sektör": "Fabrikalar",
+    "İşlem türü": "Üretim",
+    "Seviye": 50,
+    "Süre sn": 10800,
+    "Kaynak fiyat TL": 650,
+    "Kaynak satır": 83,
+    "Uygulanan fiyat kaynağı": null,
+    "inputs": [
+      {
+        "Reçete ID": "R0082",
+        "Ürün ID": "P0018",
+        "Miktar": 40,
+        "Kaynak adı": "Elma"
+      }
+    ],
+    "outputs": [
+      {
+        "Reçete ID": "R0082",
+        "Ürün ID": "P0048",
+        "Miktar": 10,
+        "Kaynak adı": "Elma suyu"
+      }
+    ]
+  },
+  {
+    "Reçete ID": "R0083",
+    "Tesis ID": "F018",
+    "Sektör": "Fabrikalar",
+    "İşlem türü": "Üretim",
+    "Seviye": 50,
+    "Süre sn": 14400,
+    "Kaynak fiyat TL": 1200,
+    "Kaynak satır": 84,
+    "Uygulanan fiyat kaynağı": null,
+    "inputs": [
+      {
+        "Reçete ID": "R0083",
+        "Ürün ID": "P0018",
+        "Miktar": 40,
+        "Kaynak adı": "Elma"
+      },
+      {
+        "Reçete ID": "R0083",
+        "Ürün ID": "P0037",
+        "Miktar": 40,
+        "Kaynak adı": "Un"
+      },
+      {
+        "Reçete ID": "R0083",
+        "Ürün ID": "P0027",
+        "Miktar": 20,
+        "Kaynak adı": "Yumurta"
+      }
+    ],
+    "outputs": [
+      {
+        "Reçete ID": "R0083",
+        "Ürün ID": "P0070",
+        "Miktar": 10,
+        "Kaynak adı": "Elmalı turta"
+      }
+    ]
+  },
+  {
+    "Reçete ID": "R0084",
+    "Tesis ID": "F018",
+    "Sektör": "Fabrikalar",
+    "İşlem türü": "Üretim",
+    "Seviye": 50,
+    "Süre sn": 14400,
+    "Kaynak fiyat TL": 850,
+    "Kaynak satır": 85,
+    "Uygulanan fiyat kaynağı": null,
+    "inputs": [
+      {
+        "Reçete ID": "R0084",
+        "Ürün ID": "P0021",
+        "Miktar": 40,
+        "Kaynak adı": "Orman meyvesi"
+      },
+      {
+        "Reçete ID": "R0084",
+        "Ürün ID": "P0040",
+        "Miktar": 20,
+        "Kaynak adı": "Bal"
+      }
+    ],
+    "outputs": [
+      {
+        "Reçete ID": "R0084",
+        "Ürün ID": "P0049",
+        "Miktar": 10,
+        "Kaynak adı": "Orman meyvesi konservesi"
+      }
+    ]
+  },
+  {
+    "Reçete ID": "R0085",
+    "Tesis ID": "F018",
+    "Sektör": "Fabrikalar",
+    "İşlem türü": "Üretim",
+    "Seviye": 50,
+    "Süre sn": 36000,
+    "Kaynak fiyat TL": 3000,
+    "Kaynak satır": 86,
+    "Uygulanan fiyat kaynağı": null,
+    "inputs": [
+      {
+        "Reçete ID": "R0085",
+        "Ürün ID": "P0049",
+        "Miktar": 20,
+        "Kaynak adı": "Orman meyvesi konservesi"
+      },
+      {
+        "Reçete ID": "R0085",
+        "Ürün ID": "P0037",
+        "Miktar": 40,
+        "Kaynak adı": "Un"
+      },
+      {
+        "Reçete ID": "R0085",
+        "Ürün ID": "P0027",
+        "Miktar": 20,
+        "Kaynak adı": "Yumurta"
+      }
+    ],
+    "outputs": [
+      {
+        "Reçete ID": "R0085",
+        "Ürün ID": "P0071",
+        "Miktar": 10,
+        "Kaynak adı": "Meyveli tart"
+      }
+    ]
+  },
+  {
+    "Reçete ID": "R0086",
+    "Tesis ID": "F018",
+    "Sektör": "Fabrikalar",
+    "İşlem türü": "Üretim",
+    "Seviye": 50,
+    "Süre sn": 7200,
+    "Kaynak fiyat TL": 780,
+    "Kaynak satır": 87,
+    "Uygulanan fiyat kaynağı": null,
+    "inputs": [
+      {
+        "Reçete ID": "R0086",
+        "Ürün ID": "P0018",
+        "Miktar": 40,
+        "Kaynak adı": "Elma"
+      },
+      {
+        "Reçete ID": "R0086",
+        "Ürün ID": "P0021",
+        "Miktar": 40,
+        "Kaynak adı": "Orman meyvesi"
+      }
+    ],
+    "outputs": [
+      {
+        "Reçete ID": "R0086",
+        "Ürün ID": "P0072",
+        "Miktar": 20,
+        "Kaynak adı": "Elma ve orman meyvesi suyu"
+      }
+    ]
+  },
+  {
+    "Reçete ID": "R0087",
+    "Tesis ID": "F018",
+    "Sektör": "Fabrikalar",
+    "İşlem türü": "Üretim",
+    "Seviye": 50,
+    "Süre sn": 10800,
+    "Kaynak fiyat TL": 810,
+    "Kaynak satır": 88,
+    "Uygulanan fiyat kaynağı": null,
+    "inputs": [
+      {
+        "Reçete ID": "R0087",
+        "Ürün ID": "P0021",
+        "Miktar": 20,
+        "Kaynak adı": "Orman meyvesi"
+      },
+      {
+        "Reçete ID": "R0087",
+        "Ürün ID": "P0030",
+        "Miktar": 20,
+        "Kaynak adı": "Süt"
+      },
+      {
+        "Reçete ID": "R0087",
+        "Ürün ID": "P0040",
+        "Miktar": 20,
+        "Kaynak adı": "Bal"
+      }
+    ],
+    "outputs": [
+      {
+        "Reçete ID": "R0087",
+        "Ürün ID": "P0073",
+        "Miktar": 10,
+        "Kaynak adı": "Orman meyveli smoothie"
+      }
+    ]
+  },
+  {
+    "Reçete ID": "R0088",
+    "Tesis ID": "F018",
+    "Sektör": "Fabrikalar",
+    "İşlem türü": "Üretim",
+    "Seviye": 50,
+    "Süre sn": 14400,
+    "Kaynak fiyat TL": 640,
+    "Kaynak satır": 89,
+    "Uygulanan fiyat kaynağı": null,
+    "inputs": [
+      {
+        "Reçete ID": "R0088",
+        "Ürün ID": "P0018",
+        "Miktar": 30,
+        "Kaynak adı": "Elma"
+      },
+      {
+        "Reçete ID": "R0088",
+        "Ürün ID": "P0040",
+        "Miktar": 20,
+        "Kaynak adı": "Bal"
+      }
+    ],
+    "outputs": [
+      {
+        "Reçete ID": "R0088",
+        "Ürün ID": "P0074",
+        "Miktar": 10,
+        "Kaynak adı": "Ballı elma kompostosu"
+      }
+    ]
+  },
+  {
+    "Reçete ID": "R0089",
+    "Tesis ID": "F018",
+    "Sektör": "Fabrikalar",
+    "İşlem türü": "Üretim",
+    "Seviye": 50,
+    "Süre sn": 43200,
+    "Kaynak fiyat TL": 1150,
+    "Kaynak satır": 90,
+    "Uygulanan fiyat kaynağı": null,
+    "inputs": [
+      {
+        "Reçete ID": "R0089",
+        "Ürün ID": "P0048",
+        "Miktar": 10,
+        "Kaynak adı": "Elma suyu"
+      }
+    ],
+    "outputs": [
+      {
+        "Reçete ID": "R0089",
+        "Ürün ID": "P0075",
+        "Miktar": 10,
+        "Kaynak adı": "Elma sirkesi"
+      }
+    ]
+  },
+  {
+    "Reçete ID": "R0090",
+    "Tesis ID": "F018",
+    "Sektör": "Fabrikalar",
+    "İşlem türü": "Üretim",
+    "Seviye": 50,
+    "Süre sn": 21600,
+    "Kaynak fiyat TL": 4100,
+    "Kaynak satır": 91,
+    "Uygulanan fiyat kaynağı": null,
+    "inputs": [
+      {
+        "Reçete ID": "R0090",
+        "Ürün ID": "P0013",
+        "Miktar": 40,
+        "Kaynak adı": "Taze fasulye"
+      },
+      {
+        "Reçete ID": "R0090",
+        "Ürün ID": "P0075",
+        "Miktar": 20,
+        "Kaynak adı": "Elma sirkesi"
+      }
+    ],
+    "outputs": [
+      {
+        "Reçete ID": "R0090",
+        "Ürün ID": "P0076",
+        "Miktar": 10,
+        "Kaynak adı": "Taze fasulye turşusu"
+      }
+    ]
+  },
+  {
+    "Reçete ID": "R0091",
+    "Tesis ID": "F018",
+    "Sektör": "Fabrikalar",
+    "İşlem türü": "Üretim",
+    "Seviye": 50,
+    "Süre sn": 21600,
+    "Kaynak fiyat TL": 1650,
+    "Kaynak satır": 92,
+    "Uygulanan fiyat kaynağı": null,
+    "inputs": [
+      {
+        "Reçete ID": "R0091",
+        "Ürün ID": "P0013",
+        "Miktar": 40,
+        "Kaynak adı": "Taze fasulye"
+      },
+      {
+        "Reçete ID": "R0091",
+        "Ürün ID": "P0031",
+        "Miktar": 20,
+        "Kaynak adı": "Peynir"
+      },
+      {
+        "Reçete ID": "R0091",
+        "Ürün ID": "P0030",
+        "Miktar": 20,
+        "Kaynak adı": "Süt"
+      }
+    ],
+    "outputs": [
+      {
+        "Reçete ID": "R0091",
+        "Ürün ID": "P0052",
+        "Miktar": 10,
+        "Kaynak adı": "Taze fasulye graten"
+      }
+    ]
+  },
+  {
+    "Reçete ID": "R0092",
+    "Tesis ID": "F018",
+    "Sektör": "Fabrikalar",
+    "İşlem türü": "Üretim",
+    "Seviye": 50,
+    "Süre sn": 5400,
+    "Kaynak fiyat TL": 1200,
+    "Kaynak satır": 93,
+    "Uygulanan fiyat kaynağı": null,
+    "inputs": [
+      {
+        "Reçete ID": "R0092",
+        "Ürün ID": "P0018",
+        "Miktar": 40,
+        "Kaynak adı": "Elma"
+      },
+      {
+        "Reçete ID": "R0092",
+        "Ürün ID": "P0006",
+        "Miktar": 80,
+        "Kaynak adı": "Marul"
+      },
+      {
+        "Reçete ID": "R0092",
+        "Ürün ID": "P0031",
+        "Miktar": 40,
+        "Kaynak adı": "Peynir"
+      }
+    ],
+    "outputs": [
+      {
+        "Reçete ID": "R0092",
+        "Ürün ID": "P0046",
+        "Miktar": 20,
+        "Kaynak adı": "Meyve bahçesi salatası"
+      }
+    ]
+  },
+  {
+    "Reçete ID": "R0093",
+    "Tesis ID": "F018",
+    "Sektör": "Fabrikalar",
+    "İşlem türü": "Üretim",
+    "Seviye": 50,
+    "Süre sn": 28800,
+    "Kaynak fiyat TL": 2250,
+    "Kaynak satır": 94,
+    "Uygulanan fiyat kaynağı": null,
+    "inputs": [
+      {
+        "Reçete ID": "R0093",
+        "Ürün ID": "P0021",
+        "Miktar": 40,
+        "Kaynak adı": "Orman meyvesi"
+      },
+      {
+        "Reçete ID": "R0093",
+        "Ürün ID": "P0031",
+        "Miktar": 20,
+        "Kaynak adı": "Peynir"
+      },
+      {
+        "Reçete ID": "R0093",
+        "Ürün ID": "P0037",
+        "Miktar": 40,
+        "Kaynak adı": "Un"
+      },
+      {
+        "Reçete ID": "R0093",
+        "Ürün ID": "P0027",
+        "Miktar": 20,
+        "Kaynak adı": "Yumurta"
+      }
+    ],
+    "outputs": [
+      {
+        "Reçete ID": "R0093",
+        "Ürün ID": "P0077",
+        "Miktar": 10,
+        "Kaynak adı": "Orman meyveli cheesecake"
+      }
+    ]
+  },
+  {
+    "Reçete ID": "R0094",
+    "Tesis ID": "F018",
+    "Sektör": "Fabrikalar",
+    "İşlem türü": "Üretim",
+    "Seviye": 50,
+    "Süre sn": 57600,
+    "Kaynak fiyat TL": 5900,
+    "Kaynak satır": 95,
+    "Uygulanan fiyat kaynağı": null,
+    "inputs": [
+      {
+        "Reçete ID": "R0094",
+        "Ürün ID": "P0048",
+        "Miktar": 20,
+        "Kaynak adı": "Elma suyu"
+      },
+      {
+        "Reçete ID": "R0094",
+        "Ürün ID": "P0049",
+        "Miktar": 20,
+        "Kaynak adı": "Orman meyvesi konservesi"
+      },
+      {
+        "Reçete ID": "R0094",
+        "Ürün ID": "P0050",
+        "Miktar": 20,
+        "Kaynak adı": "Taze ekmek"
+      }
+    ],
+    "outputs": [
+      {
+        "Reçete ID": "R0094",
+        "Ürün ID": "P0047",
+        "Miktar": 10,
+        "Kaynak adı": "Hasat sepeti"
+      }
+    ]
+  },
+  {
+    "Reçete ID": "R0095",
+    "Tesis ID": "F018",
+    "Sektör": "Fabrikalar",
+    "İşlem türü": "Üretim",
+    "Seviye": 50,
+    "Süre sn": 28800,
+    "Kaynak fiyat TL": 2700,
+    "Kaynak satır": 96,
+    "Uygulanan fiyat kaynağı": null,
+    "inputs": [
+      {
+        "Reçete ID": "R0095",
+        "Ürün ID": "P0022",
+        "Miktar": 20,
+        "Kaynak adı": "Sakız kabağı"
+      },
+      {
+        "Reçete ID": "R0095",
+        "Ürün ID": "P0023",
+        "Miktar": 30,
+        "Kaynak adı": "Sırık fasulye"
+      },
+      {
+        "Reçete ID": "R0095",
+        "Ürün ID": "P0030",
+        "Miktar": 20,
+        "Kaynak adı": "Süt"
+      }
+    ],
+    "outputs": [
+      {
+        "Reçete ID": "R0095",
+        "Ürün ID": "P0054",
+        "Miktar": 10,
+        "Kaynak adı": "Kabak çorbası"
+      }
+    ]
+  },
+  {
+    "Reçete ID": "R0096",
+    "Tesis ID": "F018",
+    "Sektör": "Fabrikalar",
+    "İşlem türü": "Üretim",
+    "Seviye": 50,
+    "Süre sn": 14400,
+    "Kaynak fiyat TL": 35,
+    "Kaynak satır": 97,
+    "Uygulanan fiyat kaynağı": null,
+    "inputs": [
+      {
+        "Reçete ID": "R0096",
+        "Ürün ID": "P0017",
+        "Miktar": 10,
+        "Kaynak adı": "Ayçiçeği"
+      }
+    ],
+    "outputs": [
+      {
+        "Reçete ID": "R0096",
+        "Ürün ID": "P0040",
+        "Miktar": 40,
+        "Kaynak adı": "Bal"
+      },
+      {
+        "Reçete ID": "R0096",
+        "Ürün ID": "P0041",
+        "Miktar": 40,
+        "Kaynak adı": "Balmumu"
+      }
+    ]
+  },
+  {
+    "Reçete ID": "R0097",
+    "Tesis ID": "F018",
+    "Sektör": "Fabrikalar",
+    "İşlem türü": "Üretim",
+    "Seviye": 50,
+    "Süre sn": 7200,
+    "Kaynak fiyat TL": 190,
+    "Kaynak satır": 98,
+    "Uygulanan fiyat kaynağı": null,
+    "inputs": [
+      {
+        "Reçete ID": "R0097",
+        "Ürün ID": "P0028",
+        "Miktar": 40,
+        "Kaynak adı": "Hayvan yemi"
+      }
+    ],
+    "outputs": [
+      {
+        "Reçete ID": "R0097",
+        "Ürün ID": "P0042",
+        "Miktar": 40,
+        "Kaynak adı": "Yün"
+      }
+    ]
+  },
+  {
+    "Reçete ID": "R0098",
+    "Tesis ID": "F018",
+    "Sektör": "Fabrikalar",
+    "İşlem türü": "Üretim",
+    "Seviye": 50,
+    "Süre sn": 9000,
+    "Kaynak fiyat TL": 190,
+    "Kaynak satır": 99,
+    "Uygulanan fiyat kaynağı": null,
+    "inputs": [
+      {
+        "Reçete ID": "R0098",
+        "Ürün ID": "P0009",
+        "Miktar": 40,
+        "Kaynak adı": "Arpa"
+      }
+    ],
+    "outputs": [
+      {
+        "Reçete ID": "R0098",
+        "Ürün ID": "P0042",
+        "Miktar": 30,
+        "Kaynak adı": "Yün"
+      }
+    ]
+  },
+  {
+    "Reçete ID": "R0099",
+    "Tesis ID": "F018",
+    "Sektör": "Fabrikalar",
+    "İşlem türü": "Üretim",
+    "Seviye": 50,
+    "Süre sn": 10800,
+    "Kaynak fiyat TL": 420,
+    "Kaynak satır": 100,
+    "Uygulanan fiyat kaynağı": null,
+    "inputs": [
+      {
+        "Reçete ID": "R0099",
+        "Ürün ID": "P0042",
+        "Miktar": 30,
+        "Kaynak adı": "Yün"
+      }
+    ],
+    "outputs": [
+      {
+        "Reçete ID": "R0099",
+        "Ürün ID": "P0056",
+        "Miktar": 20,
+        "Kaynak adı": "İplik"
+      }
+    ]
+  },
+  {
+    "Reçete ID": "R0100",
+    "Tesis ID": "F018",
+    "Sektör": "Fabrikalar",
+    "İşlem türü": "Üretim",
+    "Seviye": 50,
+    "Süre sn": 28800,
+    "Kaynak fiyat TL": 2600,
+    "Kaynak satır": 101,
+    "Uygulanan fiyat kaynağı": null,
+    "inputs": [
+      {
+        "Reçete ID": "R0100",
+        "Ürün ID": "P0056",
+        "Miktar": 40,
+        "Kaynak adı": "İplik"
+      }
+    ],
+    "outputs": [
+      {
+        "Reçete ID": "R0100",
+        "Ürün ID": "P0057",
+        "Miktar": 10,
+        "Kaynak adı": "Kumaş"
+      }
+    ]
+  },
+  {
+    "Reçete ID": "R0101",
+    "Tesis ID": "F018",
+    "Sektör": "Fabrikalar",
+    "İşlem türü": "Üretim",
+    "Seviye": 50,
+    "Süre sn": 28800,
+    "Kaynak fiyat TL": 1650,
+    "Kaynak satır": 102,
+    "Uygulanan fiyat kaynağı": null,
+    "inputs": [
+      {
+        "Reçete ID": "R0101",
+        "Ürün ID": "P0024",
+        "Miktar": 40,
+        "Kaynak adı": "Şıralık elma"
+      },
+      {
+        "Reçete ID": "R0101",
+        "Ürün ID": "P0040",
+        "Miktar": 20,
+        "Kaynak adı": "Bal"
+      }
+    ],
+    "outputs": [
+      {
+        "Reçete ID": "R0101",
+        "Ürün ID": "P0078",
+        "Miktar": 10,
+        "Kaynak adı": "Elma şırası"
+      }
+    ]
+  },
+  {
+    "Reçete ID": "R0102",
+    "Tesis ID": "F018",
+    "Sektör": "Fabrikalar",
+    "İşlem türü": "Üretim",
+    "Seviye": 50,
+    "Süre sn": 9600,
+    "Kaynak fiyat TL": 230,
+    "Kaynak satır": 103,
+    "Uygulanan fiyat kaynağı": null,
+    "inputs": [
+      {
+        "Reçete ID": "R0102",
+        "Ürün ID": "P0028",
+        "Miktar": 20,
+        "Kaynak adı": "Hayvan yemi"
+      }
+    ],
+    "outputs": [
+      {
+        "Reçete ID": "R0102",
+        "Ürün ID": "P0039",
+        "Miktar": 20,
+        "Kaynak adı": "Trüf mantarı"
+      }
+    ]
+  },
+  {
+    "Reçete ID": "R0103",
+    "Tesis ID": "F018",
+    "Sektör": "Fabrikalar",
+    "İşlem türü": "Üretim",
+    "Seviye": 50,
+    "Süre sn": 12000,
+    "Kaynak fiyat TL": 230,
+    "Kaynak satır": 104,
+    "Uygulanan fiyat kaynağı": null,
+    "inputs": [
+      {
+        "Reçete ID": "R0103",
+        "Ürün ID": "P0003",
+        "Miktar": 60,
+        "Kaynak adı": "Mısır"
+      },
+      {
+        "Reçete ID": "R0103",
+        "Ürün ID": "P0006",
+        "Miktar": 80,
+        "Kaynak adı": "Marul"
+      }
+    ],
+    "outputs": [
+      {
+        "Reçete ID": "R0103",
+        "Ürün ID": "P0039",
+        "Miktar": 30,
+        "Kaynak adı": "Trüf mantarı"
+      }
+    ]
+  },
+  {
+    "Reçete ID": "R0104",
+    "Tesis ID": "F018",
+    "Sektör": "Fabrikalar",
+    "İşlem türü": "Üretim",
+    "Seviye": 50,
+    "Süre sn": 21600,
+    "Kaynak fiyat TL": 880,
+    "Kaynak satır": 105,
+    "Uygulanan fiyat kaynağı": null,
+    "inputs": [
+      {
+        "Reçete ID": "R0104",
+        "Ürün ID": "P0027",
+        "Miktar": 40,
+        "Kaynak adı": "Yumurta"
+      },
+      {
+        "Reçete ID": "R0104",
+        "Ürün ID": "P0031",
+        "Miktar": 20,
+        "Kaynak adı": "Peynir"
+      },
+      {
+        "Reçete ID": "R0104",
+        "Ürün ID": "P0039",
+        "Miktar": 20,
+        "Kaynak adı": "Trüf mantarı"
+      }
+    ],
+    "outputs": [
+      {
+        "Reçete ID": "R0104",
+        "Ürün ID": "P0053",
+        "Miktar": 20,
+        "Kaynak adı": "Trüflü omlet"
+      }
+    ]
+  },
+  {
+    "Reçete ID": "R0105",
+    "Tesis ID": "F018",
+    "Sektör": "Fabrikalar",
+    "İşlem türü": "Üretim",
+    "Seviye": 54,
+    "Süre sn": 6000,
+    "Kaynak fiyat TL": 185,
+    "Kaynak satır": 106,
+    "Uygulanan fiyat kaynağı": null,
+    "inputs": [
+      {
+        "Reçete ID": "R0105",
+        "Ürün ID": "P0028",
+        "Miktar": 40,
+        "Kaynak adı": "Hayvan yemi"
+      }
+    ],
+    "outputs": [
+      {
+        "Reçete ID": "R0105",
+        "Ürün ID": "P0033",
+        "Miktar": 40,
+        "Kaynak adı": "Keçi sütü"
+      }
+    ]
+  },
+  {
+    "Reçete ID": "R0106",
+    "Tesis ID": "F018",
+    "Sektör": "Fabrikalar",
+    "İşlem türü": "Üretim",
+    "Seviye": 55,
+    "Süre sn": 21600,
+    "Kaynak fiyat TL": 1350,
+    "Kaynak satır": 107,
+    "Uygulanan fiyat kaynağı": null,
+    "inputs": [
+      {
+        "Reçete ID": "R0106",
+        "Ürün ID": "P0033",
+        "Miktar": 40,
+        "Kaynak adı": "Keçi sütü"
+      }
+    ],
+    "outputs": [
+      {
+        "Reçete ID": "R0106",
+        "Ürün ID": "P0032",
+        "Miktar": 10,
+        "Kaynak adı": "Keçi peyniri"
+      }
+    ]
+  },
+  {
+    "Reçete ID": "R0107",
+    "Tesis ID": "F018",
+    "Sektör": "Fabrikalar",
+    "İşlem türü": "Üretim",
+    "Seviye": 56,
+    "Süre sn": 8400,
+    "Kaynak fiyat TL": 185,
+    "Kaynak satır": 108,
+    "Uygulanan fiyat kaynağı": null,
+    "inputs": [
+      {
+        "Reçete ID": "R0107",
+        "Ürün ID": "P0006",
+        "Miktar": 60,
+        "Kaynak adı": "Marul"
+      },
+      {
+        "Reçete ID": "R0107",
+        "Ürün ID": "P0009",
+        "Miktar": 20,
+        "Kaynak adı": "Arpa"
+      }
+    ],
+    "outputs": [
+      {
+        "Reçete ID": "R0107",
+        "Ürün ID": "P0033",
+        "Miktar": 30,
+        "Kaynak adı": "Keçi sütü"
+      }
+    ]
+  },
+  {
+    "Reçete ID": "R0108",
+    "Tesis ID": "F018",
+    "Sektör": "Fabrikalar",
+    "İşlem türü": "Üretim",
+    "Seviye": 58,
+    "Süre sn": 12000,
+    "Kaynak fiyat TL": 1150,
+    "Kaynak satır": 109,
+    "Uygulanan fiyat kaynağı": null,
+    "inputs": [
+      {
+        "Reçete ID": "R0108",
+        "Ürün ID": "P0041",
+        "Miktar": 30,
+        "Kaynak adı": "Balmumu"
+      }
+    ],
+    "outputs": [
+      {
+        "Reçete ID": "R0108",
+        "Ürün ID": "P0065",
+        "Miktar": 10,
+        "Kaynak adı": "Balmumu mumları"
+      }
+    ]
+  },
+  {
+    "Reçete ID": "R0109",
+    "Tesis ID": "F018",
+    "Sektör": "Fabrikalar",
+    "İşlem türü": "Üretim",
+    "Seviye": 60,
+    "Süre sn": 57600,
+    "Kaynak fiyat TL": 9800,
+    "Kaynak satır": 110,
+    "Uygulanan fiyat kaynağı": null,
+    "inputs": [
+      {
+        "Reçete ID": "R0109",
+        "Ürün ID": "P0057",
+        "Miktar": 20,
+        "Kaynak adı": "Kumaş"
+      },
+      {
+        "Reçete ID": "R0109",
+        "Ürün ID": "P0042",
+        "Miktar": 60,
+        "Kaynak adı": "Yün"
+      }
+    ],
+    "outputs": [
+      {
+        "Reçete ID": "R0109",
+        "Ürün ID": "P0066",
+        "Miktar": 10,
+        "Kaynak adı": "Yün battaniye"
+      }
+    ]
+  },
+  {
+    "Reçete ID": "R0110",
+    "Tesis ID": "F018",
+    "Sektör": "Fabrikalar",
+    "İşlem türü": "Üretim",
+    "Seviye": 64,
+    "Süre sn": 7200,
+    "Kaynak fiyat TL": 250,
+    "Kaynak satır": 111,
+    "Uygulanan fiyat kaynağı": null,
+    "inputs": [
+      {
+        "Reçete ID": "R0110",
+        "Ürün ID": "P0028",
+        "Miktar": 60,
+        "Kaynak adı": "Hayvan yemi"
+      }
+    ],
+    "outputs": [
+      {
+        "Reçete ID": "R0110",
+        "Ürün ID": "P0035",
+        "Miktar": 40,
+        "Kaynak adı": "Eşek sütü"
+      }
+    ]
+  },
+  {
+    "Reçete ID": "R0111",
+    "Tesis ID": "F018",
+    "Sektör": "Fabrikalar",
+    "İşlem türü": "Üretim",
+    "Seviye": 64,
+    "Süre sn": 43200,
+    "Kaynak fiyat TL": 2200,
+    "Kaynak satır": 112,
+    "Uygulanan fiyat kaynağı": null,
+    "inputs": [
+      {
+        "Reçete ID": "R0111",
+        "Ürün ID": "P0035",
+        "Miktar": 120,
+        "Kaynak adı": "Eşek sütü"
+      },
+      {
+        "Reçete ID": "R0111",
+        "Ürün ID": "P0029",
+        "Miktar": 20,
+        "Kaynak adı": "Ayçiçek yağı"
+      }
+    ],
+    "outputs": [
+      {
+        "Reçete ID": "R0111",
+        "Ürün ID": "P0067",
+        "Miktar": 40,
+        "Kaynak adı": "Eşek sütü sabunu"
+      }
+    ]
+  },
+  {
+    "Reçete ID": "R0112",
+    "Tesis ID": "F018",
+    "Sektör": "Fabrikalar",
+    "İşlem türü": "Üretim",
+    "Seviye": 67,
+    "Süre sn": 28800,
+    "Kaynak fiyat TL": 2700,
+    "Kaynak satır": 113,
+    "Uygulanan fiyat kaynağı": null,
+    "inputs": [
+      {
+        "Reçete ID": "R0112",
+        "Ürün ID": "P0025",
+        "Miktar": 60,
+        "Kaynak adı": "Kiraz"
+      },
+      {
+        "Reçete ID": "R0112",
+        "Ürün ID": "P0040",
+        "Miktar": 30,
+        "Kaynak adı": "Bal"
+      }
+    ],
+    "outputs": [
+      {
+        "Reçete ID": "R0112",
+        "Ürün ID": "P0079",
+        "Miktar": 10,
+        "Kaynak adı": "Kiraz reçeli"
+      }
+    ]
+  },
+  {
+    "Reçete ID": "R0113",
+    "Tesis ID": "F018",
+    "Sektör": "Fabrikalar",
+    "İşlem türü": "Üretim",
+    "Seviye": 68,
+    "Süre sn": 36000,
+    "Kaynak fiyat TL": 2900,
+    "Kaynak satır": 114,
+    "Uygulanan fiyat kaynağı": null,
+    "inputs": [
+      {
+        "Reçete ID": "R0113",
+        "Ürün ID": "P0025",
+        "Miktar": 50,
+        "Kaynak adı": "Kiraz"
+      },
+      {
+        "Reçete ID": "R0113",
+        "Ürün ID": "P0037",
+        "Miktar": 40,
+        "Kaynak adı": "Un"
+      },
+      {
+        "Reçete ID": "R0113",
+        "Ürün ID": "P0027",
+        "Miktar": 20,
+        "Kaynak adı": "Yumurta"
+      }
+    ],
+    "outputs": [
+      {
+        "Reçete ID": "R0113",
+        "Ürün ID": "P0080",
+        "Miktar": 10,
+        "Kaynak adı": "Vişneli turta"
+      }
+    ]
+  },
+  {
+    "Reçete ID": "R0114",
+    "Tesis ID": "F018",
+    "Sektör": "Fabrikalar",
+    "İşlem türü": "Üretim",
+    "Seviye": 69,
+    "Süre sn": 28800,
+    "Kaynak fiyat TL": 3750,
+    "Kaynak satır": 115,
+    "Uygulanan fiyat kaynağı": null,
+    "inputs": [
+      {
+        "Reçete ID": "R0114",
+        "Ürün ID": "P0035",
+        "Miktar": 60,
+        "Kaynak adı": "Eşek sütü"
+      },
+      {
+        "Reçete ID": "R0114",
+        "Ürün ID": "P0033",
+        "Miktar": 40,
+        "Kaynak adı": "Keçi sütü"
+      }
+    ],
+    "outputs": [
+      {
+        "Reçete ID": "R0114",
+        "Ürün ID": "P0034",
+        "Miktar": 10,
+        "Kaynak adı": "Eşek peyniri"
+      }
+    ]
+  },
+  {
+    "Reçete ID": "R0115",
+    "Tesis ID": "F018",
+    "Sektör": "Fabrikalar",
+    "İşlem türü": "Üretim",
+    "Seviye": 77,
+    "Süre sn": 79200,
+    "Kaynak fiyat TL": 16800,
+    "Kaynak satır": 116,
+    "Uygulanan fiyat kaynağı": null,
+    "inputs": [
+      {
+        "Reçete ID": "R0115",
+        "Ürün ID": "P0067",
+        "Miktar": 20,
+        "Kaynak adı": "Eşek sütü sabunu"
+      },
+      {
+        "Reçete ID": "R0115",
+        "Ürün ID": "P0065",
+        "Miktar": 20,
+        "Kaynak adı": "Balmumu mumları"
+      },
+      {
+        "Reçete ID": "R0115",
+        "Ürün ID": "P0057",
+        "Miktar": 20,
+        "Kaynak adı": "Kumaş"
+      }
+    ],
+    "outputs": [
+      {
+        "Reçete ID": "R0115",
+        "Ürün ID": "P0068",
+        "Miktar": 10,
+        "Kaynak adı": "Banyo sepeti"
+      }
+    ]
+  },
+  {
+    "Reçete ID": "R0116",
+    "Tesis ID": "F019",
+    "Sektör": "Fabrikalar",
+    "İşlem türü": "Üretim",
+    "Seviye": 21,
+    "Süre sn": 5400,
+    "Kaynak fiyat TL": 650,
+    "Kaynak satır": 117,
+    "Uygulanan fiyat kaynağı": null,
+    "inputs": [
+      {
+        "Reçete ID": "R0116",
+        "Ürün ID": "P0018",
+        "Miktar": 4,
+        "Kaynak adı": "Elma"
+      }
+    ],
+    "outputs": [
+      {
+        "Reçete ID": "R0116",
+        "Ürün ID": "P0048",
+        "Miktar": 1,
+        "Kaynak adı": "Elma suyu"
+      }
+    ]
+  },
+  {
+    "Reçete ID": "R0117",
+    "Tesis ID": "F019",
+    "Sektör": "Fabrikalar",
+    "İşlem türü": "Üretim",
+    "Seviye": 23,
+    "Süre sn": 5400,
+    "Kaynak fiyat TL": 810,
+    "Kaynak satır": 118,
+    "Uygulanan fiyat kaynağı": null,
+    "inputs": [
+      {
+        "Reçete ID": "R0117",
+        "Ürün ID": "P0021",
+        "Miktar": 2,
+        "Kaynak adı": "Orman meyvesi"
+      },
+      {
+        "Reçete ID": "R0117",
+        "Ürün ID": "P0030",
+        "Miktar": 2,
+        "Kaynak adı": "Süt"
+      },
+      {
+        "Reçete ID": "R0117",
+        "Ürün ID": "P0040",
+        "Miktar": 2,
+        "Kaynak adı": "Bal"
+      }
+    ],
+    "outputs": [
+      {
+        "Reçete ID": "R0117",
+        "Ürün ID": "P0073",
+        "Miktar": 1,
+        "Kaynak adı": "Orman meyveli smoothie"
+      }
+    ]
+  },
+  {
+    "Reçete ID": "R0118",
+    "Tesis ID": "F019",
+    "Sektör": "Fabrikalar",
+    "İşlem türü": "Üretim",
+    "Seviye": 26,
+    "Süre sn": 3600,
+    "Kaynak fiyat TL": 780,
+    "Kaynak satır": 119,
+    "Uygulanan fiyat kaynağı": null,
+    "inputs": [
+      {
+        "Reçete ID": "R0118",
+        "Ürün ID": "P0018",
+        "Miktar": 2,
+        "Kaynak adı": "Elma"
+      },
+      {
+        "Reçete ID": "R0118",
+        "Ürün ID": "P0021",
+        "Miktar": 2,
+        "Kaynak adı": "Orman meyvesi"
+      }
+    ],
+    "outputs": [
+      {
+        "Reçete ID": "R0118",
+        "Ürün ID": "P0072",
+        "Miktar": 1,
+        "Kaynak adı": "Elma ve orman meyvesi suyu"
+      }
+    ]
+  },
+  {
+    "Reçete ID": "R0119",
+    "Tesis ID": "F019",
+    "Sektör": "Fabrikalar",
+    "İşlem türü": "Üretim",
+    "Seviye": 47,
+    "Süre sn": 14400,
+    "Kaynak fiyat TL": 1650,
+    "Kaynak satır": 120,
+    "Uygulanan fiyat kaynağı": null,
+    "inputs": [
+      {
+        "Reçete ID": "R0119",
+        "Ürün ID": "P0024",
+        "Miktar": 4,
+        "Kaynak adı": "Şıralık elma"
+      },
+      {
+        "Reçete ID": "R0119",
+        "Ürün ID": "P0040",
+        "Miktar": 2,
+        "Kaynak adı": "Bal"
+      }
+    ],
+    "outputs": [
+      {
+        "Reçete ID": "R0119",
+        "Ürün ID": "P0078",
+        "Miktar": 1,
+        "Kaynak adı": "Elma şırası"
+      }
+    ]
+  },
+  {
+    "Reçete ID": "R0120",
+    "Tesis ID": "F019",
+    "Sektör": "Fabrikalar",
+    "İşlem türü": "Üretim",
+    "Seviye": 48,
+    "Süre sn": 3600,
+    "Kaynak fiyat TL": 400,
+    "Kaynak satır": 121,
+    "Uygulanan fiyat kaynağı": null,
+    "inputs": [
+      {
+        "Reçete ID": "R0120",
+        "Ürün ID": "P0019",
+        "Miktar": 2,
+        "Kaynak adı": "Portakal"
+      }
+    ],
+    "outputs": [
+      {
+        "Reçete ID": "R0120",
+        "Ürün ID": "P0081",
+        "Miktar": 1,
+        "Kaynak adı": "Portakal suyu"
+      }
+    ]
+  },
+  {
+    "Reçete ID": "R0121",
+    "Tesis ID": "F019",
+    "Sektör": "Fabrikalar",
+    "İşlem türü": "Üretim",
+    "Seviye": 68,
+    "Süre sn": 3600,
+    "Kaynak fiyat TL": 1100,
+    "Kaynak satır": 122,
+    "Uygulanan fiyat kaynağı": null,
+    "inputs": [
+      {
+        "Reçete ID": "R0121",
+        "Ürün ID": "P0026",
+        "Miktar": 3,
+        "Kaynak adı": "Üzüm"
+      }
+    ],
+    "outputs": [
+      {
+        "Reçete ID": "R0121",
+        "Ürün ID": "P0082",
+        "Miktar": 1,
+        "Kaynak adı": "Üzüm suyu"
+      }
+    ]
+  },
+  {
+    "Reçete ID": "R0122",
+    "Tesis ID": "F020",
+    "Sektör": "Fabrikalar",
+    "İşlem türü": "Üretim",
+    "Seviye": 24,
+    "Süre sn": 7200,
+    "Kaynak fiyat TL": 850,
+    "Kaynak satır": 123,
+    "Uygulanan fiyat kaynağı": null,
+    "inputs": [
+      {
+        "Reçete ID": "R0122",
+        "Ürün ID": "P0021",
+        "Miktar": 4,
+        "Kaynak adı": "Orman meyvesi"
+      },
+      {
+        "Reçete ID": "R0122",
+        "Ürün ID": "P0040",
+        "Miktar": 2,
+        "Kaynak adı": "Bal"
+      }
+    ],
+    "outputs": [
+      {
+        "Reçete ID": "R0122",
+        "Ürün ID": "P0049",
+        "Miktar": 1,
+        "Kaynak adı": "Orman meyvesi konservesi"
+      }
+    ]
+  },
+  {
+    "Reçete ID": "R0123",
+    "Tesis ID": "F020",
+    "Sektör": "Fabrikalar",
+    "İşlem türü": "Üretim",
+    "Seviye": 24,
+    "Süre sn": 7200,
+    "Kaynak fiyat TL": 640,
+    "Kaynak satır": 124,
+    "Uygulanan fiyat kaynağı": null,
+    "inputs": [
+      {
+        "Reçete ID": "R0123",
+        "Ürün ID": "P0018",
+        "Miktar": 3,
+        "Kaynak adı": "Elma"
+      },
+      {
+        "Reçete ID": "R0123",
+        "Ürün ID": "P0040",
+        "Miktar": 2,
+        "Kaynak adı": "Bal"
+      }
+    ],
+    "outputs": [
+      {
+        "Reçete ID": "R0123",
+        "Ürün ID": "P0074",
+        "Miktar": 1,
+        "Kaynak adı": "Ballı elma kompostosu"
+      }
+    ]
+  },
+  {
+    "Reçete ID": "R0124",
+    "Tesis ID": "F020",
+    "Sektör": "Fabrikalar",
+    "İşlem türü": "Üretim",
+    "Seviye": 24,
+    "Süre sn": 21600,
+    "Kaynak fiyat TL": 1150,
+    "Kaynak satır": 125,
+    "Uygulanan fiyat kaynağı": null,
+    "inputs": [
+      {
+        "Reçete ID": "R0124",
+        "Ürün ID": "P0048",
+        "Miktar": 1,
+        "Kaynak adı": "Elma suyu"
+      }
+    ],
+    "outputs": [
+      {
+        "Reçete ID": "R0124",
+        "Ürün ID": "P0075",
+        "Miktar": 1,
+        "Kaynak adı": "Elma sirkesi"
+      }
+    ]
+  },
+  {
+    "Reçete ID": "R0125",
+    "Tesis ID": "F020",
+    "Sektör": "Fabrikalar",
+    "İşlem türü": "Üretim",
+    "Seviye": 25,
+    "Süre sn": 10800,
+    "Kaynak fiyat TL": 4100,
+    "Kaynak satır": 126,
+    "Uygulanan fiyat kaynağı": null,
+    "inputs": [
+      {
+        "Reçete ID": "R0125",
+        "Ürün ID": "P0013",
+        "Miktar": 4,
+        "Kaynak adı": "Taze fasulye"
+      },
+      {
+        "Reçete ID": "R0125",
+        "Ürün ID": "P0075",
+        "Miktar": 2,
+        "Kaynak adı": "Elma sirkesi"
+      }
+    ],
+    "outputs": [
+      {
+        "Reçete ID": "R0125",
+        "Ürün ID": "P0076",
+        "Miktar": 1,
+        "Kaynak adı": "Taze fasulye turşusu"
+      }
+    ]
+  },
+  {
+    "Reçete ID": "R0126",
+    "Tesis ID": "F020",
+    "Sektör": "Fabrikalar",
+    "İşlem türü": "Üretim",
+    "Seviye": 67,
+    "Süre sn": 14400,
+    "Kaynak fiyat TL": 2700,
+    "Kaynak satır": 127,
+    "Uygulanan fiyat kaynağı": null,
+    "inputs": [
+      {
+        "Reçete ID": "R0126",
+        "Ürün ID": "P0025",
+        "Miktar": 6,
+        "Kaynak adı": "Kiraz"
+      },
+      {
+        "Reçete ID": "R0126",
+        "Ürün ID": "P0040",
+        "Miktar": 3,
+        "Kaynak adı": "Bal"
+      }
+    ],
+    "outputs": [
+      {
+        "Reçete ID": "R0126",
+        "Ürün ID": "P0079",
+        "Miktar": 1,
+        "Kaynak adı": "Kiraz reçeli"
+      }
+    ]
+  },
+  {
+    "Reçete ID": "R0127",
+    "Tesis ID": "F020",
+    "Sektör": "Fabrikalar",
+    "İşlem türü": "Üretim",
+    "Seviye": 30,
+    "Süre sn": 7200,
+    "Kaynak fiyat TL": 180,
+    "Kaynak satır": 128,
+    "Uygulanan fiyat kaynağı": null,
+    "inputs": [
+      {
+        "Reçete ID": "R0127",
+        "Ürün ID": "P0003",
+        "Miktar": 3,
+        "Kaynak adı": "Mısır"
+      }
+    ],
+    "outputs": [
+      {
+        "Reçete ID": "R0127",
+        "Ürün ID": "P0083",
+        "Miktar": 2,
+        "Kaynak adı": "Mısır Konservesi"
+      }
+    ]
+  },
+  {
+    "Reçete ID": "R0128",
+    "Tesis ID": "F020",
+    "Sektör": "Fabrikalar",
+    "İşlem türü": "Üretim",
+    "Seviye": 31,
+    "Süre sn": 7200,
+    "Kaynak fiyat TL": 400,
+    "Kaynak satır": 129,
+    "Uygulanan fiyat kaynağı": null,
+    "inputs": [
+      {
+        "Reçete ID": "R0128",
+        "Ürün ID": "P0013",
+        "Miktar": 3,
+        "Kaynak adı": "Taze Fasulye"
+      }
+    ],
+    "outputs": [
+      {
+        "Reçete ID": "R0128",
+        "Ürün ID": "P0084",
+        "Miktar": 2,
+        "Kaynak adı": "Taze Fasulye Konservesi"
+      }
+    ]
+  },
+  {
+    "Reçete ID": "R0129",
+    "Tesis ID": "F021",
+    "Sektör": "Fabrikalar",
+    "İşlem türü": "Üretim",
+    "Seviye": 22,
+    "Süre sn": 3600,
+    "Kaynak fiyat TL": 250,
+    "Kaynak satır": 130,
+    "Uygulanan fiyat kaynağı": null,
+    "inputs": [
+      {
+        "Reçete ID": "R0129",
+        "Ürün ID": "P0020",
+        "Miktar": 1,
+        "Kaynak adı": "Çiğ kahve çekirdeği"
+      }
+    ],
+    "outputs": [
+      {
+        "Reçete ID": "R0129",
+        "Ürün ID": "P0085",
+        "Miktar": 1,
+        "Kaynak adı": "Kavrulmuş kahve çekirdeği"
+      }
+    ]
+  },
+  {
+    "Reçete ID": "R0130",
+    "Tesis ID": "F022",
+    "Sektör": "Fabrikalar",
+    "İşlem türü": "Üretim",
+    "Seviye": 68,
+    "Süre sn": 1800,
+    "Kaynak fiyat TL": 300,
+    "Kaynak satır": 131,
+    "Uygulanan fiyat kaynağı": null,
+    "inputs": [
+      {
+        "Reçete ID": "R0130",
+        "Ürün ID": "P0013",
+        "Miktar": 2,
+        "Kaynak adı": "Taze Fasulye"
+      }
+    ],
+    "outputs": [
+      {
+        "Reçete ID": "R0130",
+        "Ürün ID": "P0086",
+        "Miktar": 1,
+        "Kaynak adı": "Donuk Taze Fasulye"
+      }
+    ]
+  },
+  {
+    "Reçete ID": "R0131",
+    "Tesis ID": "F022",
+    "Sektör": "Fabrikalar",
+    "İşlem türü": "Üretim",
+    "Seviye": 68,
+    "Süre sn": 1800,
+    "Kaynak fiyat TL": 350,
+    "Kaynak satır": 132,
+    "Uygulanan fiyat kaynağı": null,
+    "inputs": [
+      {
+        "Reçete ID": "R0131",
+        "Ürün ID": "P0011",
+        "Miktar": 2,
+        "Kaynak adı": "Lahana"
+      }
+    ],
+    "outputs": [
+      {
+        "Reçete ID": "R0131",
+        "Ürün ID": "P0087",
+        "Miktar": 1,
+        "Kaynak adı": "Donuk Lahana"
+      }
+    ]
+  },
+  {
+    "Reçete ID": "R0132",
+    "Tesis ID": "F022",
+    "Sektör": "Fabrikalar",
+    "İşlem türü": "Üretim",
+    "Seviye": 68,
+    "Süre sn": 1800,
+    "Kaynak fiyat TL": 500,
+    "Kaynak satır": 133,
+    "Uygulanan fiyat kaynağı": null,
+    "inputs": [
+      {
+        "Reçete ID": "R0132",
+        "Ürün ID": "P0012",
+        "Miktar": 2,
+        "Kaynak adı": "Karnabahar"
+      }
+    ],
+    "outputs": [
+      {
+        "Reçete ID": "R0132",
+        "Ürün ID": "P0088",
+        "Miktar": 1,
+        "Kaynak adı": "Donuk Karnabahar"
+      }
+    ]
+  },
+  {
+    "Reçete ID": "R0133",
+    "Tesis ID": "F022",
+    "Sektör": "Fabrikalar",
+    "İşlem türü": "Üretim",
+    "Seviye": 68,
+    "Süre sn": 1800,
+    "Kaynak fiyat TL": 400,
+    "Kaynak satır": 134,
+    "Uygulanan fiyat kaynağı": null,
+    "inputs": [
+      {
+        "Reçete ID": "R0133",
+        "Ürün ID": "P0021",
+        "Miktar": 2,
+        "Kaynak adı": "Orman meyvesi"
+      }
+    ],
+    "outputs": [
+      {
+        "Reçete ID": "R0133",
+        "Ürün ID": "P0089",
+        "Miktar": 1,
+        "Kaynak adı": "Donuk Orman meyvesi"
+      }
+    ]
+  },
+  {
+    "Reçete ID": "R0134",
+    "Tesis ID": "F023",
+    "Sektör": "Şehir Merkezi",
+    "İşlem türü": "Tüketim",
+    "Seviye": 8,
+    "Süre sn": 1200,
+    "Kaynak fiyat TL": 340,
+    "Kaynak satır": 135,
+    "Uygulanan fiyat kaynağı": null,
+    "inputs": [
+      {
+        "Reçete ID": "R0134",
+        "Ürün ID": "P0037",
+        "Miktar": 4,
+        "Kaynak adı": "Un"
+      },
+      {
+        "Reçete ID": "R0134",
+        "Ürün ID": "P0030",
+        "Miktar": 2,
+        "Kaynak adı": "Süt"
+      }
+    ],
+    "outputs": [
+      {
+        "Reçete ID": "R0134",
+        "Ürün ID": "P0050",
+        "Miktar": 2,
+        "Kaynak adı": "Taze ekmek"
+      }
+    ]
+  },
+  {
+    "Reçete ID": "R0135",
+    "Tesis ID": "F023",
+    "Sektör": "Şehir Merkezi",
+    "İşlem türü": "Tüketim",
+    "Seviye": 13,
+    "Süre sn": 7200,
+    "Kaynak fiyat TL": 1250,
+    "Kaynak satır": 136,
+    "Uygulanan fiyat kaynağı": null,
+    "inputs": [
+      {
+        "Reçete ID": "R0135",
+        "Ürün ID": "P0037",
+        "Miktar": 2,
+        "Kaynak adı": "Un"
+      },
+      {
+        "Reçete ID": "R0135",
+        "Ürün ID": "P0015",
+        "Miktar": 2,
+        "Kaynak adı": "Bal kabağı"
+      },
+      {
+        "Reçete ID": "R0135",
+        "Ürün ID": "P0027",
+        "Miktar": 2,
+        "Kaynak adı": "Yumurta"
+      }
+    ],
+    "outputs": [
+      {
+        "Reçete ID": "R0135",
+        "Ürün ID": "P0069",
+        "Miktar": 1,
+        "Kaynak adı": "Bal kabağı turtası"
+      }
+    ]
+  },
+  {
+    "Reçete ID": "R0136",
+    "Tesis ID": "F023",
+    "Sektör": "Şehir Merkezi",
+    "İşlem türü": "Tüketim",
+    "Seviye": 22,
+    "Süre sn": 7200,
+    "Kaynak fiyat TL": 1200,
+    "Kaynak satır": 137,
+    "Uygulanan fiyat kaynağı": null,
+    "inputs": [
+      {
+        "Reçete ID": "R0136",
+        "Ürün ID": "P0018",
+        "Miktar": 4,
+        "Kaynak adı": "Elma"
+      },
+      {
+        "Reçete ID": "R0136",
+        "Ürün ID": "P0037",
+        "Miktar": 4,
+        "Kaynak adı": "Un"
+      },
+      {
+        "Reçete ID": "R0136",
+        "Ürün ID": "P0027",
+        "Miktar": 2,
+        "Kaynak adı": "Yumurta"
+      }
+    ],
+    "outputs": [
+      {
+        "Reçete ID": "R0136",
+        "Ürün ID": "P0070",
+        "Miktar": 1,
+        "Kaynak adı": "Elmalı turta"
+      }
+    ]
+  },
+  {
+    "Reçete ID": "R0137",
+    "Tesis ID": "F023",
+    "Sektör": "Şehir Merkezi",
+    "İşlem türü": "Tüketim",
+    "Seviye": 33,
+    "Süre sn": 14400,
+    "Kaynak fiyat TL": 2250,
+    "Kaynak satır": 138,
+    "Uygulanan fiyat kaynağı": null,
+    "inputs": [
+      {
+        "Reçete ID": "R0137",
+        "Ürün ID": "P0021",
+        "Miktar": 4,
+        "Kaynak adı": "Orman meyvesi"
+      },
+      {
+        "Reçete ID": "R0137",
+        "Ürün ID": "P0031",
+        "Miktar": 2,
+        "Kaynak adı": "Peynir"
+      },
+      {
+        "Reçete ID": "R0137",
+        "Ürün ID": "P0037",
+        "Miktar": 4,
+        "Kaynak adı": "Un"
+      },
+      {
+        "Reçete ID": "R0137",
+        "Ürün ID": "P0027",
+        "Miktar": 2,
+        "Kaynak adı": "Yumurta"
+      }
+    ],
+    "outputs": [
+      {
+        "Reçete ID": "R0137",
+        "Ürün ID": "P0077",
+        "Miktar": 1,
+        "Kaynak adı": "Orman meyveli cheesecake"
+      }
+    ]
+  },
+  {
+    "Reçete ID": "R0138",
+    "Tesis ID": "F023",
+    "Sektör": "Şehir Merkezi",
+    "İşlem türü": "Tüketim",
+    "Seviye": 38,
+    "Süre sn": 18000,
+    "Kaynak fiyat TL": 3000,
+    "Kaynak satır": 139,
+    "Uygulanan fiyat kaynağı": null,
+    "inputs": [
+      {
+        "Reçete ID": "R0138",
+        "Ürün ID": "P0049",
+        "Miktar": 2,
+        "Kaynak adı": "Orman meyvesi konservesi"
+      },
+      {
+        "Reçete ID": "R0138",
+        "Ürün ID": "P0037",
+        "Miktar": 4,
+        "Kaynak adı": "Un"
+      },
+      {
+        "Reçete ID": "R0138",
+        "Ürün ID": "P0027",
+        "Miktar": 2,
+        "Kaynak adı": "Yumurta"
+      }
+    ],
+    "outputs": [
+      {
+        "Reçete ID": "R0138",
+        "Ürün ID": "P0071",
+        "Miktar": 1,
+        "Kaynak adı": "Meyveli tart"
+      }
+    ]
+  },
+  {
+    "Reçete ID": "R0139",
+    "Tesis ID": "F023",
+    "Sektör": "Şehir Merkezi",
+    "İşlem türü": "Tüketim",
+    "Seviye": 68,
+    "Süre sn": 18000,
+    "Kaynak fiyat TL": 2900,
+    "Kaynak satır": 140,
+    "Uygulanan fiyat kaynağı": null,
+    "inputs": [
+      {
+        "Reçete ID": "R0139",
+        "Ürün ID": "P0025",
+        "Miktar": 5,
+        "Kaynak adı": "Kiraz"
+      },
+      {
+        "Reçete ID": "R0139",
+        "Ürün ID": "P0037",
+        "Miktar": 4,
+        "Kaynak adı": "Un"
+      },
+      {
+        "Reçete ID": "R0139",
+        "Ürün ID": "P0027",
+        "Miktar": 2,
+        "Kaynak adı": "Yumurta"
+      }
+    ],
+    "outputs": [
+      {
+        "Reçete ID": "R0139",
+        "Ürün ID": "P0080",
+        "Miktar": 1,
+        "Kaynak adı": "Vişneli turta"
+      }
+    ]
+  },
+  {
+    "Reçete ID": "R0140",
+    "Tesis ID": "F024",
+    "Sektör": "Şehir Merkezi",
+    "İşlem türü": "Tüketim",
+    "Seviye": 23,
+    "Süre sn": 120,
+    "Kaynak fiyat TL": 80,
+    "Kaynak satır": 141,
+    "Uygulanan fiyat kaynağı": null,
+    "inputs": [
+      {
+        "Reçete ID": "R0140",
+        "Ürün ID": "P0085",
+        "Miktar": 1,
+        "Kaynak adı": "Kavrulmuş kahve çekirdeği"
+      }
+    ],
+    "outputs": [
+      {
+        "Reçete ID": "R0140",
+        "Ürün ID": "P0090",
+        "Miktar": 100,
+        "Kaynak adı": "Espresso"
+      }
+    ]
+  },
+  {
+    "Reçete ID": "R0141",
+    "Tesis ID": "F024",
+    "Sektör": "Şehir Merkezi",
+    "İşlem türü": "Tüketim",
+    "Seviye": 23,
+    "Süre sn": 300,
+    "Kaynak fiyat TL": 125,
+    "Kaynak satır": 142,
+    "Uygulanan fiyat kaynağı": null,
+    "inputs": [
+      {
+        "Reçete ID": "R0141",
+        "Ürün ID": "P0085",
+        "Miktar": 1,
+        "Kaynak adı": "Kavrulmuş kahve çekirdeği"
+      }
+    ],
+    "outputs": [
+      {
+        "Reçete ID": "R0141",
+        "Ürün ID": "P0091",
+        "Miktar": 80,
+        "Kaynak adı": "Filtre Kahve"
+      }
+    ]
+  },
+  {
+    "Reçete ID": "R0142",
+    "Tesis ID": "F025",
+    "Sektör": "Şehir Merkezi",
+    "İşlem türü": "Tüketim",
+    "Seviye": 23,
+    "Süre sn": 600,
+    "Kaynak fiyat TL": 110,
+    "Kaynak satır": 143,
+    "Uygulanan fiyat kaynağı": null,
+    "inputs": [
+      {
+        "Reçete ID": "R0142",
+        "Ürün ID": "P0010",
+        "Miktar": 1,
+        "Kaynak adı": "Pirinç"
+      }
+    ],
+    "outputs": [
+      {
+        "Reçete ID": "R0142",
+        "Ürün ID": "P0092",
+        "Miktar": 10,
+        "Kaynak adı": "Pilav"
+      }
+    ]
+  },
+  {
+    "Reçete ID": "R0143",
+    "Tesis ID": "F026",
+    "Sektör": "Fabrikalar",
+    "İşlem türü": "Üretim",
+    "Seviye": 10,
+    "Süre sn": 600,
+    "Kaynak fiyat TL": 200,
+    "Kaynak satır": "391–398",
+    "Uygulanan fiyat kaynağı": "Ürünler",
+    "inputs": [
+      {
+        "Reçete ID": "R0143",
+        "Ürün ID": "P0095",
+        "Miktar": 2,
+        "Kaynak adı": "Demir cevheri"
+      },
+      {
+        "Reçete ID": "R0143",
+        "Ürün ID": "P0094",
+        "Miktar": 1,
+        "Kaynak adı": "Kömür"
+      }
+    ],
+    "outputs": [
+      {
+        "Reçete ID": "R0143",
+        "Ürün ID": "P0104",
+        "Miktar": 2,
+        "Kaynak adı": "Demir"
+      }
+    ]
+  },
+  {
+    "Reçete ID": "R0144",
+    "Tesis ID": "F027",
+    "Sektör": "Fabrikalar",
+    "İşlem türü": "Üretim",
+    "Seviye": 12,
+    "Süre sn": 600,
+    "Kaynak fiyat TL": 125,
+    "Kaynak satır": "391–398",
+    "Uygulanan fiyat kaynağı": "Ürünler",
+    "inputs": [
+      {
+        "Reçete ID": "R0144",
+        "Ürün ID": "P0093",
+        "Miktar": 3,
+        "Kaynak adı": "Taş"
+      },
+      {
+        "Reçete ID": "R0144",
+        "Ürün ID": "P0094",
+        "Miktar": 1,
+        "Kaynak adı": "Kömür"
+      }
+    ],
+    "outputs": [
+      {
+        "Reçete ID": "R0144",
+        "Ürün ID": "P0109",
+        "Miktar": 2,
+        "Kaynak adı": "Çimento"
+      }
+    ]
+  },
+  {
+    "Reçete ID": "R0145",
+    "Tesis ID": "F028",
+    "Sektör": "Fabrikalar",
+    "İşlem türü": "Üretim",
+    "Seviye": 15,
+    "Süre sn": 900,
+    "Kaynak fiyat TL": 350,
+    "Kaynak satır": "391–398",
+    "Uygulanan fiyat kaynağı": "Ürünler",
+    "inputs": [
+      {
+        "Reçete ID": "R0145",
+        "Ürün ID": "P0104",
+        "Miktar": 2,
+        "Kaynak adı": "Demir"
+      },
+      {
+        "Reçete ID": "R0145",
+        "Ürün ID": "P0094",
+        "Miktar": 1,
+        "Kaynak adı": "Kömür"
+      }
+    ],
+    "outputs": [
+      {
+        "Reçete ID": "R0145",
+        "Ürün ID": "P0105",
+        "Miktar": 2,
+        "Kaynak adı": "Çelik"
+      }
+    ]
+  },
+  {
+    "Reçete ID": "R0146",
+    "Tesis ID": "F029",
+    "Sektör": "Fabrikalar",
+    "İşlem türü": "Üretim",
+    "Seviye": 15,
+    "Süre sn": 900,
+    "Kaynak fiyat TL": 300,
+    "Kaynak satır": "391–398",
+    "Uygulanan fiyat kaynağı": "Ürünler",
+    "inputs": [
+      {
+        "Reçete ID": "R0146",
+        "Ürün ID": "P0096",
+        "Miktar": 2,
+        "Kaynak adı": "Bakır cevheri"
+      },
+      {
+        "Reçete ID": "R0146",
+        "Ürün ID": "P0094",
+        "Miktar": 1,
+        "Kaynak adı": "Kömür"
+      }
+    ],
+    "outputs": [
+      {
+        "Reçete ID": "R0146",
+        "Ürün ID": "P0106",
+        "Miktar": 2,
+        "Kaynak adı": "Bakır"
+      }
+    ]
+  },
+  {
+    "Reçete ID": "R0147",
+    "Tesis ID": "F030",
+    "Sektör": "Fabrikalar",
+    "İşlem türü": "Üretim",
+    "Seviye": 18,
+    "Süre sn": 600,
+    "Kaynak fiyat TL": 150,
+    "Kaynak satır": "391–398",
+    "Uygulanan fiyat kaynağı": "Ürünler",
+    "inputs": [
+      {
+        "Reçete ID": "R0147",
+        "Ürün ID": "P0109",
+        "Miktar": 2,
+        "Kaynak adı": "Çimento"
+      },
+      {
+        "Reçete ID": "R0147",
+        "Ürün ID": "P0093",
+        "Miktar": 3,
+        "Kaynak adı": "Taş"
+      }
+    ],
+    "outputs": [
+      {
+        "Reçete ID": "R0147",
+        "Ürün ID": "P0110",
+        "Miktar": 3,
+        "Kaynak adı": "Beton"
+      }
+    ]
+  },
+  {
+    "Reçete ID": "R0148",
+    "Tesis ID": "F031",
+    "Sektör": "Fabrikalar",
+    "İşlem türü": "Üretim",
+    "Seviye": 20,
+    "Süre sn": 1200,
+    "Kaynak fiyat TL": 500,
+    "Kaynak satır": "391–398",
+    "Uygulanan fiyat kaynağı": "Ürünler",
+    "inputs": [
+      {
+        "Reçete ID": "R0148",
+        "Ürün ID": "P0097",
+        "Miktar": 2,
+        "Kaynak adı": "Boksit"
+      },
+      {
+        "Reçete ID": "R0148",
+        "Ürün ID": "P0094",
+        "Miktar": 1,
+        "Kaynak adı": "Kömür"
+      }
+    ],
+    "outputs": [
+      {
+        "Reçete ID": "R0148",
+        "Ürün ID": "P0107",
+        "Miktar": 2,
+        "Kaynak adı": "Alüminyum"
+      }
+    ]
+  },
+  {
+    "Reçete ID": "R0149",
+    "Tesis ID": "F031",
+    "Sektör": "Fabrikalar",
+    "İşlem türü": "Üretim",
+    "Seviye": 20,
+    "Süre sn": 900,
+    "Kaynak fiyat TL": 700,
+    "Kaynak satır": "391–398",
+    "Uygulanan fiyat kaynağı": "Ürünler",
+    "inputs": [
+      {
+        "Reçete ID": "R0149",
+        "Ürün ID": "P0107",
+        "Miktar": 2,
+        "Kaynak adı": "Alüminyum"
+      }
+    ],
+    "outputs": [
+      {
+        "Reçete ID": "R0149",
+        "Ürün ID": "P0112",
+        "Miktar": 2,
+        "Kaynak adı": "Alüminyum profil"
+      }
+    ]
+  },
+  {
+    "Reçete ID": "R0150",
+    "Tesis ID": "F032",
+    "Sektör": "Fabrikalar",
+    "İşlem türü": "Üretim",
+    "Seviye": 25,
+    "Süre sn": 900,
+    "Kaynak fiyat TL": 300,
+    "Kaynak satır": "391–398",
+    "Uygulanan fiyat kaynağı": "Ürünler",
+    "inputs": [
+      {
+        "Reçete ID": "R0150",
+        "Ürün ID": "P0106",
+        "Miktar": 2,
+        "Kaynak adı": "Bakır"
+      }
+    ],
+    "outputs": [
+      {
+        "Reçete ID": "R0150",
+        "Ürün ID": "P0111",
+        "Miktar": 3,
+        "Kaynak adı": "Bakır kablo"
+      }
+    ]
+  },
+  {
+    "Reçete ID": "R0151",
+    "Tesis ID": "F033",
+    "Sektör": "Fabrikalar",
+    "İşlem türü": "Üretim",
+    "Seviye": 30,
+    "Süre sn": 1800,
+    "Kaynak fiyat TL": 1250,
+    "Kaynak satır": "391–398",
+    "Uygulanan fiyat kaynağı": "Ürünler",
+    "inputs": [
+      {
+        "Reçete ID": "R0151",
+        "Ürün ID": "P0098",
+        "Miktar": 2,
+        "Kaynak adı": "Gümüş cevheri"
+      },
+      {
+        "Reçete ID": "R0151",
+        "Ürün ID": "P0094",
+        "Miktar": 1,
+        "Kaynak adı": "Kömür"
+      }
+    ],
+    "outputs": [
+      {
+        "Reçete ID": "R0151",
+        "Ürün ID": "P0108",
+        "Miktar": 2,
+        "Kaynak adı": "Gümüş"
+      }
+    ]
+  },
+  {
+    "Reçete ID": "R0152",
+    "Tesis ID": "F034",
+    "Sektör": "Fabrikalar",
+    "İşlem türü": "Üretim",
+    "Seviye": 35,
+    "Süre sn": 1800,
+    "Kaynak fiyat TL": 3500,
+    "Kaynak satır": "391–398",
+    "Uygulanan fiyat kaynağı": "Ürünler",
+    "inputs": [
+      {
+        "Reçete ID": "R0152",
+        "Ürün ID": "P0108",
+        "Miktar": 2,
+        "Kaynak adı": "Gümüş"
+      }
+    ],
+    "outputs": [
+      {
+        "Reçete ID": "R0152",
+        "Ürün ID": "P0113",
+        "Miktar": 1,
+        "Kaynak adı": "Gümüş takı"
+      }
+    ]
+  },
+  {
+    "Reçete ID": "R0153",
+    "Tesis ID": "F035",
+    "Sektör": "Fabrikalar",
+    "İşlem türü": "Üretim",
+    "Seviye": 8,
+    "Süre sn": 600,
+    "Kaynak fiyat TL": 200,
+    "Kaynak satır": "391–398",
+    "Uygulanan fiyat kaynağı": "Ürünler",
+    "inputs": [
+      {
+        "Reçete ID": "R0153",
+        "Ürün ID": "P0099",
+        "Miktar": 1,
+        "Kaynak adı": "Kavak tomruğu"
+      }
+    ],
+    "outputs": [
+      {
+        "Reçete ID": "R0153",
+        "Ürün ID": "P0114",
+        "Miktar": 2,
+        "Kaynak adı": "Kereste"
+      }
+    ]
+  },
+  {
+    "Reçete ID": "R0154",
+    "Tesis ID": "F035",
+    "Sektör": "Fabrikalar",
+    "İşlem türü": "Üretim",
+    "Seviye": 12,
+    "Süre sn": 900,
+    "Kaynak fiyat TL": 200,
+    "Kaynak satır": "391–398",
+    "Uygulanan fiyat kaynağı": "Ürünler",
+    "inputs": [
+      {
+        "Reçete ID": "R0154",
+        "Ürün ID": "P0100",
+        "Miktar": 1,
+        "Kaynak adı": "Çam tomruğu"
+      }
+    ],
+    "outputs": [
+      {
+        "Reçete ID": "R0154",
+        "Ürün ID": "P0114",
+        "Miktar": 4,
+        "Kaynak adı": "Kereste"
+      }
+    ]
+  },
+  {
+    "Reçete ID": "R0155",
+    "Tesis ID": "F035",
+    "Sektör": "Fabrikalar",
+    "İşlem türü": "Üretim",
+    "Seviye": 18,
+    "Süre sn": 1200,
+    "Kaynak fiyat TL": 200,
+    "Kaynak satır": "391–398",
+    "Uygulanan fiyat kaynağı": "Ürünler",
+    "inputs": [
+      {
+        "Reçete ID": "R0155",
+        "Ürün ID": "P0101",
+        "Miktar": 1,
+        "Kaynak adı": "Kayın tomruğu"
+      }
+    ],
+    "outputs": [
+      {
+        "Reçete ID": "R0155",
+        "Ürün ID": "P0114",
+        "Miktar": 8,
+        "Kaynak adı": "Kereste"
+      }
+    ]
+  },
+  {
+    "Reçete ID": "R0156",
+    "Tesis ID": "F035",
+    "Sektör": "Fabrikalar",
+    "İşlem türü": "Üretim",
+    "Seviye": 25,
+    "Süre sn": 1800,
+    "Kaynak fiyat TL": 200,
+    "Kaynak satır": "391–398",
+    "Uygulanan fiyat kaynağı": "Ürünler",
+    "inputs": [
+      {
+        "Reçete ID": "R0156",
+        "Ürün ID": "P0102",
+        "Miktar": 1,
+        "Kaynak adı": "Meşe tomruğu"
+      }
+    ],
+    "outputs": [
+      {
+        "Reçete ID": "R0156",
+        "Ürün ID": "P0114",
+        "Miktar": 16,
+        "Kaynak adı": "Kereste"
+      }
+    ]
+  },
+  {
+    "Reçete ID": "R0157",
+    "Tesis ID": "F035",
+    "Sektör": "Fabrikalar",
+    "İşlem türü": "Üretim",
+    "Seviye": 35,
+    "Süre sn": 2700,
+    "Kaynak fiyat TL": 200,
+    "Kaynak satır": "391–398",
+    "Uygulanan fiyat kaynağı": "Ürünler",
+    "inputs": [
+      {
+        "Reçete ID": "R0157",
+        "Ürün ID": "P0103",
+        "Miktar": 1,
+        "Kaynak adı": "Ceviz tomruğu"
+      }
+    ],
+    "outputs": [
+      {
+        "Reçete ID": "R0157",
+        "Ürün ID": "P0114",
+        "Miktar": 32,
+        "Kaynak adı": "Kereste"
+      }
+    ]
+  },
+  {
+    "Reçete ID": "R0158",
+    "Tesis ID": "F037",
+    "Sektör": "Fabrikalar",
+    "İşlem türü": "Üretim",
+    "Seviye": 15,
+    "Süre sn": 900,
+    "Kaynak fiyat TL": 80,
+    "Kaynak satır": "391–398",
+    "Uygulanan fiyat kaynağı": "Ürünler",
+    "inputs": [
+      {
+        "Reçete ID": "R0158",
+        "Ürün ID": "P0099",
+        "Miktar": 1,
+        "Kaynak adı": "Kavak tomruğu"
+      }
+    ],
+    "outputs": [
+      {
+        "Reçete ID": "R0158",
+        "Ürün ID": "P0116",
+        "Miktar": 5,
+        "Kaynak adı": "Kağıt"
+      }
+    ]
+  },
+  {
+    "Reçete ID": "R0159",
+    "Tesis ID": "F036",
+    "Sektör": "Fabrikalar",
+    "İşlem türü": "Üretim",
+    "Seviye": 20,
+    "Süre sn": 1800,
+    "Kaynak fiyat TL": 1500,
+    "Kaynak satır": "391–398",
+    "Uygulanan fiyat kaynağı": "Ürünler",
+    "inputs": [
+      {
+        "Reçete ID": "R0159",
+        "Ürün ID": "P0114",
+        "Miktar": 5,
+        "Kaynak adı": "Kereste"
+      }
+    ],
+    "outputs": [
+      {
+        "Reçete ID": "R0159",
+        "Ürün ID": "P0115",
+        "Miktar": 1,
+        "Kaynak adı": "Mobilya"
+      }
+    ]
+  }
+]
